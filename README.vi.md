@@ -1,43 +1,128 @@
-# Mental Model First
+<div align="center">
 
-> Hiểu sâu bản chất. Hình thành tư duy độc lập.
+<img src="assets/motion/untangling-v3.gif" alt="mental-model-first — From Chaos to Clarity." width="720">
 
-Một Agent Skill thử nghiệm giúp AI giải thích kiến thức phức tạp theo cách tự nhiên, trực quan và chính xác.
+# mental-model-first
 
-Phiên bản: v0.2.0-alpha — chưa được kiểm chứng qua testing.
+*Hiểu sâu bản chất. Hình thành tư duy độc lập.*
 
-Thay vì bắt đầu bằng định nghĩa khó hiểu, skill ưu tiên tình huống quen thuộc, xây dựng kiến thức từng bước, giải thích cơ chế rồi chuẩn hóa thuật ngữ. Phương pháp linh hoạt theo người học, không bắt buộc mọi câu trả lời có cùng bố cục.
+Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-- [Hướng dẫn skill](skills/mental-model-first/SKILL.md)
-- [Quy trình testing](evaluations/README.md)
-- [Phương pháp](framework/methodology.md)
-- [README tiếng Anh và hướng dẫn cài đặt](README.md)
+**v0.2.0-alpha · Đang trong giai đoạn đánh giá**
 
-## Cài đặt nhanh
+[Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
-Chọn nền tảng bạn đang sử dụng:
+</div>
 
-| Platform | Guide |
+---
+
+## Biết chưa chắc đã hiểu.
+
+Bạn đã bao giờ đọc một lời giải thích, hiểu từng câu chữ, nhưng khi được hỏi lại bằng một cách khác thì không biết phải trả lời như thế nào?
+
+Bạn có thể biết một định nghĩa nhưng chưa hiểu tại sao nó đúng. Bạn có thể nhớ một công thức nhưng chưa biết khi nào nên sử dụng. Bạn có thể nhận được một câu trả lời chính xác nhưng vẫn chưa thể tự mình suy luận.
+
+Trong một thế giới mà thông tin ngày càng dễ tiếp cận, việc có được câu trả lời không còn là trở ngại duy nhất. Thách thức nằm ở cách chúng ta biến thông tin thành sự hiểu biết.
+
+**mental-model-first** được tạo ra với một mục tiêu: giúp AI xây dựng sự hiểu biết cùng người học, thay vì chỉ cung cấp lời giải thích.
+
+Bắt đầu từ những gì bạn đã biết. Khám phá những mối liên hệ. Hiểu cách mọi thứ vận hành. Và từng bước hình thành khả năng tư duy độc lập.
+
+**From Chaos to Clarity.**
+
+Understand deeply. Think independently.
+
+*Visualization helps you see.*  
+*A mental model helps you understand.*
+
+## Trải nghiệm sự khác biệt
+
+**Tại sao chia cho ½ lại làm một số tăng gấp đôi?**
+
+Bình thường, khi thực hiện phép chia, chúng ta thường nghĩ kết quả sẽ nhỏ đi. Nhưng tại sao 3 chia cho ½ lại bằng 6?
+
+**Without Skill:** Muốn chia cho một phân số, ta nhân với nghịch đảo của phân số đó: 3 ÷ ½ = 3 × 2 = 6.
+
+**With Skill:** Hãy tưởng tượng bạn có 3 ly nước, mỗi ly chứa 1 lít. Bây giờ, bạn rót toàn bộ nước sang những chiếc ly nhỏ hơn, mỗi ly chỉ chứa nửa lít.
+
+<p align="center">
+  <img src="assets/visuals/experience-the-difference.gif" width="1000" alt="So sánh: Without Skill — ghi nhớ 3 ÷ ½ = 3 × 2 = 6. With Skill — ba ly đầy, mỗi ly 1 lít, lần lượt chia thành sáu ly đầy, mỗi ly 0,5 lít. Tổng lượng nước vẫn là 3 lít.">
+</p>
+
+Từ 3 ly lớn, bạn có được 6 ly nhỏ.
+
+**Lượng nước không tăng lên. Chỉ có số lượng ly tăng lên vì mỗi ly chứa ít nước hơn.**
+
+Đó chính là lý do tại sao 3 chia cho ½ lại bằng 6.
+
+*Ví dụ minh họa phương pháp, không phải kết quả benchmark.*
+
+## Sự tò mò không có giới hạn
+
+<p align="center">
+  <img src="assets/visuals/curiosity-vi.svg" width="900" alt="mental-model-first kết nối sự hiểu biết với khoa học, kinh tế, tâm lý học, đời sống, công nghệ và toán học.">
+</p>
+
+<details>
+<summary>Khám phá các câu hỏi gợi ý</summary>
+
+- **Khoa học:** Tại sao nước đá nổi trên mặt nước?
+- **Kinh tế:** Tại sao lạm phát làm giảm sức mua?
+- **Tâm lý học:** Tại sao đôi khi chúng ta trì hoãn?
+- **Toán học:** Tại sao chia cho phân số lại nhân với nghịch đảo?
+- **Công nghệ:** Tại sao Java cần bytecode?
+- **Đời sống:** Tại sao nồi áp suất nấu thức ăn nhanh hơn?
+
+</details>
+
+## Phương pháp
+
+![Từ kiến thức đã biết đến vấn đề, mô hình, thuật ngữ và vận dụng](assets/visuals/methodology-vi.svg)
+
+Đây là các bước có thể sử dụng linh hoạt, không phải khuôn mẫu bắt buộc. Skill thích nghi theo câu hỏi, bối cảnh và độ sâu người học cần; câu hỏi đơn giản có thể được trả lời trực tiếp.
+
+Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/methodology.md) và [hướng dẫn trực quan hóa](skills/mental-model-first/references/visual-design.md).
+
+## Cài đặt
+
+Skill không cần API key, server hoặc dependency riêng.
+
+| Nền tảng | Hướng dẫn |
 |---|---|
-| Codex | [Install](installation/codex.md) |
-| ChatGPT | [Install](installation/chatgpt.md) |
-| Claude | [Install](installation/claude.md) |
-| Claude Code | [Install](installation/claude-code.md) |
-| Cursor | [Install](installation/cursor.md) |
-| GitHub Copilot | [Install](installation/github-copilot.md) |
-| Other agents | [Install](installation/generic.md) |
+| Codex | [Cài đặt](installation/codex.md) |
+| ChatGPT | [Cài đặt](installation/chatgpt.md) |
+| Claude | [Cài đặt](installation/claude.md) |
+| Claude Code | [Cài đặt](installation/claude-code.md) |
+| Cursor | [Cài đặt](installation/cursor.md) |
+| GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
+| Agent khác | [Cài đặt](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Đóng gói skill ZIP](installation/packaging.md) · [Trạng thái kiểm thử](evaluations/compatibility-matrix.md)
+[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Đóng gói skill ZIP](installation/packaging.md)
 
-Các hướng dẫn chưa được kiểm thử thực tế.
+Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
+
+## Đánh giá
+
+Dễ đọc không đồng nghĩa với đã hiểu. Quy trình đánh giá hướng tới độ chính xác, rõ ràng, hiểu cơ chế, thích nghi ngữ cảnh, hiệu quả và khả năng áp dụng kiến thức.
+
+Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark hay kết luận tương thích đa nền tảng.
+
+[Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
 
 ## Điểm mới v0.2.0-alpha
 
 Dẫn dắt suy luận, kiểm soát độ sâu, diễn đạt tự nhiên và chủ động trực quan hóa phù hợp nền tảng. Đây là giả thuyết cải tiến từ một quan sát ban đầu, chưa được kiểm chứng.
 
-## Credits
+## Behind the project
 
-- [@lhducc](https://github.com/lhducc): người khởi xướng, quản trị dự án, testing, feedback và chia sẻ cộng đồng.
-- ChatGPT: đối tác AI thiết kế phương pháp, phát triển skill, tài liệu và quy trình đánh giá.
+Created by [@lhducc](https://github.com/lhducc).
 
-Dự án độc lập, không phải sản phẩm chính thức của OpenAI. Giấy phép đang chờ chủ dự án lựa chọn.
+Born from a simple question: **Can AI help us understand better, not just answer faster?**
+
+Developed with OpenAI's ChatGPT.
+
+## Giấy phép
+
+Dự án độc lập, không phải sản phẩm chính thức của OpenAI. Giấy phép đang chờ lựa chọn; repo public không tự động cấp quyền tái sử dụng mã nguồn.
+
+[Nhận diện thương hiệu](BRAND.md) · [English README](README.md)
