@@ -34,15 +34,21 @@ Start with what you already know. Discover meaningful connections. Understand ho
 
 **Why does dividing by one-half double a number?**
 
+We often expect division to make a number smaller. So why does 3 divided by ½ give us 6?
+
+**Without Skill:** To divide by a fraction, multiply by its reciprocal: 3 ÷ ½ = 3 × 2 = 6.
+
+**With Skill:** Imagine you have three glasses of water, each holding one liter. Now pour all that water into smaller glasses, each holding only half a liter.
+
 <p align="center">
   <img src="assets/visuals/experience-the-difference.gif" width="1000" alt="Comparison: Without Skill — remember 3 ÷ ½ = 3 × 2 = 6. With Skill — three full one-liter glasses each split into two full half-liter glasses. The total remains three liters.">
 </p>
 
-**Without Skill:** To divide by a fraction, multiply by its reciprocal.
+Three large glasses of water fill six smaller glasses.
 
-**With Skill:** Each liter fills two half-liter glasses. Three liters fill six. Division asks how many half-liter portions fit into three liters.
+**The amount of water stays the same. You simply need more glasses because each holds less water.**
 
-**Try it yourself:** What if each glass holds only a quarter of a liter?
+That's why 3 divided by ½ equals 6.
 
 *An illustration of the method, not a benchmark result.*
 

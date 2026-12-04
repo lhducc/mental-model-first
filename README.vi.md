@@ -34,15 +34,21 @@ Bắt đầu từ những gì bạn đã biết. Khám phá những mối liên 
 
 **Tại sao chia cho ½ lại làm một số tăng gấp đôi?**
 
+Bình thường, khi thực hiện phép chia, chúng ta thường nghĩ kết quả sẽ nhỏ đi. Nhưng tại sao 3 chia cho ½ lại bằng 6?
+
+**Without Skill:** Muốn chia cho một phân số, ta nhân với nghịch đảo của phân số đó: 3 ÷ ½ = 3 × 2 = 6.
+
+**With Skill:** Hãy tưởng tượng bạn có 3 ly nước, mỗi ly chứa 1 lít. Bây giờ, bạn rót toàn bộ nước sang những chiếc ly nhỏ hơn, mỗi ly chỉ chứa nửa lít.
+
 <p align="center">
   <img src="assets/visuals/experience-the-difference.gif" width="1000" alt="So sánh: Without Skill — ghi nhớ 3 ÷ ½ = 3 × 2 = 6. With Skill — ba ly đầy, mỗi ly 1 lít, lần lượt chia thành sáu ly đầy, mỗi ly 0,5 lít. Tổng lượng nước vẫn là 3 lít.">
 </p>
 
-**Without Skill:** Chia cho phân số thì nhân với nghịch đảo.
+Từ 3 ly lớn, bạn có được 6 ly nhỏ.
 
-**With Skill:** Mỗi lít nước rót đầy hai ly nửa lít. Vậy ba lít rót đầy sáu ly. Phép chia đang hỏi có bao nhiêu phần ½ lít trong 3 lít nước.
+**Lượng nước không tăng lên. Chỉ có số lượng ly tăng lên vì mỗi ly chứa ít nước hơn.**
 
-**Thử vận dụng:** Nếu mỗi ly chỉ chứa ¼ lít, bạn có thể tự suy ra kết quả không?
+Đó chính là lý do tại sao 3 chia cho ½ lại bằng 6.
 
 *Ví dụ minh họa phương pháp, không phải kết quả benchmark.*
 
