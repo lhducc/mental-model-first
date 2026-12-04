@@ -65,7 +65,7 @@ Show meaningful relationships, not decorative complexity. Use clean composition,
 
 ## Educational motion and public copy
 
-Use motion only when change over time makes the underlying relationship easier to see. Show the starting quantities, their transformation and the resulting quantities; keep units visible and preserve factual relationships. Use an accessible text equivalent. The fraction-division GIF is an authored teaching illustration, not a captured agent response.
+Use motion only when change over time makes the underlying relationship easier to see. Show the starting quantities, their transformation and the resulting quantities; keep units visible and preserve factual relationships. Use an accessible text equivalent. The fraction-division GIF and its branded side-by-side derivative (`assets/visuals/experience-the-difference.gif`) are authored teaching illustrations, not captured agent responses. The public comparison uses one continuous Chaos Black canvas, a restrained divider, a neutral static rule on the left and Clarity Aqua emphasizing the changing quantities on the right. The English graphic labels are shared across README editions; localized text provides the equivalent explanation.
 
 Public-facing copy should introduce what the skill does, not explain internal positioning decisions. Keep development context in project documentation. Use radial relationship diagrams for cross-disciplinary positioning and keep example prompts available as readable text.
 
