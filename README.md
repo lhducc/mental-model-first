@@ -12,6 +12,24 @@ Many explanations begin with a definition that requires the learner to understan
 
 The goal is independent reasoning, not merely simpler vocabulary or prettier answers.
 
+## Quick start
+
+Choose your platform:
+
+| Platform | Guide |
+|---|---|
+| Codex | [Install](installation/codex.md) |
+| ChatGPT | [Install](installation/chatgpt.md) |
+| Claude | [Install](installation/claude.md) |
+| Claude Code | [Install](installation/claude-code.md) |
+| Cursor | [Install](installation/cursor.md) |
+| GitHub Copilot | [Install](installation/github-copilot.md) |
+| Other agents | [Install](installation/generic.md) |
+
+[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Build uploadable skill ZIP](installation/packaging.md) · [Compatibility status](evaluations/compatibility-matrix.md)
+
+Installation guides are documentation-based; runtime verification is pending.
+
 ## Try the skill
 
 Clone this repository:
