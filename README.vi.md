@@ -30,6 +30,11 @@ Bắt đầu từ những gì bạn đã biết. Khám phá những mối liên 
 
 **From Chaos to Clarity.**
 
+Understand deeply. Think independently.
+
+*Visualization helps you see.*  
+*A mental model helps you understand.*
+
 ## Trải nghiệm sự khác biệt
 
 **Tại sao chia cho ½ lại làm một số tăng gấp đôi?**
