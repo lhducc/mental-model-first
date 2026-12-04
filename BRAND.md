@@ -63,6 +63,12 @@ Target: logo formed within 3–4 seconds, total duration approximately 5 seconds
 
 Show meaningful relationships, not decorative complexity. Use clean composition, restrained accent color, labeled flows and readable hierarchy. Avoid generic AI brains, layered app icons, stock gradients, excessive glow, unlabelled arrows and imagery that substitutes for explanation.
 
+## Educational motion and public copy
+
+Use motion only when change over time makes the underlying relationship easier to see. Show the starting quantities, their transformation and the resulting quantities; keep units visible and preserve factual relationships. Use an accessible text equivalent. The fraction-division GIF is an authored teaching illustration, not a captured agent response.
+
+Public-facing copy should introduce what the skill does, not explain internal positioning decisions. Keep development context in project documentation. Use radial relationship diagrams for cross-disciplinary positioning and keep example prompts available as readable text.
+
 ## Voice
 
 Intelligent, not complicated. Confident, not arrogant. Clear, not oversimplified. Speak to curious people, not only developers. Start with the reader's question; distinguish illustration, hypothesis and evidence. Never imply proven learning gains or platform compatibility without recorded tests.
@@ -77,4 +83,4 @@ Repository asset locations:
 
 The raster artwork and motion v3 files are now in the repository. See [asset handoff](ASSET-HANDOFF.md) for naming and provenance. The corrected light avatar is regenerated raster artwork, not an exact geometric equivalent. A dedicated light logomark, editable master SVG, favicon and small-size QA, social preview, and trademark review remain pending. Do not publish an approximate vector as the approved original.
 
-`assets/visuals/` contains authored bilingual explanatory SVGs. These are not master logo vectors. The README uses the existing GIF as its hero, with static logo and MP4 links. Diagrams use a fixed dark canvas for both GitHub themes; verify rendering and readability on desktop and mobile.
+`assets/visuals/` contains authored bilingual explanatory SVGs. These are not master logo vectors. The README uses the approved GIF as its hero; static and MP4 assets remain in the asset registry rather than the public hero navigation. Diagrams use a fixed dark canvas for both GitHub themes; verify rendering and readability on desktop and mobile.

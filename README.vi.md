@@ -6,13 +6,11 @@
 
 *Hiểu sâu bản chất. Hình thành tư duy độc lập.*
 
-Agent Skill thử nghiệm dành cho bất kỳ ai tò mò về cách mọi thứ vận hành, không giới hạn trong công nghệ.
+Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
 **v0.2.0-alpha · Đang trong giai đoạn đánh giá**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
-
-[Logo tĩnh](assets/brand/lockup-horizontal-dark.png) · [Video animation](assets/motion/untangling-v3.mp4)
 
 </div>
 
@@ -30,37 +28,43 @@ Trong một thế giới mà thông tin ngày càng dễ tiếp cận, việc c�
 
 Bắt đầu từ những gì bạn đã biết. Khám phá những mối liên hệ. Hiểu cách mọi thứ vận hành. Và từng bước hình thành khả năng tư duy độc lập.
 
-Không giới hạn lĩnh vực. Không áp đặt một khuôn mẫu học tập duy nhất.
-
 **From Chaos to Clarity.**
 
 ## Trải nghiệm sự khác biệt
 
-**Tại sao chia cho 1/2 lại làm một số tăng gấp đôi?**
+**Tại sao chia cho ½ lại làm một số tăng gấp đôi?**
 
-Ví dụ minh họa được biên soạn cho README, **không phải kết quả benchmark**.
+**Biết quy tắc:** 3 ÷ ½ = 3 × 2 = 6. Chia cho phân số thì nhân với nghịch đảo.
 
-![So sánh ghi nhớ quy tắc và hiểu mối liên hệ bằng sáu cốc nửa lít](assets/visuals/knowing-understanding-vi.svg)
+**Hiểu bản chất:** Nếu có ba ly nước, mỗi ly 1 lít, bạn rót được bao nhiêu ly ½ lít?
 
-| Giải thích từ định nghĩa | Mental-model-first |
-|---|---|
-| Muốn chia cho một phân số, ta nhân với nghịch đảo của nó: 3 ÷ ½ = 3 × 2 = 6. | Tưởng tượng bạn có ba lít nước và những chiếc cốc chứa nửa lít. Mỗi lít rót được hai cốc, vậy ba lít rót được sáu cốc. |
-| Chia cho ½ tương đương với nhân 2. | Phép chia ở đây hỏi có bao nhiêu phần nửa lít trong tổng lượng nước. Từ mối liên hệ đó, ta hiểu được vì sao 3 ÷ ½ = 6. |
+<p align="center">
+  <img src="assets/visuals/fraction-division.gif" width="720" alt="Ba ly đầy, mỗi ly 1 lít, lần lượt chia thành sáu ly đầy, mỗi ly 0,5 lít. Tổng lượng nước vẫn là 3 lít. 3 chia 0,5 bằng 6.">
+</p>
 
-Bây giờ, nếu mỗi cốc chỉ chứa một phần tư lít thì ba lít nước rót được bao nhiêu cốc? Mục tiêu là tự suy luận từ cùng một mô hình tư duy, thay vì chỉ nhớ quy tắc.
+Mỗi lít rót đầy hai ly nửa lít. Ba lít rót đầy sáu ly. Phép chia đang hỏi có bao nhiêu phần ½ lít trong 3 lít nước.
+
+Nếu mỗi ly chỉ chứa ¼ lít, bạn có thể tự suy ra kết quả không?
+
+*Ví dụ minh họa phương pháp, không phải kết quả benchmark.*
 
 ## Sự tò mò không có giới hạn
 
-| Lĩnh vực | Thử hỏi |
-|---|---|
-| Khoa học | Tại sao nước đá nổi trên mặt nước? |
-| Kinh tế | Tại sao lạm phát làm giảm sức mua? |
-| Tâm lý học | Tại sao đôi khi chúng ta trì hoãn? |
-| Toán học | Tại sao chia cho phân số lại nhân với nghịch đảo? |
-| Công nghệ | Tại sao Java cần bytecode? |
-| Đời sống | Tại sao nồi áp suất nấu thức ăn nhanh hơn? |
+<p align="center">
+  <img src="assets/visuals/curiosity-vi.svg" width="900" alt="mental-model-first kết nối sự hiểu biết với khoa học, kinh tế, tâm lý học, đời sống, công nghệ và toán học.">
+</p>
 
-Đây là các câu hỏi gợi ý để trải nghiệm, chưa phải kết quả kiểm thử hoặc cam kết hiệu quả trong mọi lĩnh vực.
+<details>
+<summary>Khám phá các câu hỏi gợi ý</summary>
+
+- **Khoa học:** Tại sao nước đá nổi trên mặt nước?
+- **Kinh tế:** Tại sao lạm phát làm giảm sức mua?
+- **Tâm lý học:** Tại sao đôi khi chúng ta trì hoãn?
+- **Toán học:** Tại sao chia cho phân số lại nhân với nghịch đảo?
+- **Công nghệ:** Tại sao Java cần bytecode?
+- **Đời sống:** Tại sao nồi áp suất nấu thức ăn nhanh hơn?
+
+</details>
 
 ## Phương pháp
 

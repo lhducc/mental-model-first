@@ -6,13 +6,11 @@
 
 *Understand deeply. Think independently.*
 
-An experimental Agent Skill for anyone curious about how things work — across disciplines, not just technology.
+An Agent Skill that helps AI explain complex concepts through intuitive, accurate mental models.
 
 **v0.2.0-alpha · Human evaluation in progress**
 
 [Get started](#get-started) · [How it works](#how-it-works) · [Evaluations](#evaluations) · [Tiếng Việt](README.vi.md)
-
-[Static logo](assets/brand/lockup-horizontal-dark.png) · [Motion video](assets/motion/untangling-v3.mp4)
 
 </div>
 
@@ -30,37 +28,43 @@ In a world where information is increasingly accessible, finding answers is no l
 
 Start with what you already know. Discover meaningful connections. Understand how things work. Develop the ability to think independently.
 
-Across disciplines. Without a rigid learning template.
-
 **From Chaos to Clarity.**
 
 ## Experience the difference
 
 **Why does dividing by one-half double a number?**
 
-The following is an authored illustration of the method, **not a recorded model comparison**.
+**Know the rule:** 3 ÷ ½ = 3 × 2 = 6. To divide by a fraction, multiply by its reciprocal.
 
-![Comparison of memorizing a rule and understanding it through six half-liter cups](assets/visuals/knowing-understanding-en.svg)
+**Understand why:** If you have three glasses of water, each holding one liter, how many half-liter glasses can you fill?
 
-| Definition-first approach | Mental-model-first approach |
-|---|---|
-| To divide by a fraction, multiply by its reciprocal: 3 ÷ ½ = 3 × 2 = 6. | Imagine three liters of water and cups that hold half a liter each. Each liter fills two cups, so three liters fill six cups. |
-| Dividing by ½ is equivalent to multiplying by 2. | Division here asks how many half-liter portions fit into the total. The rule follows from that relationship: 3 ÷ ½ = 6. |
+<p align="center">
+  <img src="assets/visuals/fraction-division.gif" width="720" alt="Three full one-liter glasses each split into two full half-liter glasses. The total stays three liters. Three divided by 0.5 equals six.">
+</p>
 
-Now try a new situation: how many quarter-liter cups can you fill with three liters? The aim is to reason from the same mental model rather than simply recall a rule.
+Each liter fills two half-liter glasses. Three liters fill six. Division asks how many half-liter portions fit into three liters.
+
+What if each glass holds only a quarter of a liter? Can you work out the answer yourself?
+
+*An illustration of the method, not a benchmark result.*
 
 ## Curiosity has no boundaries
 
-| Field | Try asking |
-|---|---|
-| Science | Why does ice float on water? |
-| Economics | Why does inflation reduce purchasing power? |
-| Psychology | Why do we sometimes procrastinate? |
-| Mathematics | Why does dividing by a fraction involve its reciprocal? |
-| Technology | Why does Java need bytecode? |
-| Everyday life | Why does a pressure cooker cook food faster? |
+<p align="center">
+  <img src="assets/visuals/curiosity-en.svg" width="900" alt="mental-model-first connects understanding with science, economics, psychology, everyday life, technology and mathematics.">
+</p>
 
-These are suggested learning prompts, not evaluated results or guarantees of performance in every discipline.
+<details>
+<summary>Explore example questions</summary>
+
+- **Science:** Why does ice float on water?
+- **Economics:** Why does inflation reduce purchasing power?
+- **Psychology:** Why do we sometimes procrastinate?
+- **Mathematics:** Why does dividing by a fraction involve its reciprocal?
+- **Technology:** Why does Java need bytecode?
+- **Everyday life:** Why does a pressure cooker cook food faster?
+
+</details>
 
 ## How it works
 
