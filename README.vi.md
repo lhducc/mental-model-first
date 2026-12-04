@@ -1,0 +1,21 @@
+# Mental Model First
+
+> Hiểu sâu bản chất. Hình thành tư duy độc lập.
+
+Một Agent Skill thử nghiệm giúp AI giải thích kiến thức phức tạp theo cách tự nhiên, trực quan và chính xác.
+
+Phiên bản: v0.1.0-alpha — chưa được kiểm chứng qua testing.
+
+Thay vì bắt đầu bằng định nghĩa khó hiểu, skill ưu tiên tình huống quen thuộc, xây dựng kiến thức từng bước, giải thích cơ chế rồi chuẩn hóa thuật ngữ. Phương pháp linh hoạt theo người học, không bắt buộc mọi câu trả lời có cùng bố cục.
+
+- [Hướng dẫn skill](skills/mental-model-first/SKILL.md)
+- [Quy trình testing](evaluations/README.md)
+- [Phương pháp](framework/methodology.md)
+- [README tiếng Anh và hướng dẫn cài đặt](README.md)
+
+## Credits
+
+- [@lhducc](https://github.com/lhducc): người khởi xướng, quản trị dự án, testing, feedback và chia sẻ cộng đồng.
+- ChatGPT: đối tác AI thiết kế phương pháp, phát triển skill, tài liệu và quy trình đánh giá.
+
+Dự án độc lập, không phải sản phẩm chính thức của OpenAI. Giấy phép đang chờ chủ dự án lựa chọn.
