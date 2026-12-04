@@ -30,6 +30,11 @@ Start with what you already know. Discover meaningful connections. Understand ho
 
 **From Chaos to Clarity.**
 
+Understand deeply. Think independently.
+
+*Visualization helps you see.*  
+*A mental model helps you understand.*
+
 ## Experience the difference
 
 **Why does dividing by one-half double a number?**
