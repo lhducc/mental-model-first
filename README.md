@@ -4,7 +4,7 @@
 
 An experimental Agent Skill for making complex knowledge feel natural to understand — without sacrificing accuracy.
 
-**Status: v0.1.0-alpha — awaiting human evaluation.**
+**Status: v0.2.0-alpha — awaiting human evaluation.**
 
 ## Why?
 
@@ -41,6 +41,10 @@ git clone https://github.com/lhducc/mental-model-first.git
 Copy the entire [skill directory](skills/mental-model-first/) into your agent's supported skill location. Consult your agent's installation documentation. For a manual trial, provide SKILL.md and its referenced files as instructions in a fresh conversation. Native skill discovery and manual prompting are different testing modes.
 
 Ask a natural question, such as “Why does WooCommerce need WordPress?” or “Why does Java need bytecode?”
+
+## What's new in v0.2.0-alpha
+
+Guided discovery, progressive depth control, natural language and proactive, host-aware visual design. These changes are hypotheses from a single qualitative baseline, not proven improvements. See [visual design](skills/mental-model-first/references/visual-design.md).
 
 ## Development
 
