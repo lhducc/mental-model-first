@@ -8,7 +8,31 @@
 - Tagline: **From Chaos to Clarity.**
 - Mission: Understand deeply. Think independently.
 - Core idea: design understanding, not just explanations.
+- Audience: anyone who wants to understand something, regardless of discipline or professional background.
+- Origin: a practical need to understand technical concepts. This is the project's starting point, not its audience boundary.
 - Approved concept: **The Untangling** — intersecting, tapered ribbons resolve into a clear flowing form, with an aqua four-point insight star at the right. Preserve the approved artwork's asymmetry, crossings, taper and star position. Do not substitute a generic infinity symbol, layered squares, or a new AI-generated interpretation.
+
+## Positioning and storytelling
+
+Mental-model-first is a general-purpose conceptual learning skill, initially inspired by technical learning. Its ambition is cross-disciplinary; its demonstrated effectiveness must be established by evaluation, not branding claims.
+
+- Opening message: **Knowing isn't understanding.**
+- Lead with universal learning experiences, not programming jargon or a specific profession.
+- Use relatable examples from science, mathematics, economics, psychology, technology and everyday life. Match examples to the actual learner.
+- Treat authored demonstrations as illustrations, not measured before/after results.
+- Do not position the skill as a programming tutor or claim proven learning gains across disciplines.
+
+## Attribution
+
+Use the following concise, shared attribution in both README editions:
+
+Created by [@lhducc](https://github.com/lhducc).
+
+Born from a simple question: **Can AI help us understand better, not just answer faster?**
+
+Developed with OpenAI's ChatGPT.
+
+Do not assign inflated titles to the AI or enumerate internal responsibilities in public-facing credits. Retain a brief independent-project disclaimer and license status elsewhere in the README.
 
 ## Color
 
@@ -41,7 +65,7 @@ Show meaningful relationships, not decorative complexity. Use clean composition,
 
 ## Voice
 
-Intelligent, not complicated. Confident, not arrogant. Clear, not oversimplified. Start with the reader's question; distinguish illustration, hypothesis and evidence. Never imply proven learning gains or platform compatibility without recorded tests.
+Intelligent, not complicated. Confident, not arrogant. Clear, not oversimplified. Speak to curious people, not only developers. Start with the reader's question; distinguish illustration, hypothesis and evidence. Never imply proven learning gains or platform compatibility without recorded tests.
 
 ## Asset registry
 

@@ -6,7 +6,7 @@
 
 *Understand deeply. Think independently.*
 
-An experimental Agent Skill that helps AI build understanding, not just deliver explanations.
+An experimental Agent Skill for anyone curious about how things work — across disciplines, not just technology.
 
 **v0.2.0-alpha · Human evaluation in progress**
 
@@ -18,24 +18,45 @@ An experimental Agent Skill that helps AI build understanding, not just deliver 
 
 ## Knowing isn't understanding.
 
-Imagine asking why Java needs bytecode. An answer begins with JVM, intermediate representation and JIT compilation. Each term may be accurate, yet each introduces another thing you need to understand first.
+Have you ever read an explanation, understood every sentence, yet struggled to answer when the same question was asked differently?
 
-What if the explanation began with a problem you could already picture: running the same program on machines with different execution environments?
+You can know a definition without understanding why it is true. You can memorize a formula without knowing when to use it. You can receive a correct answer without being able to reason independently.
 
-Now there is a reason to introduce a portable intermediate representation, a runtime and eventually the precise terminology.
+In a world where information is increasingly accessible, finding answers is no longer the only challenge. The challenge is turning information into understanding.
 
-That is the idea behind Mental Model First: connect what you know to what you need to understand, then make the explanation technically precise.
+**mental-model-first** was created with one goal: to help AI build understanding with the learner, rather than simply deliver explanations.
+
+Start with what you already know. Discover meaningful connections. Understand how things work. Develop the ability to think independently.
+
+Across disciplines. Without a rigid learning template.
+
+**From Chaos to Clarity.**
 
 ## Experience the difference
+
+**Why does dividing by one-half double a number?**
 
 The following is an authored illustration of the method, **not a recorded model comparison**.
 
 | Definition-first approach | Mental-model-first approach |
 |---|---|
-| An index is an auxiliary data structure used to accelerate database retrieval. | Imagine finding one customer in a million records. Without a suitable lookup structure, the database may need to examine many records. An index can give it a faster route to relevant rows. |
-| Index maintenance introduces write overhead. | When a customer is added or an indexed value changes, the database must also maintain the index. Faster lookup can come at the cost of additional write work. |
+| To divide by a fraction, multiply by its reciprocal: 3 ÷ ½ = 3 × 2 = 6. | Imagine three liters of water and cups that hold half a liter each. Each liter fills two cups, so three liters fill six cups. |
+| Dividing by ½ is equivalent to multiplying by 2. | Division here asks how many half-liter portions fit into the total. The rule follows from that relationship: 3 ÷ ½ = 6. |
 
-The goal is not to avoid definitions. It is to give them a mental anchor, so the learner can reason about a new scenario — for example, whether an index is useful on a write-heavy table.
+Now try a new situation: how many quarter-liter cups can you fill with three liters? The aim is to reason from the same mental model rather than simply recall a rule.
+
+## Curiosity has no boundaries
+
+| Field | Try asking |
+|---|---|
+| Science | Why does ice float on water? |
+| Economics | Why does inflation reduce purchasing power? |
+| Psychology | Why do we sometimes procrastinate? |
+| Mathematics | Why does dividing by a fraction involve its reciprocal? |
+| Technology | Why does Java need bytecode? |
+| Everyday life | Why does a pressure cooker cook food faster? |
+
+These are suggested learning prompts, not evaluated results or guarantees of performance in every discipline.
 
 ## How it works
 
@@ -81,7 +102,7 @@ Copy the entire [skill directory](skills/mental-model-first/) into your agent's 
 
 [Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
 
-Try asking: “Why does Java need bytecode?” or “Why do database indexes speed up queries but slow down some writes?”
+Choose any question from the examples above, or bring your own curiosity.
 
 ## Evaluations
 
@@ -105,13 +126,14 @@ Guided discovery, progressive depth control, natural language and proactive host
 | [evaluations/](evaluations/README.md) | Evaluation protocol and compatibility |
 | [BRAND.md](BRAND.md) | Brand and motion direction |
 
-## Credits
+## Behind the project
 
-- **[@lhducc](https://github.com/lhducc) — Project Founder & Human Maintainer:** originated the learning need and shaped the approach through feedback; leads human testing, community sharing and release decisions.
-- **ChatGPT — AI Skill Architect & Development Partner:** drafts the methodology, skill, documentation and evaluation protocol, and assists with revisions based on human feedback.
+Created by [@lhducc](https://github.com/lhducc).
 
-An independently initiated human–AI collaboration, not an official OpenAI project. Human maintainers retain responsibility for releases and decisions.
+Born from a simple question: **Can AI help us understand better, not just answer faster?**
+
+Developed with OpenAI's ChatGPT.
 
 ## License
 
-License selection is pending maintainer approval. Public visibility alone does not grant open-source reuse rights.
+This is an independent project, not an official OpenAI project. License selection is pending maintainer approval. Public visibility alone does not grant open-source reuse rights.

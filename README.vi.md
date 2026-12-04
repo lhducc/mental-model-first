@@ -6,7 +6,7 @@
 
 *Hiểu sâu bản chất. Hình thành tư duy độc lập.*
 
-Agent Skill thử nghiệm giúp AI xây dựng sự hiểu biết thay vì chỉ cung cấp lời giải thích.
+Agent Skill thử nghiệm dành cho bất kỳ ai tò mò về cách mọi thứ vận hành, không giới hạn trong công nghệ.
 
 **v0.2.0-alpha · Đang trong giai đoạn đánh giá**
 
@@ -18,22 +18,45 @@ Agent Skill thử nghiệm giúp AI xây dựng sự hiểu biết thay vì ch�
 
 ## Biết chưa chắc đã hiểu.
 
-Hãy tưởng tượng bạn hỏi tại sao Java cần bytecode. Câu trả lời bắt đầu bằng JVM, mã trung gian và JIT. Các thuật ngữ có thể đúng, nhưng mỗi thuật ngữ lại đòi hỏi bạn hiểu thêm một thứ khác.
+Bạn đã bao giờ đọc một lời giải thích, hiểu từng câu chữ, nhưng khi được hỏi lại bằng một cách khác thì không biết phải trả lời như thế nào?
 
-Nếu bắt đầu bằng một vấn đề quen thuộc — chạy cùng một chương trình trên nhiều môi trường thực thi khác nhau — bạn sẽ có lý do để tìm hiểu mã trung gian và runtime trước khi đi sâu vào định nghĩa.
+Bạn có thể biết một định nghĩa nhưng chưa hiểu tại sao nó đúng. Bạn có thể nhớ một công thức nhưng chưa biết khi nào nên sử dụng. Bạn có thể nhận được một câu trả lời chính xác nhưng vẫn chưa thể tự mình suy luận.
 
-Đó là tinh thần của Mental Model First: xây dựng cầu nối từ kiến thức đã có đến kiến thức cần hiểu, rồi chuẩn hóa bằng thuật ngữ chính xác.
+Trong một thế giới mà thông tin ngày càng dễ tiếp cận, việc có được câu trả lời không còn là trở ngại duy nhất. Thách thức nằm ở cách chúng ta biến thông tin thành sự hiểu biết.
+
+**mental-model-first** được tạo ra với một mục tiêu: giúp AI xây dựng sự hiểu biết cùng người học, thay vì chỉ cung cấp lời giải thích.
+
+Bắt đầu từ những gì bạn đã biết. Khám phá những mối liên hệ. Hiểu cách mọi thứ vận hành. Và từng bước hình thành khả năng tư duy độc lập.
+
+Không giới hạn lĩnh vực. Không áp đặt một khuôn mẫu học tập duy nhất.
+
+**From Chaos to Clarity.**
 
 ## Trải nghiệm sự khác biệt
 
-Ví dụ minh họa do tác giả biên soạn, **không phải kết quả benchmark**:
+**Tại sao chia cho 1/2 lại làm một số tăng gấp đôi?**
+
+Ví dụ minh họa được biên soạn cho README, **không phải kết quả benchmark**.
 
 | Giải thích từ định nghĩa | Mental-model-first |
 |---|---|
-| Index là cấu trúc dữ liệu phụ trợ giúp truy xuất dữ liệu nhanh hơn. | Tưởng tượng tìm một khách hàng trong một triệu bản ghi. Index phù hợp có thể giúp database tìm đến các dòng liên quan nhanh hơn. |
-| Duy trì index làm tăng chi phí ghi. | Khi thêm khách hàng hoặc sửa giá trị đã được đánh index, database cũng phải cập nhật index. Tìm nhanh hơn có thể đánh đổi bằng thêm công việc khi ghi. |
+| Muốn chia cho một phân số, ta nhân với nghịch đảo của nó: 3 ÷ ½ = 3 × 2 = 6. | Tưởng tượng bạn có ba lít nước và những chiếc cốc chứa nửa lít. Mỗi lít rót được hai cốc, vậy ba lít rót được sáu cốc. |
+| Chia cho ½ tương đương với nhân 2. | Phép chia ở đây hỏi có bao nhiêu phần nửa lít trong tổng lượng nước. Từ mối liên hệ đó, ta hiểu được vì sao 3 ÷ ½ = 6. |
 
-Mục tiêu là giúp người học tự suy luận được, chẳng hạn khi cân nhắc tạo index cho bảng thường xuyên ghi dữ liệu.
+Bây giờ, nếu mỗi cốc chỉ chứa một phần tư lít thì ba lít nước rót được bao nhiêu cốc? Mục tiêu là tự suy luận từ cùng một mô hình tư duy, thay vì chỉ nhớ quy tắc.
+
+## Sự tò mò không có giới hạn
+
+| Lĩnh vực | Thử hỏi |
+|---|---|
+| Khoa học | Tại sao nước đá nổi trên mặt nước? |
+| Kinh tế | Tại sao lạm phát làm giảm sức mua? |
+| Tâm lý học | Tại sao đôi khi chúng ta trì hoãn? |
+| Toán học | Tại sao chia cho phân số lại nhân với nghịch đảo? |
+| Công nghệ | Tại sao Java cần bytecode? |
+| Đời sống | Tại sao nồi áp suất nấu thức ăn nhanh hơn? |
+
+Đây là các câu hỏi gợi ý để trải nghiệm, chưa phải kết quả kiểm thử hoặc cam kết hiệu quả trong mọi lĩnh vực.
 
 ## Phương pháp
 
@@ -79,11 +102,16 @@ Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark ha
 
 Dẫn dắt suy luận, kiểm soát độ sâu, diễn đạt tự nhiên và chủ động trực quan hóa phù hợp nền tảng. Đây là giả thuyết cải tiến từ một quan sát ban đầu, chưa được kiểm chứng.
 
-## Credits
+## Behind the project
 
-- **[@lhducc](https://github.com/lhducc):** người khởi xướng và quản trị dự án, testing, feedback và chia sẻ cộng đồng.
-- **ChatGPT:** đối tác AI thiết kế phương pháp, phát triển skill, tài liệu và quy trình đánh giá.
+Created by [@lhducc](https://github.com/lhducc).
 
-Dự án độc lập, không phải sản phẩm chính thức của OpenAI. Người quản trị chịu trách nhiệm về quyết định phát hành. Giấy phép đang chờ lựa chọn; repo public không tự động cấp quyền tái sử dụng mã nguồn.
+Born from a simple question: **Can AI help us understand better, not just answer faster?**
+
+Developed with OpenAI's ChatGPT.
+
+## Giấy phép
+
+Dự án độc lập, không phải sản phẩm chính thức của OpenAI. Giấy phép đang chờ lựa chọn; repo public không tự động cấp quyền tái sử dụng mã nguồn.
 
 [Nhận diện thương hiệu](BRAND.md) · [English README](README.md)
