@@ -13,6 +13,24 @@ Thay vì bắt đầu bằng định nghĩa khó hiểu, skill ưu tiên tình h
 - [Phương pháp](framework/methodology.md)
 - [README tiếng Anh và hướng dẫn cài đặt](README.md)
 
+## Cài đặt nhanh
+
+Chọn nền tảng bạn đang sử dụng:
+
+| Platform | Guide |
+|---|---|
+| Codex | [Install](installation/codex.md) |
+| ChatGPT | [Install](installation/chatgpt.md) |
+| Claude | [Install](installation/claude.md) |
+| Claude Code | [Install](installation/claude-code.md) |
+| Cursor | [Install](installation/cursor.md) |
+| GitHub Copilot | [Install](installation/github-copilot.md) |
+| Other agents | [Install](installation/generic.md) |
+
+[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Đóng gói skill ZIP](installation/packaging.md) · [Trạng thái kiểm thử](evaluations/compatibility-matrix.md)
+
+Các hướng dẫn chưa được kiểm thử thực tế.
+
 ## Credits
 
 - [@lhducc](https://github.com/lhducc): người khởi xướng, quản trị dự án, testing, feedback và chia sẻ cộng đồng.
