@@ -10,6 +10,13 @@ Status: comparative validation pending. Do not report scores or learning gains u
 4. Ask the learner to explain the concept unaided and solve a new scenario. Do this before reading another condition where feasible; alternate conditions across comparable questions or learners to reduce learning carryover.
 5. Compare candidate quality against both controls. Record errors, misunderstandings, excessive or missing detail, and evidence of activation. Treat regressions as findings even when other dimensions improve. Do not attribute a difference to a specific instruction without an appropriate controlled test.
 
+## Separate guidance from evaluation
+
+- Treat examples embedded in any compared skill version as exposed material. Tag overlapping or previously discussed questions as regression or familiar-topic checks, not independent evidence of generalization.
+- Maintain a separate held-out set with topics, mechanisms and scenarios not used as worked examples in any compared skill version. Freeze prompts and expected outcomes before running the comparison. Do not add held-out prompts or answers to skill references or supply the evaluation guide to the responding model.
+- In manual web tests, provide only the intended skill package and the question. Keep evaluation notes and answer keys separate; use a fresh conversation with equivalent context for each condition.
+- To isolate the effect of reference examples, optionally compare the original v0.3 candidate and a reference-revised candidate with the same core SKILL.md, model, prompts and settings. Report this as a targeted comparison, not proof of causation from one trial.
+
 ## Question bank
 
 | ID | Prompt | Expected understanding / transfer probe |

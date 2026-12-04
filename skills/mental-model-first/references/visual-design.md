@@ -24,13 +24,15 @@ Do not output unsupported UI syntax, assume a renderer exists, or claim a diagra
 
 ## Examples
 
-### Reusable commerce software
+These examples illustrate visual design choices. Do not treat their topics or layouts as defaults for unrelated questions.
 
-Show WooCommerce as a group of commerce capabilities (products, cart, orders, inventory, payment integration, promotions), with a labeled dependency on WordPress, which supplies platform capabilities. Show the database separately as persistence. Use consistent colors for platform and extension if supported. A logo is optional. Avoid suggesting all payment methods are built in or that the database directly sends the HTTP response.
+### A community library
 
-### Cache-aside
+Group borrowing, returns and catalog lookup as related services. Show the collection and the catalog as distinct resources: the catalog describes and locates items, while the collection contains the items. Use an enclosure only for genuine containment or clearly label a conceptual grouping. A familiar block diagram with short role descriptions is sufficient for many learners.
 
-Show the application reading the cache, branching on hit or miss, querying the database on a miss, storing the result in the cache and returning it to the caller. Keep the application identifiable as the actor for every operation; Redis does not query PostgreSQL or receive its results directly in this pattern. A block flow with explicitly named actions and a coherent hit/miss path is sufficient for many learners. A sequence diagram can be useful for someone familiar with that notation. Do not place independent services inside an application deployment boundary merely to show who controls the workflow.
+### Sorting household waste
+
+For an illustrative local sorting workflow, start with an item and show the relevant decisions, such as whether it is accepted in a recycling stream. Label the branches and connect each to its destination or next check. A block flow with clear conditions may be easier to read than a formal process notation. Distinguish the person sorting the item from the collection service and processing facility; do not imply one directly performs the other's work. Actual acceptance rules vary by locality.
 
 ## Review
 

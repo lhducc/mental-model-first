@@ -20,17 +20,19 @@ Use this guidance when temporal change or active exploration contributes to the 
 
 ## Examples
 
-### Fraction division (dynamic or interactive)
+These examples illustrate how to choose meaningful states, parameters and feedback. Adapt the method rather than reusing the topic or interface by default.
 
-Start with three liters of water in three one-liter glasses. Pour the same amount into half-liter glasses, ending with six full glasses. If interactive, let the learner choose a positive glass capacity and handle partial glasses correctly or limit choices to exact divisors. Show the unchanged total volume and changed number of glassfuls. The key relationship: the amount of water has not increased; smaller glasses require more glassfuls.
+### Shadow size (dynamic)
 
-### Queue accumulation (dynamic or interactive)
+Use a point light source, an opaque object and a screen in a simplified two-dimensional setup. Hold the light and screen fixed and move the object between them along the central axis. Show the rays from the light grazing the object's edges and the resulting shadow on the screen. With fixed object size, moving the object closer to the light increases the projected shadow size. Keep distances and geometry consistent, avoid zero distance, and distinguish this idealized sharp shadow from the penumbra produced by an extended light source.
 
-For an initially empty queue with constant arrival and service rates and a simplified fluid model, show arrivals, processing and backlog over elapsed time. Backlog is max(0, (arrival rate - service capacity) × elapsed time). If interactive, allow the learner to vary rates or time and show processed work as min(arrival rate, service capacity) × elapsed time. If modeling live rate changes instead, update from the current backlog rather than retroactively changing its history. The queue retains work; it does not increase processing capacity. State that finite capacity, failures, latency and delivery semantics are omitted unless relevant.
+### Lever balance (interactive)
 
-### Cache hits (interactive)
+Use a horizontal ideal lever with a fixed pivot and perpendicular forces on opposite sides. Hold the load force and its distance from the pivot constant. Let the learner vary the effort distance over a positive range and show the effort force required for balance: effort force = load force × load distance / effort distance. Keep distances and force units visible. Explain that a longer effort arm requires less force for the same turning effect, not that a lever creates energy. Ignore friction and lever weight in this illustration.
 
-For 100 read requests, assume each miss generates one database read and each hit avoids that read. Let the learner change the hit rate from 0% to 100%. Show cache hits and database reads as a consistent split of the requests, with the application responsible for querying the database. Explain that cache hits avoid database work, not that each database query becomes faster. Label the simplified assumptions.
+### Color concentration (interactive)
+
+For a simplified solution, hold the amount of dissolved dye constant and let the learner vary total solution volume over a positive range that can contain that dye. Show concentration = dye amount / solution volume with consistent units. Color intensity may illustrate relative concentration qualitatively, but it is not a calibrated measurement. Explain that adding solvent changes concentration without changing the amount of dissolved dye, assuming no dye is lost.
 
 ## Host support and validation
 

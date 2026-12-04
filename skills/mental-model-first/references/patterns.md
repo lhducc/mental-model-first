@@ -1,41 +1,41 @@
 # Explanation patterns
 
-Choose a pattern based on the learner's question, not a fixed template.
+Choose a pattern based on the learner's question, not a fixed template. The examples below illustrate reasoning moves, not preferred topics or reusable answers. Select fresh examples grounded in the current learner's needs.
 
 ## Technology exists to solve a problem
 
-Example: WooCommerce.
-A developer needs products, carts, orders and inventory. Rewriting those common capabilities is costly. WordPress provides a content management platform and plugin mechanism; WooCommerce adds commerce. A self-hosted installation may run in Docker with a database. A custom theme or plugin adds project-specific functionality. Do not assume a particular deployment without evidence.
+Example: bicycle gears.
+A rider needs to climb a hill without pushing excessively hard on each pedal stroke. A lower gear trades distance traveled per pedal revolution for greater mechanical advantage. Explain the tradeoff before naming gear ratio. Gears do not create energy.
 
 ## Distinguish layers and artifacts
 
-Example: Java bytecode and JVM.
-Separate source code, compiled bytecode, runtime and native instructions. Explain the role of each and why an intermediate representation is useful. Distinguish interpretation and JIT compilation; CPU instruction sets and OS interfaces are separate portability constraints.
+Example: a library catalog and its collection.
+Separate the catalog record, shelf location and physical book. Explain how the catalog helps someone locate the book without being the book itself. Distinguish information about an object from the object and the process used to access it.
 
 ## Repair a misconception
 
-Example: “Is Docker a virtual machine?”
-Acknowledge the shared purpose of isolation without treating the mechanisms as equivalent. Explain kernel sharing and the boundary between a container and a VM; mention that Docker Desktop may use a VM.
+Example: “Are seasons caused by Earth moving closer to the Sun?”
+Contrast that explanation with the opposite seasons in the two hemispheres. Explain how Earth's axial tilt changes the angle of sunlight and the duration of daylight. Distance from the Sun is not the primary cause of Earth's seasons.
 
 ## Explain an abstract concept
 
-Example: conditional probability.
-Use a small population and concrete counts before notation. Distinguish P(A|B) from P(B|A). Check the denominator and show why reversing the condition changes the question.
+Example: weighted averages.
+Compare two groups of different sizes with different average scores. Explain why averaging the group averages equally can give the wrong result: the groups represent unequal numbers of people. Build from counts and totals before introducing the weighted-average formula.
 
 ## Make the core relationship explicit
 
-Example: why dividing three by one-half gives six.
-Use a familiar quantity of water and smaller glasses. The amount of water stays the same; more glasses are needed because each holds less. Connect the observation to division as counting how many groups of a given size fit into a quantity. The insight belongs where it helps understanding, not necessarily at the end. If useful, ask how the number of glassfuls would change for quarter-liter glasses.
+Example: opening a door.
+Compare pushing near the hinge with pushing near the handle in the same perpendicular direction. The same force produces a greater turning effect when applied farther from the hinge. Connect the familiar observation to torque. The insight belongs where it helps understanding, not necessarily at the end.
 
 ## Separate roles in everyday systems
 
-Example: a bank deposit.
-Distinguish the customer's account balance (a claim on the bank) from the bank's assets and available liquid funds. Use a small illustrative balance sheet if helpful; do not imply a deposit is a separately stored bundle of notes or present a simplified reserve model as a complete account of banking.
+Example: a concert ticket.
+Distinguish the ticket holder's right to enter, the organizer's responsibility to provide admission, and the venue where the event takes place. A ticket is evidence of an entitlement, not the event itself. Do not imply every ticket is transferable or refundable.
 
 ## Explain an everyday mechanism
 
-Example: ice floats.
-Compare equal volumes of liquid water and ice. Ice is less dense because of its more open molecular structure; explain why a floating object displaces enough water to balance its weight. Use a simple drawing if it helps connect density with buoyancy, not just an image of an ice cube.
+Example: why wet clothes cool the skin.
+Explain that evaporation requires energy and can draw heat from the skin and surrounding material. Compare wet and dry fabric under otherwise similar conditions. Airflow and humidity affect evaporation; a wet garment does not always cool the wearer.
 
 ## Narrow follow-up
 
