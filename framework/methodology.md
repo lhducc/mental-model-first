@@ -1,11 +1,26 @@
-# Methodology — initial working hypothesis
+# Methodology — working hypothesis
 
-Mental Model First emerged from iterative human feedback on AI explanations of technical concepts. The initial cases include cloud servers, shells, runtimes, and WooCommerce. These are qualitative inspirations, not controlled evidence.
+Mental Model First emerged from iterative human feedback on AI explanations of technical concepts. Its scope is conceptual learning across disciplines. The method is a working hypothesis, not a demonstrated educational advantage.
 
-The proposed mechanism is to connect existing knowledge to a concrete anchor, then build causal understanding before introducing precise terminology. Adaptation matters more than rigid ordering.
+## From Chaos to Clarity
 
-Design commitments: technical accuracy, natural language, incremental prerequisites, meaningful visualization, context-aware depth, and transferable understanding.
+Understand deeply. Think independently.
 
-Scope for alpha: conceptual learning, initially engineering plus a small set of non-technical cases. Not a replacement for formal instruction, expert review, or domain-specific verification.
+Visualization helps you see. A mental model helps you understand.
 
-Open questions: Does the method improve transfer and retention? Does it introduce excess length? Does it work without personal context? Which agents reliably discover and follow the skill? Human evaluation will guide revisions.
+## Approach
+
+- **Adapt:** locate the learner's actual confusion, prior knowledge and desired depth. Use relevant context without narrating unrelated context.
+- **Anchor:** start from a concrete situation, observation or puzzle when useful.
+- **Build:** connect prerequisites and explain the mechanism in causal order.
+- **Select:** choose text, static, dynamic or interactive explanation based on the learning objective, the learner's visual literacy and host support. Forms can be combined; none is mandatory.
+- **Connect:** express the core relationship that explains the observed outcome at the moment it helps the learner. The intended clarity moment is not evidence that learning occurred.
+- **Transfer:** support reasoning in new situations when useful, without forcing a quiz.
+
+These are flexible moves, not mandatory stages or response headings. Prioritize natural language, sufficient depth, factual accuracy and meaningful relationships. Visuals should be accurate, coherent, clear, aesthetically purposeful and usable. Reduce unnecessary cognitive effort without eliminating the reasoning required to learn.
+
+## Evaluation
+
+Measure answer quality and actual learner understanding separately. Compare candidate versions against earlier versions and an unmodified baseline. Preserve strengths as well as investigate improvements. See the [evaluation protocol](../evaluations/README.md).
+
+Open questions include transfer and retention, appropriate depth, reliability of visual selection, usability and cross-agent compatibility. The skill is not a replacement for formal instruction, expert review or domain-specific verification.

@@ -1,6 +1,6 @@
 # Package for upload
 
-Download and extract the repository. From its root, use one of the following commands to produce a ZIP containing only the skill directory.
+Download and extract the repository at the intended version. For development or comparative evaluation, check out the exact skill commit or branch before packaging. From its root, use one of the following commands to produce a ZIP containing only the skill directory.
 
 macOS/Linux (zip installed):
 
@@ -22,7 +22,8 @@ mental-model-first.zip
     ├── SKILL.md
     └── references/
         ├── patterns.md
-        └── visual-design.md
+        ├── visual-design.md
+        └── dynamic-interactive.md
 ```
 
 No API credentials or scripts should be required by the skill. Use the [Claude guide](claude.md) or [ChatGPT guide](chatgpt.md). A ready-made GitHub Release ZIP is not yet published.

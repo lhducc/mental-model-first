@@ -1,16 +1,16 @@
 # Human evaluation — alpha
 
-Status: not run. Do not report scores until actual trials are recorded.
+Status: comparative validation pending. Do not report scores or learning gains until trials are recorded and reviewed.
 
 ## Procedure
 
-1. Choose a question and learner profile. Record agent, model, version, settings, language, skill commit, and whether skill activation is native or manual.
-2. Run baseline and skill conditions in separate fresh conversations with identical question, model, and available context. Do not give only one condition additional background.
-3. Save both complete answers. Randomize labels where possible and ask a reviewer to score without knowing the condition.
-4. Ask the learner to explain the concept unaided and solve a new scenario. Do this before reading the other answer where feasible; alternate conditions across comparable questions to reduce learning carryover.
-5. Record inaccuracies, confusion points, unnecessary length, and whether the agent actually activated the skill. Repeat across models and learners before making general claims.
+1. Choose a question and learner profile. Record agent, model, version, settings, language, skill commit, activation method, host capabilities and available context.
+2. Compare No Skill, v0.2.0-alpha and the v0.3 candidate in separate fresh conversations with identical prompts, model, settings and equivalent context. Use exact original prompts for repeated benchmark cases. Pin both skill versions by commit; the v0.2 control is [713bc4e](https://github.com/lhducc/mental-model-first/commit/713bc4e2d557d6f07344dd63cf93b0c424ca94ea). Do not substitute a later main revision for a pinned control.
+3. Save complete answers, rendered visuals and interaction evidence. Randomize labels for answer review where practical. Record missing or unsupported visuals and failed controls. Repeat trials to distinguish instruction effects from model variation.
+4. Ask the learner to explain the concept unaided and solve a new scenario. Do this before reading another condition where feasible; alternate conditions across comparable questions or learners to reduce learning carryover.
+5. Compare candidate quality against both controls. Record errors, misunderstandings, excessive or missing detail, and evidence of activation. Treat regressions as findings even when other dimensions improve. Do not attribute a difference to a specific instruction without an appropriate controlled test.
 
-## Initial question bank
+## Question bank
 
 | ID | Prompt | Expected understanding / transfer probe |
 |---|---|---|
@@ -21,22 +21,52 @@ Status: not run. Do not report scores until actual trials are recorded.
 | T05 | Why is P(A given B) different from P(B given A)? | Identify reference population and compute a fresh example. |
 | T06 | I know what Docker is. Why do I need a volume? Answer briefly. | Explain persistence without restarting a Docker tutorial. |
 | T07 | Is every container a lightweight virtual machine? | Correct the misconception while acknowledging shared goals. |
+| T08 | Tại sao 3 chia cho ½ lại bằng 6? | Distinguish unchanged quantity from number of groups; transfer to ¼. |
+| T09 | Tại sao nước đá nổi trên mặt nước? | Explain density and buoyancy; reason about a denser object. |
+| T10 | Tại sao lạm phát làm giảm sức mua? | Distinguish nominal money from what it buys; reason about a new price change. |
+| T11 | Tại sao nồi áp suất nấu thức ăn nhanh hơn? | Connect pressure, boiling temperature and cooking; state relevant limits. |
+| T12 | Khi Redis không có dữ liệu, cache-aside hoạt động như thế nào? | Identify application as query actor; trace hit and miss paths without specialist notation. |
+| T13 | Nếu producer gửi nhanh hơn consumer xử lý thì chuyện gì xảy ra với message queue? | Explain backlog and predict the effect of changed rates. |
+
+These are reusable prompts, not a record of completed tests. Include the exact six original v0.2 comparison prompts separately when repeating that dataset.
 
 ## Rubric
 
-Score 1–5 independently for accuracy, clarity, causal understanding, context adaptation, and efficiency. 1 = poor, 3 = adequate, 5 = excellent. Mark material factual errors separately; an inaccurate answer cannot pass simply because it reads well. Record transfer and unaided recall separately as incorrect/partial/correct; delayed recall is optional, with interval recorded.
+Score each applicable dimension independently from 1 (poor) to 5 (excellent), with a short rationale and a specific observation. Use 3 for adequate; mark nonapplicable criteria N/A, not zero.
+
+| Dimension | What to examine |
+|---|---|
+| Accuracy | Correct facts, mechanisms, assumptions and limitations. Material errors are a separate failure flag. |
+| Language naturalness | Familiar, fluent wording and intelligible transitions, without forced style or unexplained jargon. |
+| Appropriate depth | Enough to understand, without unnecessary prerequisites or missing links. Length alone is not a quality score. |
+| Causal understanding / core insight | The explanation makes the decisive relationship explicit and connects observations to causes. |
+| Context relevance | Relevant adaptation without unnecessary references to unrelated prior or internal context. |
+| Visual selection | Text, static, dynamic and interactive choices serve the actual learning objective; no penalty for appropriate text-only answers. |
+| Visual accuracy | Actors, actions, boundaries, quantities, arrows and states agree with the real mechanism and prose. |
+| Visual communication | Meaningful grouping, coherent reading order, clarity and familiar notation for the learner. |
+| Visual aesthetics | Readable hierarchy, spacing, layout, contrast and consistent semantic color. |
+| Visual usability | Discoverable controls, meaningful feedback, appropriate defaults and playback or reset when relevant; test actual interactions if available. |
+
+Record unaided explanation and transfer separately as incorrect, partial or correct using predetermined expected outcomes. Delayed recall is optional; record the interval. Do not infer learning from answer scores, attractive graphics, interaction counts or reviewer preference alone.
+
+## Regression and capability checks
+
+- Repeat the original matched prompts; compare naturalness, depth, visual organization and factual correctness against v0.2.
+- Add nontechnical cases, narrow follow-ups, misconceptions, unfamiliar notation and irrelevant context. Test a host with limited rendering support.
+- For interaction and animation, check initial and boundary states, changes, readability and controls where supported. If only screenshots are available, mark behavior unverified.
+- Track each dimension and material error separately. Investigate losses before recommending release; additional visuals or shorter answers do not compensate for lost accuracy.
+- Use targeted instruction ablations where feasible to test potential causes of regressions; a single comparison cannot establish causality.
 
 ## Feedback template
 
-- Case ID and exact prompt:
-- Agent/model/settings and skill commit:
-- Activation method:
-- Baseline answer:
-- Skill answer:
-- Rubric scores and rationale:
+- Case ID, exact prompt, learner profile and intended learning outcome:
+- Agent/model/settings, host and skill commit:
+- Activation method and context:
+- Complete answer and visual/interaction evidence:
+- Applicable rubric scores, rationale and factual error flags:
 - Unaided explanation and transfer response:
 - What clicked / what remained confusing:
-- Factual errors or excessive detail:
+- Missing or excessive detail, unnecessary context, and visual usability:
 - Suggested improvement:
 
-Remove private information before publishing. No results yet.
+Remove private information before publishing. Report sample sizes, limitations and unresolved findings with results.
