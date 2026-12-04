@@ -1,0 +1,54 @@
+# Brand system — mental-model-first
+
+**Version:** 1.0 draft · Identity approved; production assets pending.
+
+## Identity
+
+- Product name: `mental-model-first` (lowercase wordmark).
+- Tagline: **From Chaos to Clarity.**
+- Mission: Understand deeply. Think independently.
+- Core idea: design understanding, not just explanations.
+- Approved concept: **The Untangling** — intersecting, tapered ribbons resolve into a clear flowing form, with an aqua four-point insight star at the right. Preserve the approved artwork's asymmetry, crossings, taper and star position. Do not substitute a generic infinity symbol, layered squares, or a new AI-generated interpretation.
+
+## Color
+
+| Token | Hex | Role |
+|---|---|---|
+| Chaos Black | `#0B0F14` | Dark canvas, primary ink on light |
+| Clarity Aqua | `#00E5D6` | Insight and meaningful emphasis |
+| Soft White | `#F7FAF9` | Light canvas, primary text on dark |
+| Cool Gray | `#C9CED1` | Secondary text on dark |
+
+Clarity Aqua is a custom brand color, not a certified Pantone conversion. On light backgrounds use dark text and reserve aqua for nonessential accents; verify contrast. Do not use color alone to encode meaning.
+
+## Logo usage
+
+Use the approved artwork, not a fresh generation. Keep a clear margin of at least one star width (proposed rule), preserve aspect ratio, and use the appropriate light/dark variant. Do not stretch, add shadows, rearrange ribbons or move the star. At small sizes test legibility before release; a simplified mark requires approval.
+
+## Typography (proposed)
+
+Space Grotesk for display, Inter for body, JetBrains Mono for technical snippets. GitHub Markdown uses host typography; do not convert long text into images just to enforce fonts.
+
+## Motion identity
+
+Approved direction: Motion v3.0. Independent electron-like particles begin without pre-existing structure, accelerate, converge onto logo trajectories and leave visible trails that construct the ribbons. The insight star resolves near the end. Do not reveal the finished logo through a global opacity fade.
+
+Target: logo formed within 3–4 seconds, total duration approximately 5 seconds, 60 FPS master and lightweight GIF derivative. Provide a static alternative. Keep the final artwork fixed.
+
+## Visual language
+
+Show meaningful relationships, not decorative complexity. Use clean composition, restrained accent color, labeled flows and readable hierarchy. Avoid generic AI brains, layered app icons, stock gradients, excessive glow, unlabelled arrows and imagery that substitutes for explanation.
+
+## Voice
+
+Intelligent, not complicated. Confident, not arrogant. Clear, not oversimplified. Start with the reader's question; distinguish illustration, hypothesis and evidence. Never imply proven learning gains or platform compatibility without recorded tests.
+
+## Asset registry
+
+Proposed repository locations (not yet present):
+
+- `assets/brand/`: approved mark, light/dark variants, avatar and master vector.
+- `assets/motion/`: approved v3 GIF and MP4.
+- `scripts/`: reproducible motion source.
+
+The approved raster artwork and motion files currently exist outside the repository. A clean editable master SVG, final light kit integration, small-size QA and trademark review remain pending. Do not publish an approximate vector as the approved original.
