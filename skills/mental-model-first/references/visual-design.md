@@ -16,11 +16,33 @@ When motion reveals an important mechanism or changing a parameter helps discove
 - **Aesthetics:** use restrained, consistent semantic colors, accessible contrast, readable labels, whitespace and alignment. Use compact grids for parallel categories. When relevant and available, use accurate technology logos or meaningful icons for recognition. Do not invent logos, fetch unrelated photos or imply branding is required.
 - **Usability:** ensure the learner can read the visual without decoding unnecessary notation, relying on color alone or tracking excessive crossing arrows. Check text size, clipping, spacing and layout for the intended host when possible. Avoid duplicating every label in prose; explain the relationship that makes the visual meaningful.
 
-## Adapt to the actual host
+## Proactive visualization delivery
 
-Prefer a rendered visual that the user can see in their current response, using the host's supported native visual features where available. If an appropriate artifact or SVG/HTML preview is available, use it when it materially improves comprehension. Otherwise use Mermaid if the host renders it, or compact ASCII/Markdown if rendering is unavailable or uncertain. Choose the simplest sufficient format, not the most elaborate one.
+When visualization materially improves understanding, create and deliver it in the current response without waiting for a separate request. Prefer visuals that the learner can see directly in the chat without opening another file, reading code or performing extra steps.
 
-Do not output unsupported UI syntax, assume a renderer exists, or claim a diagram was rendered when only source code was produced. Do not install dependencies, invoke paid tools, or create external artifacts solely to decorate an explanation. Keep prose sufficient to understand the concept if rendering fails.
+First identify the learning objective and the suitable visual form (static, dynamic or interactive). Then select the delivery format using capabilities actually available in the current host and session. Use supported rendering tools or native output mechanisms, not merely a code block containing visual source.
+
+Default delivery priority:
+
+1. **Native visualization:** supported inline charts, diagrams, animations or interactive components.
+2. **Rendered SVG/HTML:** custom visual layouts or simulations rendered in the response.
+3. **Rendered Mermaid:** directly viewable diagrams when the notation suits the relationship and learner.
+4. **Visual artifact/preview:** rendered images, animations or interactive artifacts in a preview panel or attached output when inline delivery is unavailable or less effective.
+5. **Markdown/ASCII:** readable text-based diagrams as a last resort when more effective rendered formats are unavailable, unreliable or unsuitable.
+
+These levels describe delivery preference, not a hierarchy of educational value. A native chart, SVG or Mermaid diagram may overlap in implementation; classify by what the learner actually sees. Prefer inline delivery among comparably effective formats. A readable rendered Mermaid diagram can be preferable to an SVG requiring an extra preview step. An interactive preview may be preferable to a static inline diagram when exploration is essential. Choose the simplest visual design that conveys the mechanism, without defaulting to the easiest output format for the agent.
+
+### Do not skip supported capabilities
+
+If a higher-priority format is available and better serves the learning objective, use it. Do not choose a lower-priority format merely because it is faster, cheaper or easier to generate. Do not default to ASCII when a suitable rendered visual is supported. Conversely, do not add complex media when a simpler rendered format or prose is sufficient. Respect explicit learner preferences, accessibility needs and actual host restrictions.
+
+### Deliver the visual, not just its source
+
+Raw SVG, HTML, Mermaid or other source code in the main response is not a completed visualization. When rendering is supported, use the supported mechanism to render the result. If the host requires a preview action, provide a usable preview and briefly indicate how to view it when needed. Do not mistake syntax generation for successful rendering.
+
+If rendering is unavailable or fails, move to the next effective supported format. If no rendered format is usable, provide a readable Markdown/ASCII alternative and explain the mechanism in prose. Provide raw visual source separately when the learner requests it; do not substitute code for a viewable explanation merely because rendering is unavailable.
+
+Do not invent host capabilities, output unsupported UI syntax, or claim a visual rendered or controls worked without evidence. Do not install dependencies, invoke paid tools, or create external artifacts solely to decorate an explanation. Keep prose sufficient to understand the concept if rendering fails.
 
 ## Examples
 
@@ -36,4 +58,4 @@ For an illustrative local sorting workflow, start with an item and show the rele
 
 ## Review
 
-Can the learner tell where to begin, which relationships matter, what happens next and who performs each action? Does the visual agree with the prose, fit the host and remain understandable without color? Can the learner understand the concept rather than merely describe the picture? If not, revise the structure, labels or explanation before adding visual complexity.
+Is the chosen visual actually delivered in a viewable form, using the best suitable supported format? Can the learner tell where to begin, which relationships matter, what happens next and who performs each action? Does the visual agree with the prose, fit the host and remain understandable without color? Can the learner understand the concept rather than merely describe the picture? If not, revise the structure, labels or explanation before adding visual complexity.
