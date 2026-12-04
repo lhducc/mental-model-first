@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/motion/untangling-v3-once.gif" alt="mental-model-first — From Chaos to Clarity." width="720">
+<img src="assets/motion/untangling-v3-mobile.gif" alt="mental-model-first — From Chaos to Clarity." width="720">
 
 # mental-model-first
 
