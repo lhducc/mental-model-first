@@ -1,6 +1,6 @@
 # Brand system — mental-model-first
 
-**Version:** 1.1 draft · Identity approved; raster and motion assets integrated; visual QA pending.
+**Version:** 1.2 · Identity and Master Vector v1.0 approved; visual QA pending.
 
 ## Identity
 
@@ -47,7 +47,7 @@ Clarity Aqua is a custom brand color, not a certified Pantone conversion. On lig
 
 ## Logo usage
 
-Use the approved artwork, not a fresh generation. Keep a clear margin of at least one star width (proposed rule), preserve aspect ratio, and use the appropriate light/dark variant. Do not stretch, add shadows, rearrange ribbons or move the star. At small sizes test legibility before release; a simplified mark requires approval.
+Use the [approved Master Vector v1.0](assets/brand/vector/master-vector.svg) for new designs, not a fresh generation. The original raster remains the historical reference and the existing Motion v3.0 artwork stays unchanged. Keep a clear margin of at least one star width (proposed rule), preserve aspect ratio, and use the appropriate light/dark variant. Do not stretch, add shadows, rearrange ribbons or move the star. At small sizes test legibility before release; a simplified mark requires approval.
 
 ## Typography (proposed)
 
@@ -77,10 +77,11 @@ Intelligent, not complicated. Confident, not arrogant. Clear, not oversimplified
 
 Repository asset locations:
 
-- `assets/brand/`: approved dark raster reference, transparent and monochrome derivatives, avatars; master vector pending.
+- `assets/brand/`: approved dark raster reference, transparent and monochrome derivatives, avatars and historical raster assets.
+- `assets/brand/vector/`: approved Master Vector v1.0 and matching light, dark, and monochrome SVGs.
 - `assets/motion/`: approved v3 GIF and MP4.
 - `scripts/`: reproducible motion source.
 
-The raster artwork and motion v3 files are now in the repository. See [asset handoff](ASSET-HANDOFF.md) for naming and provenance. The corrected light avatar is regenerated raster artwork, not an exact geometric equivalent. A dedicated light logomark, editable master SVG, favicon and small-size QA, social preview, and trademark review remain pending. Do not publish an approximate vector as the approved original.
+The raster artwork and motion v3 files are now in the repository. See [asset handoff](ASSET-HANDOFF.md) for naming and provenance. The corrected light avatar is regenerated raster artwork, not an exact geometric equivalent. The approved vector kit now provides editable dark, light, and monochrome marks with identical geometry. It was manually traced from the original raster and approved by the maintainer on 2026-12-04; it is not a pixel-identical conversion. The raster avatars have not been migrated. Favicon and small-size QA, social preview, and trademark review remain pending.
 
 `assets/visuals/` contains authored bilingual explanatory SVGs. These are not master logo vectors. The README uses the approved GIF as its hero; static and MP4 assets remain in the asset registry rather than the public hero navigation. Diagrams use a fixed dark canvas for both GitHub themes; verify rendering and readability on desktop and mobile.
