@@ -29,7 +29,7 @@ Clarity Aqua is a custom brand color. On light backgrounds use dark text for rea
 
 ## Motion and visual language
 
-The [motion identity](assets/motion/untangling-v3.mp4) depicts independent particles converging into ribbons and an insight star. The [README animation](assets/motion/untangling-v3.gif) is a lightweight derivative.
+The [motion identity](assets/motion/untangling-v3.mp4) depicts independent particles converging into ribbons and an insight star. The [README animation](assets/motion/untangling-v3-once.gif) is a lightweight derivative.
 
 Show meaningful relationships rather than decorative complexity. Use readable labels, consistent visual semantics, restrained accents and clear composition.
 
