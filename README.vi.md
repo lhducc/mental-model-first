@@ -1,8 +1,8 @@
 <div align="center">
 
-# mental-model-first
+<img src="assets/motion/untangling-v3.gif" alt="mental-model-first — From Chaos to Clarity." width="720">
 
-**From Chaos to Clarity.**
+# mental-model-first
 
 *Hiểu sâu bản chất. Hình thành tư duy độc lập.*
 
@@ -11,6 +11,8 @@ Agent Skill thử nghiệm dành cho bất kỳ ai tò mò về cách mọi th�
 **v0.2.0-alpha · Đang trong giai đoạn đánh giá**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
+
+[Logo tĩnh](assets/brand/lockup-horizontal-dark.png) · [Video animation](assets/motion/untangling-v3.mp4)
 
 </div>
 
@@ -38,6 +40,8 @@ Không giới hạn lĩnh vực. Không áp đặt một khuôn mẫu học tậ
 
 Ví dụ minh họa được biên soạn cho README, **không phải kết quả benchmark**.
 
+![So sánh ghi nhớ quy tắc và hiểu mối liên hệ bằng sáu cốc nửa lít](assets/visuals/knowing-understanding-vi.svg)
+
 | Giải thích từ định nghĩa | Mental-model-first |
 |---|---|
 | Muốn chia cho một phân số, ta nhân với nghịch đảo của nó: 3 ÷ ½ = 3 × 2 = 6. | Tưởng tượng bạn có ba lít nước và những chiếc cốc chứa nửa lít. Mỗi lít rót được hai cốc, vậy ba lít rót được sáu cốc. |
@@ -60,13 +64,7 @@ Bây giờ, nếu mỗi cốc chỉ chứa một phần tư lít thì ba lít n�
 
 ## Phương pháp
 
-```mermaid
-flowchart LR
- A[Kiến thức đã có] --> B[Vấn đề cụ thể]
- B --> C[Mô hình tư duy]
- C --> D[Thuật ngữ chính xác]
- D --> E[Áp dụng tình huống mới]
-```
+![Từ kiến thức đã biết đến vấn đề, mô hình, thuật ngữ và vận dụng](assets/visuals/methodology-vi.svg)
 
 Đây là các bước có thể sử dụng linh hoạt, không phải khuôn mẫu bắt buộc. Skill thích nghi theo câu hỏi, bối cảnh và độ sâu người học cần; câu hỏi đơn giản có thể được trả lời trực tiếp.
 

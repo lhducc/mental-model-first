@@ -1,8 +1,8 @@
 <div align="center">
 
-# mental-model-first
+<img src="assets/motion/untangling-v3.gif" alt="mental-model-first — From Chaos to Clarity." width="720">
 
-**From Chaos to Clarity.**
+# mental-model-first
 
 *Understand deeply. Think independently.*
 
@@ -11,6 +11,8 @@ An experimental Agent Skill for anyone curious about how things work — across 
 **v0.2.0-alpha · Human evaluation in progress**
 
 [Get started](#get-started) · [How it works](#how-it-works) · [Evaluations](#evaluations) · [Tiếng Việt](README.vi.md)
+
+[Static logo](assets/brand/lockup-horizontal-dark.png) · [Motion video](assets/motion/untangling-v3.mp4)
 
 </div>
 
@@ -38,6 +40,8 @@ Across disciplines. Without a rigid learning template.
 
 The following is an authored illustration of the method, **not a recorded model comparison**.
 
+![Comparison of memorizing a rule and understanding it through six half-liter cups](assets/visuals/knowing-understanding-en.svg)
+
 | Definition-first approach | Mental-model-first approach |
 |---|---|
 | To divide by a fraction, multiply by its reciprocal: 3 ÷ ½ = 3 × 2 = 6. | Imagine three liters of water and cups that hold half a liter each. Each liter fills two cups, so three liters fill six cups. |
@@ -60,13 +64,7 @@ These are suggested learning prompts, not evaluated results or guarantees of per
 
 ## How it works
 
-```mermaid
-flowchart LR
- A[Existing knowledge] --> B[Concrete problem]
- B --> C[Causal mental model]
- C --> D[Precise terminology]
- D --> E[Transfer to a new situation]
-```
+![From prior knowledge to a concrete problem, mental model, precise terms and transfer](assets/visuals/methodology-en.svg)
 
 These are useful moves, not mandatory stages. The skill adapts to the question, learner context and requested depth; a narrow follow-up may need only a direct answer.
 

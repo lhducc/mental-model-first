@@ -1,6 +1,6 @@
 # Brand system — mental-model-first
 
-**Version:** 1.0 draft · Identity approved; production assets pending.
+**Version:** 1.1 draft · Identity approved; raster and motion assets integrated; visual QA pending.
 
 ## Identity
 
@@ -69,10 +69,12 @@ Intelligent, not complicated. Confident, not arrogant. Clear, not oversimplified
 
 ## Asset registry
 
-Proposed repository locations (not yet present):
+Repository asset locations:
 
-- `assets/brand/`: approved mark, light/dark variants, avatar and master vector.
+- `assets/brand/`: approved dark raster reference, transparent and monochrome derivatives, avatars; master vector pending.
 - `assets/motion/`: approved v3 GIF and MP4.
 - `scripts/`: reproducible motion source.
 
-The approved raster artwork and motion files currently exist outside the repository. A clean editable master SVG, final light kit integration, small-size QA and trademark review remain pending. Do not publish an approximate vector as the approved original.
+The raster artwork and motion v3 files are now in the repository. See [asset handoff](ASSET-HANDOFF.md) for naming and provenance. The corrected light avatar is regenerated raster artwork, not an exact geometric equivalent. A dedicated light logomark, editable master SVG, favicon and small-size QA, social preview, and trademark review remain pending. Do not publish an approximate vector as the approved original.
+
+`assets/visuals/` contains authored bilingual explanatory SVGs. These are not master logo vectors. The README uses the existing GIF as its hero, with static logo and MP4 links. Diagrams use a fixed dark canvas for both GitHub themes; verify rendering and readability on desktop and mobile.
