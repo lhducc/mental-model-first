@@ -10,7 +10,7 @@ Open Plugins > Skills in the sidebar. If available, choose Create/Add > Upload f
 
 1. Create a new Project named Mental Model First.
 2. Open Project settings and paste the Markdown body of [SKILL.md](../skills/mental-model-first/SKILL.md) (everything after the closing YAML delimiter) into Project Instructions.
-3. Upload [patterns.md](../skills/mental-model-first/references/patterns.md) as a project reference. Add the instruction: "Use the uploaded patterns.md as optional explanation examples when relevant."
+3. Upload [patterns.md](../skills/mental-model-first/references/patterns.md) and [visual-design.md](../skills/mental-model-first/references/visual-design.md) as project references. Add the instruction: "Use patterns.md for optional examples and visual-design.md for host-aware visual guidance."
 4. Start a chat inside the project and ask a conceptual question.
 
 This is manual instruction reuse, not native skill installation or automatic invocation. For a clean comparison, use a fresh project with no unrelated context and a baseline with the same settings.
