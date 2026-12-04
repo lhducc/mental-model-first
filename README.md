@@ -1,0 +1,44 @@
+# Mental Model First
+
+> Understand deeply. Think independently.
+
+An experimental Agent Skill for making complex knowledge feel natural to understand — without sacrificing accuracy.
+
+**Status: v0.1.0-alpha — awaiting human evaluation.**
+
+## Why?
+
+Many explanations begin with a definition that requires the learner to understand several other unfamiliar concepts. Mental Model First instead builds a bridge from what the learner already knows to what they want to understand.
+
+The goal is independent reasoning, not merely simpler vocabulary or prettier answers.
+
+## Try the skill
+
+Clone this repository:
+
+```sh
+git clone https://github.com/lhducc/mental-model-first.git
+```
+
+Copy the entire [skill directory](skills/mental-model-first/) into your agent's supported skill location. Consult your agent's installation documentation. For a manual trial, provide SKILL.md and its referenced files as instructions in a fresh conversation. Native skill discovery and manual prompting are different testing modes.
+
+Ask a natural question, such as “Why does WooCommerce need WordPress?” or “Why does Java need bytecode?”
+
+## Development
+
+- [Skill instructions](skills/mental-model-first/SKILL.md)
+- [Human evaluation protocol](evaluations/README.md)
+- [Project methodology](framework/methodology.md)
+
+This is an initial hypothesis, not a validated educational intervention. No benchmark scores or cross-agent compatibility claims have been established.
+
+## Credits
+
+- **[@lhducc](https://github.com/lhducc) — Project Founder & Human Maintainer:** originated the learning need and shaped the approach through feedback; leads human testing, community sharing and release decisions.
+- **ChatGPT — AI Skill Architect & Development Partner:** drafts the methodology, skill, documentation and evaluation protocol, and assists with revisions based on human feedback.
+
+An independently initiated human–AI collaboration, not an official OpenAI project. Human maintainers retain responsibility for releases and decisions.
+
+## License
+
+License selection is pending maintainer approval. Public visibility alone does not grant open-source reuse rights.
