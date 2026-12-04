@@ -34,19 +34,32 @@ Start with what you already know. Discover meaningful connections. Understand ho
 
 **Why does dividing by one-half double a number?**
 
-**Know the rule:** 3 ÷ ½ = 3 × 2 = 6. To divide by a fraction, multiply by its reciprocal.
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="35%" align="left">Without Skill — Know the rule</th>
+      <th width="65%" align="left">With Skill — Understand why</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <p>To divide by a fraction, multiply by its reciprocal.</p>
+        <h3>3 ÷ ½ = 3 × 2 = 6</h3>
+        <p>Dividing by ½ is equivalent to multiplying by 2.</p>
+      </td>
+      <td valign="top">
+        <p>If you have three glasses of water, each holding one liter, how many half-liter glasses can you fill?</p>
+        <img src="assets/visuals/fraction-division.gif" width="560" alt="Three full one-liter glasses each split into two full half-liter glasses. The total stays three liters. Three divided by 0.5 equals six.">
+        <p>Each liter fills two half-liter glasses. Three liters fill six. Division asks how many half-liter portions fit into three liters.</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-**Understand why:** If you have three glasses of water, each holding one liter, how many half-liter glasses can you fill?
+**Try it yourself:** What if each glass holds only a quarter of a liter?
 
-<p align="center">
-  <img src="assets/visuals/fraction-division.gif" width="720" alt="Three full one-liter glasses each split into two full half-liter glasses. The total stays three liters. Three divided by 0.5 equals six.">
-</p>
-
-Each liter fills two half-liter glasses. Three liters fill six. Division asks how many half-liter portions fit into three liters.
-
-What if each glass holds only a quarter of a liter? Can you work out the answer yourself?
-
-*An illustration of the method, not a benchmark result.*
+*Both explanations are authored illustrations of the method, not benchmark results.*
 
 ## Curiosity has no boundaries
 

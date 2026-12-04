@@ -34,19 +34,32 @@ Bắt đầu từ những gì bạn đã biết. Khám phá những mối liên 
 
 **Tại sao chia cho ½ lại làm một số tăng gấp đôi?**
 
-**Biết quy tắc:** 3 ÷ ½ = 3 × 2 = 6. Chia cho phân số thì nhân với nghịch đảo.
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="35%" align="left">Without Skill — Biết quy tắc</th>
+      <th width="65%" align="left">With Skill — Hiểu bản chất</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <p>Muốn chia cho một phân số, ta nhân với nghịch đảo của nó.</p>
+        <h3>3 ÷ ½ = 3 × 2 = 6</h3>
+        <p>Chia cho ½ tương đương với nhân 2.</p>
+      </td>
+      <td valign="top">
+        <p>Nếu có ba ly nước, mỗi ly 1 lít, bạn rót được bao nhiêu ly ½ lít?</p>
+        <img src="assets/visuals/fraction-division.gif" width="560" alt="Ba ly đầy, mỗi ly 1 lít, lần lượt chia thành sáu ly đầy, mỗi ly 0,5 lít. Tổng lượng nước vẫn là 3 lít. 3 chia 0,5 bằng 6.">
+        <p>Mỗi lít rót đầy hai ly nửa lít. Ba lít rót đầy sáu ly. Phép chia đang hỏi có bao nhiêu phần ½ lít trong 3 lít nước.</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-**Hiểu bản chất:** Nếu có ba ly nước, mỗi ly 1 lít, bạn rót được bao nhiêu ly ½ lít?
+**Thử vận dụng:** Nếu mỗi ly chỉ chứa ¼ lít, bạn có thể tự suy ra kết quả không?
 
-<p align="center">
-  <img src="assets/visuals/fraction-division.gif" width="720" alt="Ba ly đầy, mỗi ly 1 lít, lần lượt chia thành sáu ly đầy, mỗi ly 0,5 lít. Tổng lượng nước vẫn là 3 lít. 3 chia 0,5 bằng 6.">
-</p>
-
-Mỗi lít rót đầy hai ly nửa lít. Ba lít rót đầy sáu ly. Phép chia đang hỏi có bao nhiêu phần ½ lít trong 3 lít nước.
-
-Nếu mỗi ly chỉ chứa ¼ lít, bạn có thể tự suy ra kết quả không?
-
-*Ví dụ minh họa phương pháp, không phải kết quả benchmark.*
+*Hai cách giải thích được biên soạn để minh họa phương pháp, không phải kết quả benchmark.*
 
 ## Sự tò mò không có giới hạn
 
