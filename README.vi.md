@@ -4,7 +4,7 @@
 
 Một Agent Skill thử nghiệm giúp AI giải thích kiến thức phức tạp theo cách tự nhiên, trực quan và chính xác.
 
-Phiên bản: v0.1.0-alpha — chưa được kiểm chứng qua testing.
+Phiên bản: v0.2.0-alpha — chưa được kiểm chứng qua testing.
 
 Thay vì bắt đầu bằng định nghĩa khó hiểu, skill ưu tiên tình huống quen thuộc, xây dựng kiến thức từng bước, giải thích cơ chế rồi chuẩn hóa thuật ngữ. Phương pháp linh hoạt theo người học, không bắt buộc mọi câu trả lời có cùng bố cục.
 
@@ -30,6 +30,10 @@ Chọn nền tảng bạn đang sử dụng:
 [Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Đóng gói skill ZIP](installation/packaging.md) · [Trạng thái kiểm thử](evaluations/compatibility-matrix.md)
 
 Các hướng dẫn chưa được kiểm thử thực tế.
+
+## Điểm mới v0.2.0-alpha
+
+Dẫn dắt suy luận, kiểm soát độ sâu, diễn đạt tự nhiên và chủ động trực quan hóa phù hợp nền tảng. Đây là giả thuyết cải tiến từ một quan sát ban đầu, chưa được kiểm chứng.
 
 ## Credits
 
