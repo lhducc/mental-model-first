@@ -7,6 +7,7 @@
 - Product name: `mental-model-first` (lowercase wordmark).
 - Tagline: **From Chaos to Clarity.**
 - Mission: Understand deeply. Think independently.
+- Core philosophy: Visualization helps you see. A mental model helps you understand.
 - Core idea: design understanding, not just explanations.
 - Audience: anyone who wants to understand something, regardless of discipline or professional background.
 - Origin: a practical need to understand technical concepts. This is the project's starting point, not its audience boundary.
