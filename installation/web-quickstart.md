@@ -1,19 +1,30 @@
 # Web setup / Cài đặt trên Web
 
-Version: 0.5.0-alpha.4 (experimental candidate; runtime verification pending).
+Skill: 0.5.0-alpha.4; distribution: 0.5.0-alpha.4.brand.1 (experimental candidate; runtime verification pending).
 
 You do not need Git, a terminal, a GitHub connector, or an AI that can read GitHub. / Không cần Git, terminal, kết nối GitHub hay AI đọc được link GitHub.
 
 ## 1. Get the package / Tải bộ cài
 
-1. Open [candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-strict-adherence). Choose a successful run for the intended commit and version, not simply the newest run. / Mở trang build, chọn lần chạy thành công đúng commit và phiên bản.
+1. Open [candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-branded-plugin). Choose a successful run for the intended commit and version, not simply the newest run. / Mở trang build, chọn lần chạy thành công đúng commit và phiên bản.
 2. Sign in to GitHub if required. In Artifacts, download the artifact named mental-model-first followed by the commit SHA. Extract the outer ZIP. / Đăng nhập nếu cần, tải artifact đúng SHA và giải nén ZIP bên ngoài.
-3. Open manifest.json to check skill_version (0.5.0-alpha.4). The folder contains mental-model-first.zip, project-instructions.md, references.zip, setup-bundle.zip, manifest.json and SHA256SUMS.txt. / Kiểm tra phiên bản trong manifest; không tải source ZIP lên trình cài skill.
+3. Open manifest.json to check skill_version (0.5.0-alpha.4). The folder contains mental-model-first-plugin.zip, mental-model-first.zip, project-instructions.md, references.zip, setup-bundle.zip, manifest.json and SHA256SUMS.txt. / Kiểm tra phiên bản trong manifest; không tải source ZIP lên trình cài skill.
 4. If the artifact expired or is unavailable, use a package supplied from the same verified revision by the maintainer, or follow [manual packaging](packaging.md). Do not use a mismatched archive or let AI reconstruct missing content. / Nếu không tải được, dùng bộ cài đúng revision từ tác giả hoặc hướng dẫn đóng gói. Không tự viết lại nội dung thiếu.
 
 Candidate artifacts may expire and require sign-in. There is no approved GitHub Release yet. Video/PDF guides are planned, not published. / Artifact thử nghiệm có thể hết hạn, cần đăng nhập. Chưa có release, video hoặc PDF chính thức.
 
 ## 2. Choose your AI / Chọn nền tảng
+
+### ChatGPT — Branded personal plugin (if Plugin Creator is available)
+
+1. Extract the outer CI artifact and upload `mental-model-first-plugin.zip` to a fresh ChatGPT chat.
+2. Select `@Plugin Creator` and request: "Create a private plugin from this package as supplied. Preserve its manifest, icon, skill and all references without rewriting them."
+3. Review the creation confirmation. Check the display name **Mental Model First**, icon, one skill and three references in the resulting plugin. Open a fresh chat and explicitly invoke it.
+4. If unavailable or the branding is not preserved, record the limitation and use native Skills or Projects. Do not assume availability from the account plan.
+
+This package contains no MCP servers or external integrations. Package validation does not prove installation, icon rendering or activation on a particular account.
+
+Tiếng Việt: giải nén artifact, tải `mental-model-first-plugin.zip` vào chat mới, chọn `@Plugin Creator`, yêu cầu tạo plugin cá nhân từ nguyên bộ cài, không viết lại manifest, icon, skill hay references. Kiểm tra tên, icon, đủ một skill và ba references rồi gọi plugin trong chat mới. Nếu không hỗ trợ, dùng Kỹ năng hoặc Dự án.
 
 ### ChatGPT — Native Skills, if exposed
 
