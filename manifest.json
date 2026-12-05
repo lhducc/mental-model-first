@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "distribution_revision": "0.5.0-alpha.2",
+  "distribution_revision": "0.5.0-alpha.3",
   "name": "mental-model-first",
-  "skill_version": "0.5.0-alpha.2",
+  "skill_version": "0.5.0-alpha.3",
   "purpose": "Build accurate, intuitive mental models for independent reasoning.",
   "entry_point": "skills/mental-model-first/SKILL.md",
   "skill_root": "skills/mental-model-first",
