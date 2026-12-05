@@ -1,0 +1,27 @@
+name: Build and verify skill package
+on:
+  push:
+    branches:
+      - 'experiment/0.5-distribution'
+      - main
+    tags:
+      - 'v*'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build_skill.py --output dist
+      - run: cd dist && sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mental-model-first-${{ github.sha }}
+          path: dist/
+          if-no-files-found: error

@@ -16,6 +16,9 @@ Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình t
 
 ---
 
+> **Bắt đầu với AI Web (thử nghiệm):** Đọc [manifest.json](manifest.json), [DISCOVERY.md](DISCOVERY.md), [INSTALL.md](INSTALL.md) và [quy trình nền tảng](compatibility/PROTOCOL.md). Chọn một commit, đọc đủ bốn file skill trong manifest và báo rõ file không truy cập được. Gửi link không phải là đồng ý cài đặt. Đề xuất cấu hình khả dụng, không khẳng định model tối ưu khi chưa có bằng chứng. Kiểm tra giao diện tài khoản và tài liệu chính thức trước khi chọn Skills, Projects hoặc Gems. Nếu không đọc được repo, thử link raw cùng commit hoặc yêu cầu người dùng cung cấp bộ cài đầy đủ đã kiểm tra; không tự bịa nội dung. [Đóng gói và xác minh](installation/packaging.md).
+
+
 ## Biết chưa chắc đã hiểu.
 
 Bạn đã bao giờ đọc một lời giải thích, hiểu từng câu chữ, nhưng khi được hỏi lại bằng một cách khác thì không biết phải trả lời như thế nào?

@@ -16,6 +16,9 @@ An Agent Skill that helps AI explain complex concepts through intuitive, accurat
 
 ---
 
+> **Web AI quick start (experimental):** Read [manifest.json](manifest.json), [DISCOVERY.md](DISCOVERY.md), [INSTALL.md](INSTALL.md) and the [platform protocol](compatibility/PROTOCOL.md). Pin one commit, read all four canonical skill files listed in the manifest and report actual access or missing content. A bare link is not installation consent. Recommend an accessible starting configuration without claiming an optimal model. Check account UI and official documentation before selecting native Skills, Projects or Gems. If access fails, try revision-pinned raw files or ask the user for the complete verified setup bundle; do not invent contents. [Package and verification guide](installation/packaging.md).
+
+
 ## Knowing isn't understanding.
 
 Have you ever read an explanation, understood every sentence, yet struggled to answer when the same question was asked differently?

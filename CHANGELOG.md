@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0-alpha.distribution.1 — experimental distribution candidate
+
+- Add prominent bilingual discovery instructions, retrieval recovery, revision checks and account-specific capability checks.
+- Add reproducible package builder and candidate artifact workflow; verification pending.
+- Keep teaching core and skill version 0.4.1-alpha unchanged. Not a published release.
+
 ## 0.4.1-alpha — unreleased
 
 - Restore the complete 0.3.0-alpha core skill from commit `79105ce`, including dynamic and interactive visualization guidance.

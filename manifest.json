@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "distribution_revision": "0.4.1-alpha",
+  "distribution_revision": "0.5.0-alpha.distribution.1",
   "name": "mental-model-first",
   "skill_version": "0.4.1-alpha",
   "purpose": "Build accurate, intuitive mental models for independent reasoning.",
@@ -21,5 +21,17 @@
     "compatibility/gemini.json"
   ],
   "recommendations": "recommendations.json",
-  "note": "Project-defined discovery metadata; not a vendor installation format."
+  "note": "Project-defined discovery metadata; not a vendor installation format.",
+  "artifact_build": {
+    "script": "scripts/build_skill.py",
+    "status": "candidate_ci_verification_pending",
+    "outputs": [
+      "mental-model-first.zip",
+      "project-instructions.md",
+      "references.zip",
+      "setup-bundle.zip",
+      "manifest.json",
+      "SHA256SUMS.txt"
+    ]
+  }
 }

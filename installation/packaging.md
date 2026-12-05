@@ -26,4 +26,9 @@ mental-model-first.zip
         └── dynamic-interactive.md
 ```
 
-No API credentials or scripts should be required by the skill. Use the [Claude guide](claude.md) or [ChatGPT guide](chatgpt.md). A ready-made GitHub Release ZIP is not yet published.
+No API credentials or scripts should be required by the skill. Use the [Claude guide](claude.md) or [ChatGPT guide](chatgpt.md). A ready-made GitHub Release ZIP is not yet confirmed published.
+
+## Reproducible build (distribution candidate)
+
+From a reviewed checkout, run `python scripts/build_skill.py --output dist`. The script uses only the Python standard library, validates the manifest and canonical inventory, generates the skill ZIP, exact Markdown instruction body, references ZIP, copied manifest, setup bundle and SHA-256 checksums. It rejects missing, extra or mismatched canonical files. The setup bundle is a transfer aid, not a native skill upload; use only mental-model-first.zip for native upload. For Projects/Gems, paste project-instructions.md into instructions and extract/upload each reference. Explicitly tell the host to consult the three reference filenames as needed. Check SHA256SUMS.txt before use. CI artifacts are not public releases; only use artifacts whose revision and version match the intended source.
+
