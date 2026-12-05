@@ -63,3 +63,9 @@ For an illustrative local sorting workflow, start with an item and show the rele
 ## Review
 
 Is the chosen visual actually delivered in a viewable form, using the best suitable supported format? Can the learner tell where to begin, which relationships matter, what happens next and who performs each action? Does the visual agree with the prose, fit the host and remain understandable without color? Can the learner understand the concept rather than merely describe the picture? If not, revise the structure, labels or explanation before adding visual complexity.
+
+## Grounding and reading flow
+
+Use a concrete, recognizable visual at the opening when it helps identify an unfamiliar object or phenomenon. A real-world image establishes what is observed; a mechanism diagram explains why; an exploratory visual lets the learner change a condition and observe the consequence. Select these roles by learning goal, not a mandatory sequence. Check sourced imagery for accuracy, relevance, attribution, legibility and consistent labels; bridge image labels in another language. Prefer comparable views and never present unrelated views as measured evidence.
+
+For process and causal diagrams, show a meaningful starting event, initiating actor, labeled transitions and outcome. Make the entry point immediately visible, number ordered actions where useful, and orient progression consistently. For cycles identify a relevant entry state; for branches label conditions and destinations. Do not invent a linear order. Review whether a newcomer can follow the first action and subsequent transitions without guessing or relying on color; revise if needed.

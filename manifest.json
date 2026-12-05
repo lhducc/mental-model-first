@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "distribution_revision": "0.5.0-alpha.1",
+  "distribution_revision": "0.5.0-alpha.2",
   "name": "mental-model-first",
-  "skill_version": "0.5.0-alpha.1",
+  "skill_version": "0.5.0-alpha.2",
   "purpose": "Build accurate, intuitive mental models for independent reasoning.",
   "entry_point": "skills/mental-model-first/SKILL.md",
   "skill_root": "skills/mental-model-first",
@@ -34,5 +34,6 @@
       "SHA256SUMS.txt"
     ]
   },
-  "release_status": "candidate"
+  "release_status": "candidate",
+  "project_instruction_max_chars": 7000
 }

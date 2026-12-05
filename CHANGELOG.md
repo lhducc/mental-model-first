@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0-alpha.2 — compact core and manual-first candidate
+
+- Consolidate core wording within a 7,000-character Project instruction budget while retaining teaching and rendering guardrails.
+- Require relevant accessible references; strengthen causal completeness, terminology, visual grounding and reading order, and adaptive transfer.
+- Prioritize manual setup with verified packages and optional AI assistance.
+- Enforce the instruction budget in package CI. Runtime evaluation pending; not a published release.
+
 ## 0.5.0-alpha.1 — integrated experimental candidate
 
 - Combine stronger concrete anchors, progressive headings, cognitive continuity, adaptive depth and visual continuity with revision-aware discovery and account-specific installation assistance.

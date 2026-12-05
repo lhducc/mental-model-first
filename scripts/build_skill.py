@@ -57,6 +57,11 @@ def build(root, out):
     body = entry[match.end():]
     if not body.lstrip().startswith(b"# Mental Model First"):
         raise ValueError("Missing instruction body")
+    # Count the exact generated body, including whitespace.
+    if manifest.get("project_instruction_max_chars") != 7000 or len(body.decode("utf-8")) > 7000:
+        raise ValueError("Project instruction character budget exceeded or invalid")
+    if len(body.decode("utf-8").encode("utf-16-le")) // 2 > 7000:
+        raise ValueError("Project instruction character budget exceeded (UTF-16)")
     out.mkdir(parents=True, exist_ok=True)
     native = {name.removeprefix("skills/"): content for name, content in files.items()}
     refs = {name.removeprefix("skills/mental-model-first/"): content for name, content in files.items() if "/references/" in name}

@@ -40,6 +40,29 @@ class PackagingTests(unittest.TestCase):
             digest, name = line.split("  ", 1)
             self.assertEqual(digest, hashlib.sha256((a / name).read_bytes()).hexdigest())
 
+    def test_instruction_budget_and_exact_body(self):
+        out = self.work / "out"
+        build(self.source, out)
+        entry = (self.source / "skills/mental-model-first/SKILL.md").read_bytes()
+        import re
+        body = re.match(rb"---\r?\n(.*?)\r?\n---\r?\n", entry, re.S)
+        self.assertEqual((out / "project-instructions.md").read_bytes(), entry[body.end():])
+        self.assertLessEqual(len(entry[body.end():].decode("utf-8")), 7000)
+
+    def test_oversized_instruction_rejected(self):
+        p = self.source / "skills/mental-model-first/SKILL.md"
+        p.write_bytes(p.read_bytes() + b"x" * 7001)
+        with self.assertRaisesRegex(ValueError, "character budget"):
+            build(self.source, self.work / "out")
+
+    def test_budget_override_rejected(self):
+        p = self.source / "manifest.json"
+        m = json.loads(p.read_text())
+        m["project_instruction_max_chars"] = 10000
+        p.write_text(json.dumps(m))
+        with self.assertRaisesRegex(ValueError, "character budget"):
+            build(self.source, self.work / "out")
+
     def test_missing_reference_rejected(self):
         (self.source / "skills/mental-model-first/references/dynamic-interactive.md").unlink()
         with self.assertRaisesRegex(ValueError, "inventory"):
