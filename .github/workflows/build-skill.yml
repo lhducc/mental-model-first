@@ -5,6 +5,7 @@ on:
       - 'experiment/0.5-distribution'
       - 'experiment/0.5-integrated'
       - 'experiment/0.5-compact'
+      - 'experiment/0.5-v3-first'
       - main
     tags:
       - 'v*'
