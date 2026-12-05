@@ -6,6 +6,7 @@ on:
       - 'experiment/0.5-integrated'
       - 'experiment/0.5-compact'
       - 'experiment/0.5-v3-first'
+      - 'experiment/0.5-strict-adherence'
       - main
     tags:
       - 'v*'
