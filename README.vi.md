@@ -100,7 +100,7 @@ Skill không cần API key, server hoặc dependency riêng.
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
 | Agent khác | [Cài đặt](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Đóng gói skill ZIP](installation/packaging.md)
+[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-teaching-core.zip) · [Đóng gói skill ZIP](installation/packaging.md)
 
 Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
 
@@ -113,6 +113,8 @@ Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark ha
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
 
 ## Điểm mới v0.5.0-alpha.core.1
+
+Bản thử nghiệm Teaching Core: điểm neo cụ thể, đầu mục theo tiến trình hiểu biết, tính liên tục của lời giải thích và hình ảnh, độ sâu phù hợp mục tiêu. Distribution Protocol giữ nguyên 0.4.1-alpha. Chưa kiểm thử so sánh runtime, chưa phát hành.
 
 Khôi phục đầy đủ core v0.3.0-alpha, bao gồm trực quan hóa động và tương tác. Giữ nguyên khả năng khám phá, đề xuất model, minh bạch giới hạn và hỗ trợ cài đặt từ v0.4.0-alpha. Đang chờ kiểm thử runtime.
 

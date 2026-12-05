@@ -114,7 +114,7 @@ git clone https://github.com/lhducc/mental-model-first.git
 
 Copy the entire [skill directory](skills/mental-model-first/) into your agent's supported skill location according to its guide. For a manual trial, provide SKILL.md and its referenced files as instructions in a fresh conversation. Manual prompting is not native skill discovery.
 
-[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
+[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-teaching-core.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
 
 Choose any question from the examples above, or bring your own curiosity.
 
@@ -127,6 +127,8 @@ The repository does not yet contain recorded trial results. No benchmark scores,
 [Human evaluation protocol](evaluations/README.md) · [Compatibility tracking](evaluations/compatibility-matrix.md)
 
 ## What's new in v0.5.0-alpha.core.1
+
+Experimental teaching candidate: stronger concrete anchors, progressive headings, cognitive and visual continuity, and goal-driven depth. The distribution protocol remains at 0.4.1-alpha. Comparative runtime evaluation is pending. Not a published release.
 
 Restores the complete v0.3.0-alpha teaching core, including dynamic and interactive visualization. Preserves web-first AI discovery, capability-aware recommendations, transparent account limitations and assisted installation introduced in v0.4.0-alpha. Runtime verification is pending.
 
