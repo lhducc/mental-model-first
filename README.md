@@ -91,6 +91,8 @@ Read the [skill instructions](skills/mental-model-first/SKILL.md), [methodology]
 
 ## Get started
 
+**Using ChatGPT, Claude or Gemini on the web?** Share this repository URL with your AI to explore the skill, get evidence-aware model and usage guidance, and request installation assistance. See [AI discovery](DISCOVERY.md), [manifest](manifest.json), and [installation protocol](INSTALL.md). URL-based discovery and assisted installation are experimental; account limits and required confirmation still apply.
+
 The skill itself needs no API key, server or dependencies.
 
 | Platform | Installation guide |
@@ -98,6 +100,7 @@ The skill itself needs no API key, server or dependencies.
 | Codex | [Native skill](installation/codex.md) |
 | ChatGPT | [Eligible native skills / Project](installation/chatgpt.md) |
 | Claude | [Skill ZIP](installation/claude.md) |
+| Gemini | [Capability-aware setup](installation/gemini.md) |
 | Claude Code | [Native skill](installation/claude-code.md) |
 | Cursor | [Native skill](installation/cursor.md) |
 | GitHub Copilot | [Supported surfaces](installation/github-copilot.md) |

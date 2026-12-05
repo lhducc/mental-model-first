@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "distribution_revision": "v3",
+  "name": "mental-model-first",
+  "skill_version": "0.2.0-alpha",
+  "purpose": "Build accurate, intuitive mental models for independent reasoning.",
+  "entry_point": "skills/mental-model-first/SKILL.md",
+  "skill_root": "skills/mental-model-first",
+  "skill_files": [
+    "skills/mental-model-first/SKILL.md",
+    "skills/mental-model-first/references/patterns.md",
+    "skills/mental-model-first/references/visual-design.md"
+  ],
+  "discovery": "DISCOVERY.md",
+  "installation": "INSTALL.md",
+  "transparency": "compatibility/PROTOCOL.md",
+  "platform_profiles": [
+    "compatibility/chatgpt.json",
+    "compatibility/claude.json",
+    "compatibility/gemini.json"
+  ],
+  "recommendations": "recommendations.json",
+  "note": "Project-defined discovery metadata; not a vendor installation format."
+}

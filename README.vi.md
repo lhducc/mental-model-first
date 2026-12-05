@@ -85,6 +85,8 @@ Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/meth
 
 ## Cài đặt
 
+**Dùng ChatGPT, Claude hoặc Gemini trên web?** Gửi link repository cho AI để tìm hiểu skill, nhận gợi ý model và cách sử dụng có căn cứ, rồi yêu cầu hỗ trợ cài đặt. Xem [quy trình khám phá](DISCOVERY.md), [manifest](manifest.json) và [quy trình cài đặt](INSTALL.md). Đây là hướng thử nghiệm; giới hạn tài khoản và bước xác nhận vẫn áp dụng.
+
 Skill không cần API key, server hoặc dependency riêng.
 
 | Nền tảng | Hướng dẫn |
@@ -92,6 +94,7 @@ Skill không cần API key, server hoặc dependency riêng.
 | Codex | [Cài đặt](installation/codex.md) |
 | ChatGPT | [Cài đặt](installation/chatgpt.md) |
 | Claude | [Cài đặt](installation/claude.md) |
+| Gemini | [Cài đặt](installation/gemini.md) |
 | Claude Code | [Cài đặt](installation/claude-code.md) |
 | Cursor | [Cài đặt](installation/cursor.md) |
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
