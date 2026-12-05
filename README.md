@@ -8,7 +8,7 @@
 
 An Agent Skill that helps AI explain complex concepts through intuitive, accurate mental models.
 
-**v0.4.1-alpha · Human evaluation in progress**
+**v0.5.0-alpha.core.1 · Human evaluation in progress**
 
 [Get started](#get-started) · [How it works](#how-it-works) · [Evaluations](#evaluations) · [Tiếng Việt](README.vi.md)
 
@@ -126,7 +126,7 @@ The repository does not yet contain recorded trial results. No benchmark scores,
 
 [Human evaluation protocol](evaluations/README.md) · [Compatibility tracking](evaluations/compatibility-matrix.md)
 
-## What's new in v0.4.1-alpha
+## What's new in v0.5.0-alpha.core.1
 
 Restores the complete v0.3.0-alpha teaching core, including dynamic and interactive visualization. Preserves web-first AI discovery, capability-aware recommendations, transparent account limitations and assisted installation introduced in v0.4.0-alpha. Runtime verification is pending.
 

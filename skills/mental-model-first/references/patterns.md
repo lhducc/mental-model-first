@@ -2,6 +2,10 @@
 
 Choose a pattern based on the learner's question, not a fixed template. The examples below illustrate reasoning moves, not preferred topics or reusable answers. Select fresh examples grounded in the current learner's needs.
 
+## Progressive explanation
+
+For a multi-stage question, organize headings around the learner's actual questions or insights. In a bicycle gear explanation, for example, move from the effort needed to climb a hill, to what changes with a lower gear, to why the tradeoff matters. Keep the same bicycle and terminology. Introduce a new term only after its relationship is clear. Once the requested mechanism is resolved, stop or offer a relevant extension rather than automatically adding a recap or exercise. This is an illustrative pattern, not mandatory headings or a required length.
+
 ## Technology exists to solve a problem
 
 Example: bicycle gears.

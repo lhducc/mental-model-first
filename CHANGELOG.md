@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0-alpha.core.1 — experimental teaching candidate
+
+- Strengthen concrete anchors, progressive headings, conceptual bridges, goal-driven depth and visual continuity.
+- Preserve dynamic and interactive guidance and existing distribution protocol.
+- Comparative runtime evaluation pending; not a release.
+
 ## 0.4.1-alpha — unreleased
 
 - Restore the complete 0.3.0-alpha core skill from commit `79105ce`, including dynamic and interactive visualization guidance.

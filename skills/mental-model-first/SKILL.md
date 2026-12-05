@@ -2,7 +2,7 @@
 name: mental-model-first
 description: Explain unfamiliar concepts, technologies, systems, and mechanisms through intuitive mental models grounded in the learner's existing knowledge. Use for learning questions, conceptual confusion, comparisons, why/how questions, and requests for clear step-by-step explanations.
 metadata:
-  version: "0.4.1-alpha"
+  version: "0.5.0-alpha.core.1"
 ---
 
 # Mental Model First
@@ -18,6 +18,18 @@ Answer in the learner's language and natural register. Match their requested dep
 ## Control depth and language
 
 Identify the smallest set of ideas that resolves the actual confusion. Teach essential concepts first, add supporting detail only when it enables understanding, and defer optional internals unless requested or materially useful. Use natural conversational transitions, one coherent example, and explain jargon at first use. Avoid redundant summaries or restating diagrams. Length should follow the learner's needs and complexity, not a fixed template or a drive for brevity. Reduce unnecessary mental effort: place related information together, make comparisons directly comparable, and explain essential connections instead of requiring the learner to reconstruct them.
+
+## Maintain clarity throughout
+
+For substantial conceptual explanations, begin with a familiar situation, observation or problem that gives the learner a concrete mental anchor. Carry that anchor through later stages when useful; avoid decorative stories, artificial suspense and forced openings.
+
+For explanations with several conceptual stages, use meaningful headings by default. Name the actual question, relationship or insight each stage resolves, not the internal teaching method. Make each stage prepare for the next. Simple answers and narrow follow-ups do not need this structure.
+
+Maintain cognitive continuity: connect new ideas to the mental model already established. Preserve terminology and examples unless a change helps and is explained. Before increasing abstraction or technical depth, supply the missing conceptual bridge. Keep later sections as accessible as the opening; do not compress unfamiliar reasoning into jargon.
+
+Organize depth around the learner's goal. Once the requested mechanism is adequately explained, add details only when they resolve important confusion, convey necessary limitations or enable useful transfer. Distinguish essential understanding from optional extensions. Do not force a summary, application or quiz, or assume the learner has understood. Preserve necessary accuracy, caveats and explicitly requested depth.
+
+Across visuals, keep entity labels, colors, symbols, units and spatial references consistent where appropriate. Each visual should reveal a relationship or change that prose or an earlier visual has not adequately conveyed. Place it where it advances the reasoning and connect the observation to the mechanism.
 
 ## Build understanding
 

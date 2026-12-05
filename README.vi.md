@@ -8,7 +8,7 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.4.1-alpha · Đang trong giai đoạn đánh giá**
+**v0.5.0-alpha.core.1 · Đang trong giai đoạn đánh giá**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
@@ -112,7 +112,7 @@ Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark ha
 
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
 
-## Điểm mới v0.4.1-alpha
+## Điểm mới v0.5.0-alpha.core.1
 
 Khôi phục đầy đủ core v0.3.0-alpha, bao gồm trực quan hóa động và tương tác. Giữ nguyên khả năng khám phá, đề xuất model, minh bạch giới hạn và hỗ trợ cài đặt từ v0.4.0-alpha. Đang chờ kiểm thử runtime.
 
