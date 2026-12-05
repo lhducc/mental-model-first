@@ -8,7 +8,7 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.4.1-alpha · Đang trong giai đoạn đánh giá**
+**Skill v0.4.1-alpha · Distribution 0.5.0-alpha.distribution.1 (thử nghiệm)**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
@@ -103,7 +103,7 @@ Skill không cần API key, server hoặc dependency riêng.
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
 | Agent khác | [Cài đặt](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Đóng gói skill ZIP](installation/packaging.md)
+[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-distribution.zip) · [Đóng gói skill ZIP](installation/packaging.md)
 
 Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
 

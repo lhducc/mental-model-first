@@ -8,7 +8,7 @@
 
 An Agent Skill that helps AI explain complex concepts through intuitive, accurate mental models.
 
-**v0.4.1-alpha · Human evaluation in progress**
+**Skill v0.4.1-alpha · Distribution 0.5.0-alpha.distribution.1 (experimental)**
 
 [Get started](#get-started) · [How it works](#how-it-works) · [Evaluations](#evaluations) · [Tiếng Việt](README.vi.md)
 
@@ -117,7 +117,7 @@ git clone https://github.com/lhducc/mental-model-first.git
 
 Copy the entire [skill directory](skills/mental-model-first/) into your agent's supported skill location according to its guide. For a manual trial, provide SKILL.md and its referenced files as instructions in a fresh conversation. Manual prompting is not native skill discovery.
 
-[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
+[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-distribution.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
 
 Choose any question from the examples above, or bring your own curiosity.
 
