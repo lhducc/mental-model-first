@@ -1,0 +1,14 @@
+{
+  "platform": "Gemini Web",
+  "priority": "P0",
+  "routes": [
+    "native skill only if documented and available",
+    "Gem configuration if available"
+  ],
+  "official_docs": [
+    "https://support.google.com/gemini/"
+  ],
+  "guide": "installation/gemini.md",
+  "free_disclosure": "Verify current Gems, file access, model and usage limits. A Gem is not a native Agent Skill; disclose differences and persistence scope.",
+  "status": "runtime_verification_pending"
+}

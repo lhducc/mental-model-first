@@ -1,0 +1,16 @@
+{
+  "platform": "ChatGPT Web",
+  "priority": "P0",
+  "routes": [
+    "native skill if available",
+    "plugin-assisted installation if actually supported",
+    "Project configuration"
+  ],
+  "official_docs": [
+    "https://help.openai.com/en/articles/20001066-skills-in-chatgpt",
+    "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
+  ],
+  "guide": "installation/chatgpt.md",
+  "free_disclosure": "Do not assume native Skills or plugin creation is available on Free. Verify current official eligibility and actual account capabilities. Explain any unavailable native installation, usage limits and Project-only scope; offer Project setup if available without requiring upgrade.",
+  "status": "runtime_verification_pending"
+}

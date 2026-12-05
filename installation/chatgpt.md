@@ -18,3 +18,7 @@ This is manual instruction reuse, not native skill installation or automatic inv
 [Official Projects documentation](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).
 
 Status: documented, not yet tested on this platform. Review the source before installing. Keep the entire mental-model-first folder, including references. To update, download the latest source, back up your existing copy and replace that folder (do not merge stale files). To uninstall, remove only the installed skill folder or disable it in the platform UI.
+
+## AI-assisted setup (experimental)
+
+See [installation protocol](../INSTALL.md) and [platform transparency](../compatibility/PROTOCOL.md). Verify actual account access before claiming installation; explain Free-plan limitations and required user confirmation. Project setup is not native global installation; plugin-assisted setup is unverified.
