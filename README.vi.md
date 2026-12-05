@@ -8,7 +8,7 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.5.0-alpha.2 · Bản thử nghiệm tích hợp**
+**v0.5.0-alpha.3 · Bản thử nghiệm tích hợp**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
@@ -16,7 +16,7 @@ Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình t
 
 ---
 
-> **Bắt đầu — không cần lập trình.** [Hướng dẫn cài trên Web](installation/web-quickstart.md) · [Bộ cài thử nghiệm](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-compact). Tải bộ cài đã kiểm tra rồi làm theo từng bước cho nền tảng của bạn. AI có thể hỗ trợ khi khả dụng; không cần kết nối GitHub để cài thủ công. Đây là bản thử nghiệm, chưa phát hành chính thức.
+> **Bắt đầu — không cần lập trình.** [Hướng dẫn cài trên Web](installation/web-quickstart.md) · [Bộ cài thử nghiệm](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-v3-first). Tải bộ cài đã kiểm tra rồi làm theo từng bước cho nền tảng của bạn. AI có thể hỗ trợ khi khả dụng; không cần kết nối GitHub để cài thủ công. Đây là bản thử nghiệm, chưa phát hành chính thức.
 
 
 ## Biết chưa chắc đã hiểu.
@@ -92,7 +92,7 @@ Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/meth
 
 Skill không cần API key, server hoặc dependency riêng.
 
-Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-integrated) của lượt chạy thành công đúng commit. Tải artifact, giải nén và dùng ZIP skill bên trong hoặc file cho Project/Gem. Artifact có thể cần đăng nhập GitHub và có hạn sử dụng; nếu không tải được, dùng hướng dẫn đóng gói.
+Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-v3-first) của lượt chạy thành công đúng commit. Tải artifact, giải nén và dùng ZIP skill bên trong hoặc file cho Project/Gem. Artifact có thể cần đăng nhập GitHub và có hạn sử dụng; nếu không tải được, dùng hướng dẫn đóng gói.
 
 | Nền tảng | Hướng dẫn |
 |---|---|
@@ -105,7 +105,7 @@ Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lh
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
 | Agent khác | [Cài đặt](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-compact.zip) · [Đóng gói skill ZIP](installation/packaging.md)
+[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-v3-first.zip) · [Đóng gói skill ZIP](installation/packaging.md)
 
 Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
 
@@ -117,9 +117,9 @@ Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark ha
 
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
 
-## Điểm mới v0.5.0-alpha.2
+## Điểm mới v0.5.0-alpha.3
 
-Core tinh gọn, ngân sách 7.000 ký tự, đọc reference theo nhu cầu, luồng đọc hình ảnh rõ ràng và quy trình cài Web thủ công với bộ cài tái lập. Chưa kiểm thử runtime.
+Khôi phục tiến trình giải thích từ tình huống cụ thể, kiểm soát độ sâu, chủ động trực quan hóa và đọc tài liệu tham chiếu phù hợp. Giữ ngân sách 7.000 ký tự và quy trình cài đặt thủ công. Chưa kiểm thử runtime.
 
 ## Điểm mới v0.4.1-alpha
 
