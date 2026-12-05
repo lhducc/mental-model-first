@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0-alpha.4 — strict-adherence experimental candidate
+
+- Define an activation contract: optional activation, mandatory applicable teaching and delivery rules.
+- Require concrete openings, meaningful headings for multi-stage explanations, relevant reference reads and purposeful visual delivery.
+- Distinguish mechanism models from recognition imagery and quizzes; require supported fallback and pre-delivery correction.
+- Preserve the seven-move flow, three references and 7,000-character instruction budget. Runtime evaluation pending; not a published release.
+
 ## 0.5.0-alpha.3 — concrete-first experimental candidate
 
 - Restore a concrete-first teaching sequence with concise, adaptive depth and integrated visual delivery.
