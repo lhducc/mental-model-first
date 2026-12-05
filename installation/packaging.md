@@ -22,7 +22,8 @@ mental-model-first.zip
     ├── SKILL.md
     └── references/
         ├── patterns.md
-        └── visual-design.md
+        ├── visual-design.md
+        └── dynamic-interactive.md
 ```
 
 No API credentials or scripts should be required by the skill. Use the [Claude guide](claude.md) or [ChatGPT guide](chatgpt.md). A ready-made GitHub Release ZIP is not yet published.
