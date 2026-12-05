@@ -5,9 +5,9 @@ Choose your platform below. Native discovery is different from copying instructi
 | Platform | Guide | Mode |
 |---|---|---|
 | Codex | [Install](codex.md) | Native |
-| ChatGPT | [Install](chatgpt.md) | Native if eligible, otherwise Project |
-| Claude web/desktop | [Install](claude.md) | ZIP |
-| Gemini Web | [Install](gemini.md) | Conditional adaptation |
+| ChatGPT | [Install](chatgpt.md) · [Illustrated PDF (Vietnamese)](MMF_ChatGPT_VI.pdf) | Native if eligible, otherwise Project |
+| Claude web/desktop | [Install](claude.md) · [Illustrated PDF (Vietnamese)](MMF_Claude_VI.pdf) | ZIP |
+| Gemini Web | [Install](gemini.md) · [Illustrated PDF (Vietnamese)](MMF_Gemini_VI.pdf) | Conditional adaptation |
 | Claude Code | [Install](claude-code.md) | Native |
 | Cursor | [Install](cursor.md) | Native |
 | GitHub Copilot | [Install](github-copilot.md) | Native on supported surfaces |

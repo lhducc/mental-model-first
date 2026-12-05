@@ -98,9 +98,9 @@ The skill itself needs no API key, server or dependencies.
 | Platform | Installation guide |
 |---|---|
 | Codex | [Native skill](installation/codex.md) |
-| ChatGPT | [Eligible native skills / Project](installation/chatgpt.md) |
-| Claude | [Skill ZIP](installation/claude.md) |
-| Gemini | [Capability-aware setup](installation/gemini.md) |
+| ChatGPT | [Eligible native skills / Project](installation/chatgpt.md) · [Illustrated PDF (Vietnamese)](installation/MMF_ChatGPT_VI.pdf) |
+| Claude | [Skill ZIP](installation/claude.md) · [Illustrated PDF (Vietnamese)](installation/MMF_Claude_VI.pdf) |
+| Gemini | [Capability-aware setup](installation/gemini.md) · [Illustrated PDF (Vietnamese)](installation/MMF_Gemini_VI.pdf) |
 | Claude Code | [Native skill](installation/claude-code.md) |
 | Cursor | [Native skill](installation/cursor.md) |
 | GitHub Copilot | [Supported surfaces](installation/github-copilot.md) |

@@ -92,9 +92,9 @@ Skill không cần API key, server hoặc dependency riêng.
 | Nền tảng | Hướng dẫn |
 |---|---|
 | Codex | [Cài đặt](installation/codex.md) |
-| ChatGPT | [Cài đặt](installation/chatgpt.md) |
-| Claude | [Cài đặt](installation/claude.md) |
-| Gemini | [Cài đặt](installation/gemini.md) |
+| ChatGPT | [Cài đặt](installation/chatgpt.md) · [PDF minh họa](installation/MMF_ChatGPT_VI.pdf) |
+| Claude | [Cài đặt](installation/claude.md) · [PDF minh họa](installation/MMF_Claude_VI.pdf) |
+| Gemini | [Cài đặt](installation/gemini.md) · [PDF minh họa](installation/MMF_Gemini_VI.pdf) |
 | Claude Code | [Cài đặt](installation/claude-code.md) |
 | Cursor | [Cài đặt](installation/cursor.md) |
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
