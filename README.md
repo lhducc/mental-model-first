@@ -8,7 +8,9 @@
 
 An Agent Skill that helps AI explain complex concepts through intuitive, accurate mental models.
 
-**v0.5.0-alpha.4 · Strict Adherence experimental candidate**
+**v0.5.0-alpha.4 · Strict Adherence · branded distribution candidate**
+
+Distribution revision: `0.5.0-alpha.4.brand.1`. For ChatGPT Plugin Creator, use the separate `mental-model-first-plugin.zip` with the official display name and bundled icon. The skill-only ZIP and teaching instructions are unchanged. Installation and icon rendering require account-level verification.
 
 [Get started](#get-started) · [How it works](#how-it-works) · [Evaluations](#evaluations) · [Tiếng Việt](README.vi.md)
 
@@ -16,7 +18,7 @@ An Agent Skill that helps AI explain complex concepts through intuitive, accurat
 
 ---
 
-> **Start here — no coding required.** [Web setup guide](installation/web-quickstart.md) · [Candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-strict-adherence). Download the verified package, then follow the steps for your AI. AI-assisted discovery and setup are optional; no GitHub connection is required for manual setup. This is a candidate, not a released download.
+> **Start here — no coding required.** [Web setup guide](installation/web-quickstart.md) · [Candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-branded-plugin). Download the verified package, then follow the steps for your AI. AI-assisted discovery and setup are optional; no GitHub connection is required for manual setup. This is a candidate, not a released download.
 
 
 ## Knowing isn't understanding.
@@ -98,7 +100,7 @@ Read the [skill instructions](skills/mental-model-first/SKILL.md), [methodology]
 
 The skill itself needs no API key, server or dependencies.
 
-For this candidate, use [CI build artifacts](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-strict-adherence) from the successful run matching your commit. Download the outer artifact, extract it, and use the inner skill-only ZIP or Project/Gem files. Artifacts may require GitHub sign-in and expire; use the packaging guide if unavailable.
+For this candidate, use [CI build artifacts](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-branded-plugin) from the successful run matching your commit. Download the outer artifact, extract it, and use the inner plugin ZIP, skill-only ZIP or Project/Gem files as appropriate. Artifacts may require GitHub sign-in and expire; use the packaging guide if unavailable.
 
 | Platform | Installation guide |
 |---|---|
@@ -119,7 +121,7 @@ git clone https://github.com/lhducc/mental-model-first.git
 
 Copy the entire [skill directory](skills/mental-model-first/) into your agent's supported skill location according to its guide. For a manual trial, provide SKILL.md and its referenced files as instructions in a fresh conversation. Manual prompting is not native skill discovery.
 
-[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-strict-adherence.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
+[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-branded-plugin.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
 
 Choose any question from the examples above, or bring your own curiosity.
 
