@@ -1,6 +1,6 @@
 # Package for upload
 
-Download and extract the repository. From its root, use one of the following commands to produce a ZIP containing only the skill directory.
+Prefer the prebuilt, version-matched package from [web setup](web-quickstart.md). If unavailable, download and extract the repository at the intended revision. From its root, use one of the following commands to produce a ZIP containing only the skill directory.
 
 macOS/Linux (zip installed):
 
@@ -30,9 +30,9 @@ No API credentials or scripts should be required by the skill. Use the [Claude g
 
 ## Reproducible build (distribution candidate)
 
-From a reviewed checkout, run `python scripts/build_skill.py --output dist`. The script uses only the Python standard library, validates the manifest and canonical inventory, generates the skill ZIP, exact Markdown instruction body, references ZIP, copied manifest, setup bundle and SHA-256 checksums. It rejects missing, extra or mismatched canonical files. The setup bundle is a transfer aid, not a native skill upload; use only mental-model-first.zip for native upload. For Projects/Gems, paste project-instructions.md into instructions and extract/upload each reference. Explicitly tell the host to consult the three reference filenames as needed. Check SHA256SUMS.txt before use. CI artifacts are not public releases; only use artifacts whose revision and version match the intended source.
+From a reviewed checkout, run `python scripts/build_skill.py --output dist`. The script uses only the Python standard library, validates the manifest and canonical inventory, generates the skill ZIP, exact Markdown instruction body, references ZIP, copied manifest, setup bundle and SHA-256 checksums. It rejects missing, extra or mismatched canonical files. The setup bundle is a transfer aid, not a native skill upload; use only mental-model-first.zip for native upload. For Projects/Gems, paste project-instructions.md into instructions and extract/upload each reference. The core already routes the three reference filenames; do not append redundant instructions. The exact generated body is limited to 7,000 characters in CI. Check SHA256SUMS.txt before use. CI artifacts are not public releases; only use artifacts whose revision and version match the intended source.
 
 
 CI checks deterministic output and rejects missing, extra or duplicate files and mismatched versions. A maintainer-created matching version tag can trigger release publication only when manifest.release_status is approved, the skill and distribution versions match, and the package checks pass. Experiment labels do not qualify. Do not create a release tag before approval.
 
-For the integrated candidate, use the CI artifact from the matching successful commit. Extract the outer Actions artifact before uploading mental-model-first.zip. The candidate manifest intentionally blocks release publication.
+For the compact candidate, use the CI artifact from the matching successful commit. Extract the outer Actions artifact before uploading mental-model-first.zip. The candidate manifest intentionally blocks release publication.

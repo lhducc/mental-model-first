@@ -1,5 +1,7 @@
 # ChatGPT
 
+Start with the [manual-first download and setup guide](web-quickstart.md). Use the version-matched prebuilt package when available; AI assistance is optional.
+
 ## Option A: Native Skills (eligible accounts)
 
 Open Plugins > Skills in the sidebar. If available, choose Create/Add > Upload from your computer and use the [skill-only package](packaging.md) in a format accepted by the uploader. Review the scan and install/enable if prompted. Personal Skills availability depends on plan and workspace settings; desktop and web/mobile may need separate installation.
@@ -9,8 +11,8 @@ Open Plugins > Skills in the sidebar. If available, choose Create/Add > Upload f
 ## Option B: Projects (no native skill required)
 
 1. Create a new Project named Mental Model First.
-2. Open Project settings and paste the Markdown body of [SKILL.md](../skills/mental-model-first/SKILL.md) (everything after the closing YAML delimiter) into Project Instructions.
-3. Upload [patterns.md](../skills/mental-model-first/references/patterns.md) [visual-design.md](../skills/mental-model-first/references/visual-design.md), and [dynamic-interactive.md](../skills/mental-model-first/references/dynamic-interactive.md) as project references. Add the instruction: "Use patterns.md for optional examples and visual-design.md for host-aware visual guidance, and dynamic-interactive.md for motion and interaction guidance."
+2. Open Project settings and paste the exact generated project-instructions.md (the Markdown body of SKILL.md after YAML; at most 7,000 characters) into Project Instructions.
+3. Extract references.zip and upload patterns.md, visual-design.md and dynamic-interactive.md individually as Project Sources. The canonical core already names and routes these files. Do not put them in Project Instructions or rewrite the core. Verify the instruction saved; if rejected, report a compatibility blocker.
 4. Start a chat inside the project and ask a conceptual question.
 
 This is manual instruction reuse, not native skill installation or automatic invocation. For a clean comparison, use a fresh project with no unrelated context and a baseline with the same settings.

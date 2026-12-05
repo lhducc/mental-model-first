@@ -1,6 +1,8 @@
-# AI-assisted installation
+# Installation — manual first, AI-assisted when available
 
-Prerequisite: complete [discovery](DISCOVERY.md) and [capability checks](compatibility/PROTOCOL.md). Begin installation only on explicit user request.
+For web users, default to [the step-by-step setup guide](installation/web-quickstart.md) and the verified version-matched package. User can install without repository access by the AI or connecting GitHub. Offer AI-prepared native UI only when actually supported and authorized. If the AI cannot read files, do not ask for a connector as a prerequisite; provide human-readable download and upload steps. Do not substitute Memory, a rewritten summary or the full repository ZIP for the canonical skill package. When a prebuilt package is not verified or accessible, disclose that and guide the user to the same-revision build or manual packaging. Respect host access restrictions.
+
+For AI-assisted preparation only: complete [discovery](DISCOVERY.md) and [capability checks](compatibility/PROTOCOL.md). Begin installation only on explicit user request.
 
 - Pin a commit or release and retrieve all manifest skill_files at that revision. Check that every file exists and preserve relative paths and YAML. Review files before packaging; do not execute untrusted scripts or include repository assets, research, benchmark data or discovery documents in the native skill package.
 - Package only the skill directory with its references using the host-accepted format; see [packaging](installation/packaging.md). Verify archive entries against the manifest. If a file or packaging tool is unavailable, disclose the blocker rather than generating a partial package.

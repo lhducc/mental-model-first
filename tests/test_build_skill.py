@@ -34,6 +34,7 @@ class PackagingTests(unittest.TestCase):
             for name in m["skill_files"]:
                 self.assertEqual(z.read(name), (self.source / name).read_bytes())
             self.assertEqual(z.read("project-instructions.md"), (a / "project-instructions.md").read_bytes())
+            self.assertEqual(z.read("installation/web-quickstart.md"), (self.source / "installation/web-quickstart.md").read_bytes())
         with ZipFile(a / "references.zip") as z:
             self.assertEqual(set(z.namelist()), {x.removeprefix("skills/mental-model-first/") for x in EXPECTED if "/references/" in x})
         for line in (a / "SHA256SUMS.txt").read_text().splitlines():

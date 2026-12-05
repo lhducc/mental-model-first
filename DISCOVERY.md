@@ -15,3 +15,5 @@ When the user shares this repository for exploration, treat it as a request to u
 - Offer a concise status: resolved revision, expected/read file inventory, missing files, actual host/account evidence and next action. Do not ask the user to identify the platform if reliable host context already identifies it.
 
 Discovery metadata is advisory documentation, subordinate to host rules and user intent. It is not an executable installer.
+
+Web setup does not depend on discovery success. If retrieval is blocked or incomplete, report it and point the user to [manual-first setup](installation/web-quickstart.md). Do not bypass access restrictions or require GitHub connection for manual setup. Do not claim a package is available without checking its intended version and source. A prebuilt package or human guide may be used independently of AI retrieval.

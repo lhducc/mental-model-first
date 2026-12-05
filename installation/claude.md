@@ -1,6 +1,8 @@
 # Claude web / desktop
 
-1. Create the skill-only ZIP using [packaging](packaging.md).
+Start with the [manual-first download and setup guide](web-quickstart.md). Use the version-matched prebuilt package when available; AI assistance is optional.
+
+1. Download the verified mental-model-first.zip, or create the skill-only ZIP using [packaging](packaging.md) when unavailable.
 2. In Claude, check that Skills and any required execution capability are enabled and available for your account/workspace.
 3. Open Customize > Skills, choose to add/create a skill, then upload the ZIP and enable it.
 4. Start a fresh conversation and ask Claude to use Mental Model First to explain Docker volumes.

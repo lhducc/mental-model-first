@@ -8,7 +8,7 @@
 
 An Agent Skill that helps AI explain complex concepts through intuitive, accurate mental models.
 
-**v0.5.0-alpha.1 · Integrated experimental candidate**
+**v0.5.0-alpha.2 · Integrated experimental candidate**
 
 [Get started](#get-started) · [How it works](#how-it-works) · [Evaluations](#evaluations) · [Tiếng Việt](README.vi.md)
 
@@ -16,7 +16,7 @@ An Agent Skill that helps AI explain complex concepts through intuitive, accurat
 
 ---
 
-> **Web AI quick start (experimental):** Read [manifest.json](manifest.json), [DISCOVERY.md](DISCOVERY.md), [INSTALL.md](INSTALL.md) and the [platform protocol](compatibility/PROTOCOL.md). Honor an explicitly supplied branch, tag or commit; otherwise resolve the default branch. Pin one commit, read all four canonical skill files listed in the manifest and report actual access or missing content. A bare link is not installation consent. Recommend an accessible starting configuration without claiming an optimal model. Check account UI and official documentation before selecting native Skills, Projects or Gems. If access fails, try revision-pinned raw files or ask the user for the complete verified setup bundle; do not invent contents. [Package and verification guide](installation/packaging.md).
+> **Start here — no coding required.** [Web setup guide](installation/web-quickstart.md) · [Candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-compact). Download the verified package, then follow the steps for your AI. AI-assisted discovery and setup are optional; no GitHub connection is required for manual setup. This is a candidate, not a released download.
 
 
 ## Knowing isn't understanding.
@@ -94,7 +94,7 @@ Read the [skill instructions](skills/mental-model-first/SKILL.md), [methodology]
 
 ## Get started
 
-**Using ChatGPT, Claude or Gemini on the web?** Share this repository URL with your AI to explore the skill, get evidence-aware model and usage guidance, and request installation assistance. See [AI discovery](DISCOVERY.md), [manifest](manifest.json), and [installation protocol](INSTALL.md). URL-based discovery and assisted installation are experimental; account limits and required confirmation still apply.
+**ChatGPT, Claude or Gemini on the web?** Follow the [step-by-step web guide](installation/web-quickstart.md). If your AI can access the repository, it may also help with [discovery](DISCOVERY.md), [version verification](manifest.json) and [installation](INSTALL.md). Do not depend on link retrieval or automatic installation.
 
 The skill itself needs no API key, server or dependencies.
 
@@ -119,7 +119,7 @@ git clone https://github.com/lhducc/mental-model-first.git
 
 Copy the entire [skill directory](skills/mental-model-first/) into your agent's supported skill location according to its guide. For a manual trial, provide SKILL.md and its referenced files as instructions in a fresh conversation. Manual prompting is not native skill discovery.
 
-[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-integrated.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
+[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-compact.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
 
 Choose any question from the examples above, or bring your own curiosity.
 
@@ -131,9 +131,9 @@ The repository does not yet contain recorded trial results. No benchmark scores,
 
 [Human evaluation protocol](evaluations/README.md) · [Compatibility tracking](evaluations/compatibility-matrix.md)
 
-## What's new in v0.5.0-alpha.1
+## What's new in v0.5.0-alpha.2
 
-Stronger concrete anchors, progressive headings, cognitive and visual continuity and goal-driven depth, combined with revision-aware discovery, account-specific capability checks and reproducible packaging. This is an integrated candidate, not a published release; comparative runtime evaluation is pending.
+Compact core, a 7,000-character instruction budget, conditional reference loading, stronger visual grounding and reading flow, and manual-first web setup with reproducible packages. Runtime evaluation pending.
 
 ## What's new in v0.4.1-alpha
 

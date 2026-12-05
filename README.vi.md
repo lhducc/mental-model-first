@@ -8,7 +8,7 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.5.0-alpha.1 · Bản thử nghiệm tích hợp**
+**v0.5.0-alpha.2 · Bản thử nghiệm tích hợp**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
@@ -16,7 +16,7 @@ Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình t
 
 ---
 
-> **Bắt đầu với AI Web (thử nghiệm):** Đọc [manifest.json](manifest.json), [DISCOVERY.md](DISCOVERY.md), [INSTALL.md](INSTALL.md) và [quy trình nền tảng](compatibility/PROTOCOL.md). Ưu tiên branch, tag hoặc commit được chỉ định; nếu không có, dùng branch mặc định. Chọn một commit, đọc đủ bốn file skill trong manifest và báo rõ file không truy cập được. Gửi link không phải là đồng ý cài đặt. Đề xuất cấu hình khả dụng, không khẳng định model tối ưu khi chưa có bằng chứng. Kiểm tra giao diện tài khoản và tài liệu chính thức trước khi chọn Skills, Projects hoặc Gems. Nếu không đọc được repo, thử link raw cùng commit hoặc yêu cầu người dùng cung cấp bộ cài đầy đủ đã kiểm tra; không tự bịa nội dung. [Đóng gói và xác minh](installation/packaging.md).
+> **Bắt đầu — không cần lập trình.** [Hướng dẫn cài trên Web](installation/web-quickstart.md) · [Bộ cài thử nghiệm](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-compact). Tải bộ cài đã kiểm tra rồi làm theo từng bước cho nền tảng của bạn. AI có thể hỗ trợ khi khả dụng; không cần kết nối GitHub để cài thủ công. Đây là bản thử nghiệm, chưa phát hành chính thức.
 
 
 ## Biết chưa chắc đã hiểu.
@@ -88,7 +88,7 @@ Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/meth
 
 ## Cài đặt
 
-**Dùng ChatGPT, Claude hoặc Gemini trên web?** Gửi link repository cho AI để tìm hiểu skill, nhận gợi ý model và cách sử dụng có căn cứ, rồi yêu cầu hỗ trợ cài đặt. Xem [quy trình khám phá](DISCOVERY.md), [manifest](manifest.json) và [quy trình cài đặt](INSTALL.md). Đây là hướng thử nghiệm; giới hạn tài khoản và bước xác nhận vẫn áp dụng.
+**Dùng ChatGPT, Claude hoặc Gemini trên web?** Làm theo [hướng dẫn từng bước](installation/web-quickstart.md). Nếu AI đọc được repository, nó có thể hỗ trợ [tìm hiểu](DISCOVERY.md), [kiểm tra phiên bản](manifest.json) và [cài đặt](INSTALL.md). Không phụ thuộc vào khả năng đọc link hay cài tự động.
 
 Skill không cần API key, server hoặc dependency riêng.
 
@@ -105,7 +105,7 @@ Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lh
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
 | Agent khác | [Cài đặt](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-integrated.zip) · [Đóng gói skill ZIP](installation/packaging.md)
+[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-compact.zip) · [Đóng gói skill ZIP](installation/packaging.md)
 
 Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
 
@@ -117,9 +117,9 @@ Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark ha
 
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
 
-## Điểm mới v0.5.0-alpha.1
+## Điểm mới v0.5.0-alpha.2
 
-Cải thiện điểm neo cụ thể, đầu mục theo tiến trình hiểu biết, tính liên tục của lời giải thích và hình ảnh, độ sâu theo mục tiêu; kết hợp khám phá theo revision, kiểm tra khả năng tài khoản và đóng gói tái lập. Đây là bản thử nghiệm tích hợp, chưa phát hành; đang chờ kiểm thử runtime.
+Core tinh gọn, ngân sách 7.000 ký tự, đọc reference theo nhu cầu, luồng đọc hình ảnh rõ ràng và quy trình cài Web thủ công với bộ cài tái lập. Chưa kiểm thử runtime.
 
 ## Điểm mới v0.4.1-alpha
 
