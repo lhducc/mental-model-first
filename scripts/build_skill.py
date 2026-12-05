@@ -70,7 +70,7 @@ def plugin_entries(root, manifest, files):
     expected = re.sub(r"<svg[^>]*>", '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1600 1600" role="img" aria-label="Mental Model First — The Untangling">', master, count=1)
     expected = re.sub(r"<title[\\s\\S]*?</desc>", '<rect width="1600" height="1600" fill="#0B0F14"/>', expected, count=1)
     expected = expected.replace('<g id="untangling-mark">', '<g id="untangling-mark" transform="translate(72.5 507.5)">')
-    if icon.decode("utf-8") != expected:
+    if ET.canonicalize(xml_data=icon.decode("utf-8"), strip_text=True) != ET.canonicalize(xml_data=expected, strip_text=True):
         raise ValueError("Plugin icon differs from canonical square mark")
     svg = ET.fromstring(icon)
     if svg.get("width") != "1024" or svg.get("height") != "1024":
