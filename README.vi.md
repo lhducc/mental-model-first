@@ -8,7 +8,9 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.5.0-alpha.4 · Bản thử nghiệm Strict Adherence**
+**v0.5.0-alpha.4 · Strict Adherence · bản thử nghiệm phân phối có nhận diện**
+
+Revision phân phối: `0.5.0-alpha.4.brand.1`. Với ChatGPT Plugin Creator, dùng riêng `mental-model-first-plugin.zip` có tên và icon thương hiệu. ZIP skill và hướng dẫn giảng dạy không đổi. Cần kiểm tra cài đặt và hiển thị icon trên tài khoản thực tế.
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
@@ -16,7 +18,7 @@ Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình t
 
 ---
 
-> **Bắt đầu — không cần lập trình.** [Hướng dẫn cài trên Web](installation/web-quickstart.md) · [Bộ cài thử nghiệm](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-strict-adherence). Tải bộ cài đã kiểm tra rồi làm theo từng bước cho nền tảng của bạn. AI có thể hỗ trợ khi khả dụng; không cần kết nối GitHub để cài thủ công. Đây là bản thử nghiệm, chưa phát hành chính thức.
+> **Bắt đầu — không cần lập trình.** [Hướng dẫn cài trên Web](installation/web-quickstart.md) · [Bộ cài thử nghiệm](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-branded-plugin). Tải bộ cài đã kiểm tra rồi làm theo từng bước cho nền tảng của bạn. AI có thể hỗ trợ khi khả dụng; không cần kết nối GitHub để cài thủ công. Đây là bản thử nghiệm, chưa phát hành chính thức.
 
 
 ## Biết chưa chắc đã hiểu.
@@ -92,7 +94,7 @@ Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/meth
 
 Skill không cần API key, server hoặc dependency riêng.
 
-Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-strict-adherence) của lượt chạy thành công đúng commit. Tải artifact, giải nén và dùng ZIP skill bên trong hoặc file cho Project/Gem. Artifact có thể cần đăng nhập GitHub và có hạn sử dụng; nếu không tải được, dùng hướng dẫn đóng gói.
+Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-branded-plugin) của lượt chạy thành công đúng commit. Tải artifact, giải nén và dùng ZIP plugin, ZIP skill hoặc file cho Project/Gem tùy nền tảng. Artifact có thể cần đăng nhập GitHub và có hạn sử dụng; nếu không tải được, dùng hướng dẫn đóng gói.
 
 | Nền tảng | Hướng dẫn |
 |---|---|
@@ -105,7 +107,7 @@ Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lh
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
 | Agent khác | [Cài đặt](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-strict-adherence.zip) · [Đóng gói skill ZIP](installation/packaging.md)
+[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-branded-plugin.zip) · [Đóng gói skill ZIP](installation/packaging.md)
 
 Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
 
