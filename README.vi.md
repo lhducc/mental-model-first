@@ -126,6 +126,8 @@ Developed with OpenAI's ChatGPT.
 
 ## Giấy phép
 
-Dự án độc lập, không phải sản phẩm chính thức của OpenAI. Giấy phép đang chờ lựa chọn; repo public không tự động cấp quyền tái sử dụng mã nguồn.
+Phát hành theo [giấy phép MIT](LICENSE). Bạn có thể sử dụng, chỉnh sửa và phân phối lại các tài liệu gốc của dự án theo điều khoản giấy phép. Nhãn hiệu và tài liệu của bên thứ ba vẫn thuộc quyền của các chủ sở hữu tương ứng.
+
+Dự án độc lập, không phải sản phẩm chính thức của OpenAI.
 
 [Nhận diện thương hiệu](BRAND.md) · [English README](README.md)

@@ -150,4 +150,6 @@ Developed with OpenAI's ChatGPT.
 
 ## License
 
-This is an independent project, not an official OpenAI project. License selection is pending maintainer approval. Public visibility alone does not grant open-source reuse rights.
+Released under the [MIT License](LICENSE). You may use, modify and redistribute the project's original materials, subject to the license terms. Third-party trademarks and materials remain subject to their respective rights.
+
+This is an independent project, not an official OpenAI project.
