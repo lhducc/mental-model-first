@@ -8,7 +8,7 @@
 
 An Agent Skill that helps AI explain complex concepts through intuitive, accurate mental models.
 
-**v0.2.0-alpha · Human evaluation in progress**
+**v0.4.0-alpha · Human evaluation in progress**
 
 [Get started](#get-started) · [How it works](#how-it-works) · [Evaluations](#evaluations) · [Tiếng Việt](README.vi.md)
 
@@ -91,6 +91,8 @@ Read the [skill instructions](skills/mental-model-first/SKILL.md), [methodology]
 
 ## Get started
 
+**Using ChatGPT, Claude or Gemini on the web?** Share this repository URL with your AI to explore the skill, get evidence-aware model and usage guidance, and request installation assistance. See [AI discovery](DISCOVERY.md), [manifest](manifest.json), and [installation protocol](INSTALL.md). URL-based discovery and assisted installation are experimental; account limits and required confirmation still apply.
+
 The skill itself needs no API key, server or dependencies.
 
 | Platform | Installation guide |
@@ -98,6 +100,7 @@ The skill itself needs no API key, server or dependencies.
 | Codex | [Native skill](installation/codex.md) |
 | ChatGPT | [Eligible native skills / Project](installation/chatgpt.md) |
 | Claude | [Skill ZIP](installation/claude.md) |
+| Gemini | [Capability-aware setup](installation/gemini.md) |
 | Claude Code | [Native skill](installation/claude-code.md) |
 | Cursor | [Native skill](installation/cursor.md) |
 | GitHub Copilot | [Supported surfaces](installation/github-copilot.md) |
@@ -123,9 +126,9 @@ The repository does not yet contain recorded trial results. No benchmark scores,
 
 [Human evaluation protocol](evaluations/README.md) · [Compatibility tracking](evaluations/compatibility-matrix.md)
 
-## What's new in v0.2.0-alpha
+## What's new in v0.4.0-alpha
 
-Guided discovery, progressive depth control, natural language and proactive host-aware visualization. These are hypotheses from a single qualitative baseline, not proven improvements.
+Web-first AI discovery, capability-aware model recommendations, transparent account limitations and assisted installation for ChatGPT, Claude and Gemini. Runtime verification is pending.
 
 ## Explore the project
 

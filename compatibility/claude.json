@@ -1,0 +1,14 @@
+{
+  "platform": "Claude Web",
+  "priority": "P0",
+  "routes": [
+    "native skill artifact and user Save if supported",
+    "skill-only ZIP upload"
+  ],
+  "official_docs": [
+    "https://support.claude.com/en/articles/12512180-use-skills-in-claude"
+  ],
+  "guide": "installation/claude.md",
+  "free_disclosure": "Verify Skills and execution access, plan limits and workspace restrictions. A generated artifact is not an installed skill; ask the user to Save when required.",
+  "status": "runtime_verification_pending"
+}

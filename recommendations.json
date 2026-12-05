@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill_version": "0.4.0-alpha",
+  "status": "no_approved_comparative_results",
+  "results": [],
+  "policy": {
+    "criteria": [
+      "factual accuracy",
+      "causal understanding",
+      "skill adherence",
+      "visualization usefulness",
+      "transfer",
+      "latency and access"
+    ],
+    "default": "Choose an accessible general-purpose model with ordinary or moderate reasoning as a provisional starting point; adjust to task complexity and actual host options. No optimal model established.",
+    "freshness": "Verify model availability and plan constraints against current official sources. Do not infer superiority from recency or reasoning effort.",
+    "publication": "Only approved public aggregate evaluation results may be added; exclude internal observations and independent test items or answers."
+  }
+}

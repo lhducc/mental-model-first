@@ -8,7 +8,7 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.2.0-alpha · Đang trong giai đoạn đánh giá**
+**v0.4.0-alpha · Đang trong giai đoạn đánh giá**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
@@ -85,6 +85,8 @@ Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/meth
 
 ## Cài đặt
 
+**Dùng ChatGPT, Claude hoặc Gemini trên web?** Gửi link repository cho AI để tìm hiểu skill, nhận gợi ý model và cách sử dụng có căn cứ, rồi yêu cầu hỗ trợ cài đặt. Xem [quy trình khám phá](DISCOVERY.md), [manifest](manifest.json) và [quy trình cài đặt](INSTALL.md). Đây là hướng thử nghiệm; giới hạn tài khoản và bước xác nhận vẫn áp dụng.
+
 Skill không cần API key, server hoặc dependency riêng.
 
 | Nền tảng | Hướng dẫn |
@@ -92,6 +94,7 @@ Skill không cần API key, server hoặc dependency riêng.
 | Codex | [Cài đặt](installation/codex.md) |
 | ChatGPT | [Cài đặt](installation/chatgpt.md) |
 | Claude | [Cài đặt](installation/claude.md) |
+| Gemini | [Cài đặt](installation/gemini.md) |
 | Claude Code | [Cài đặt](installation/claude-code.md) |
 | Cursor | [Cài đặt](installation/cursor.md) |
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
@@ -109,9 +112,9 @@ Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark ha
 
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
 
-## Điểm mới v0.2.0-alpha
+## Điểm mới v0.4.0-alpha
 
-Dẫn dắt suy luận, kiểm soát độ sâu, diễn đạt tự nhiên và chủ động trực quan hóa phù hợp nền tảng. Đây là giả thuyết cải tiến từ một quan sát ban đầu, chưa được kiểm chứng.
+Khám phá skill từ link GitHub, đề xuất model có căn cứ, minh bạch giới hạn tài khoản và hỗ trợ cài đặt cho ChatGPT, Claude và Gemini. Đang chờ kiểm thử runtime.
 
 ## Behind the project
 

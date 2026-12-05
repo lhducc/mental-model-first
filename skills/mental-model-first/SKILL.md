@@ -2,7 +2,7 @@
 name: mental-model-first
 description: Explain unfamiliar concepts, technologies, systems, and mechanisms through intuitive mental models grounded in the learner's existing knowledge. Use for learning questions, conceptual confusion, comparisons, why/how questions, and requests for clear step-by-step explanations.
 metadata:
-  version: "0.2.0-alpha"
+  version: "0.4.0-alpha"
 ---
 
 # Mental Model First
