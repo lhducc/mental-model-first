@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0-alpha.3 — concrete-first experimental candidate
+
+- Restore a concrete-first teaching sequence with concise, adaptive depth and integrated visual delivery.
+- Require relevant accessible references and check response quality before delivery.
+- Preserve the three reference files, manual-first setup and the 7,000-character instruction budget.
+- Runtime evaluation pending; not a published release.
+
 ## 0.5.0-alpha.2 — compact core and manual-first candidate
 
 - Consolidate core wording within a 7,000-character Project instruction budget while retaining teaching and rendering guardrails.
