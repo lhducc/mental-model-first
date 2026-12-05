@@ -57,6 +57,13 @@ That's why 3 divided by ½ equals 6.
 
 *An illustration of the method, not a benchmark result.*
 
+### Explore more complex mechanisms
+
+- [**Message queues:** Why can a service accept a sudden burst of work without processing everything immediately?](examples/README.md#1-why-do-message-queues-help-a-busy-service)
+- [**Heat pumps:** How can a heat pump deliver more heat than the electrical energy it uses?](examples/README.md#2-how-can-a-heat-pump-deliver-more-heat-than-the-electrical-energy-it-uses)
+
+[Explore the illustrated explanations](examples/README.md). These are authored demonstrations of the method, not benchmark results.
+
 ## Curiosity has no boundaries
 
 <p align="center">

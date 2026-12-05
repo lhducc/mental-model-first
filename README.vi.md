@@ -57,6 +57,13 @@ Từ 3 ly lớn, bạn có được 6 ly nhỏ.
 
 *Ví dụ minh họa phương pháp, không phải kết quả benchmark.*
 
+### Khám phá những cơ chế phức tạp hơn
+
+- [**Hàng đợi thông điệp:** Tại sao hệ thống có thể tiếp nhận một lượng lớn công việc mà không cần xử lý hết ngay lập tức?](examples/README.vi.md#1-tại-sao-hàng-đợi-giúp-hệ-thống-xử-lý-lúc-đông-người-dùng)
+- [**Máy bơm nhiệt:** Tại sao lượng nhiệt cung cấp có thể lớn hơn lượng điện năng tiêu thụ?](examples/README.vi.md#2-tại-sao-máy-bơm-nhiệt-có-thể-cung-cấp-nhiều-nhiệt-hơn-lượng-điện-tiêu-thụ)
+
+[Xem ví dụ giải thích chuyên sâu và sơ đồ minh họa](examples/README.vi.md). Các ví dụ được biên soạn để minh họa phương pháp, không phải kết quả benchmark.
+
 ## Sự tò mò không có giới hạn
 
 <p align="center">
