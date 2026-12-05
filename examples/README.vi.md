@@ -1,45 +1,73 @@
 # Hiểu sâu hơn một định nghĩa
 
-Hai ví dụ do dự án biên soạn để minh họa phương pháp Mental Model First. Đây không phải hội thoại thực tế của model, kết quả benchmark hay bằng chứng về hiệu quả học tập. Các đoạn giải thích theo định nghĩa cũng chỉ là minh họa, không đại diện cho mọi câu trả lời của AI khi chưa cài skill.
-
 [English](README.md) · [Về trang chủ](../README.vi.md)
 
 ## 1. Tại sao hàng đợi giúp hệ thống xử lý lúc đông người dùng?
 
-**Giải thích theo định nghĩa:** Hàng đợi thông điệp (message queue) lưu công việc chờ xử lý bất đồng bộ và giúp tách bên gửi khỏi bên nhận.
+**Giải thích theo định nghĩa:** Hàng đợi thông điệp (message queue) lưu công việc để một bộ phận khác có thể xử lý sau.
 
-**Giải thích theo Mental Model First:** Hãy tưởng tượng một cửa hàng trực tuyến nhận 120 đơn hàng cùng lúc, nhưng hệ thống chỉ xử lý được 40 đơn mỗi phút. Nếu khách nào cũng phải chờ xử lý xong thì mới nhận được phản hồi, cửa hàng có thể trở nên chậm chạp khi lượng khách tăng đột ngột.
+**Giải thích theo Mental Model First:**
 
-Thay vì vậy, cửa hàng có thể nhận đơn, đưa công việc vào một hàng đợi rồi để bộ phận xử lý lần lượt giải quyết. Khi công việc đã được tiếp nhận một cách đáng tin cậy, cửa hàng có thể xác nhận đã nhận đơn mà không cần nói rằng đơn đã xử lý xong.
+### Hãy tưởng tượng bạn đang mua cà phê
 
-![120 công việc đến cùng lúc; bộ phận xử lý 40 công việc mỗi phút, giả sử không có công việc mới.](../assets/visuals/example-queue-vi.svg)
+Có 6 khách đến cùng lúc, nhưng nhân viên pha chế chỉ làm được 2 ly mỗi phút.
 
-Sau một phút còn 80 công việc; sau hai phút còn 40; sau ba phút không còn công việc chờ (giả sử không có đơn mới và tốc độ xử lý ổn định).
+Nếu thu ngân phải đợi pha xong cà phê cho khách đầu tiên mới nhận đơn của khách tiếp theo, những người còn lại sẽ phải đứng chờ ngay cả khi họ chỉ muốn gọi món.
 
-**Hàng đợi thay đổi thời điểm công việc được xử lý, chứ không làm tăng năng lực xử lý.** Đó là ý tưởng của việc lưu tạm công việc và xử lý bất đồng bộ. Bên gửi đưa công việc vào hàng đợi, bên nhận xử lý độc lập.
+Quán có cách khác: thu ngân nhận đơn của cả 6 khách, chuyển các phiếu gọi món cho nhân viên pha chế và báo cho khách biết đơn đã được nhận.
 
-Đây là mô hình đơn giản hóa: hàng đợi thực tế có giới hạn dung lượng, có thể cần thử lại và có những cơ chế bảo đảm chuyển giao khác nhau. Đã nhận công việc không đồng nghĩa với đã hoàn thành.
+Nhân viên pha chế lấy từng phiếu để làm cà phê.
 
-**Thử tự suy luận:** Nếu mỗi phút có thêm 60 công việc nhưng hệ thống chỉ xử lý được 40, liệu hàng đợi có hết không? Cần thay đổi điều gì?
+![Thu ngân nhận 6 đơn; số đơn chờ giảm từ 6 xuống 4, 2 rồi 0 khi pha được 2 ly mỗi phút.](../assets/visuals/example-queue-vi.svg)
+
+Sau một phút, 2 ly đã xong và còn 4 đơn chờ. Sau ba phút, cả 6 ly đều xong (nếu không có đơn mới).
+
+### Máy tính cũng có thể làm như vậy
+
+Khi bạn đặt hàng trên một website, website có thể lưu yêu cầu của bạn vào một hàng đợi, báo đã nhận đơn rồi để một chương trình khác xử lý các công việc phía sau, chẳng hạn gửi email xác nhận.
+
+Danh sách các yêu cầu đang chờ đó chính là **hàng đợi thông điệp (message queue)**. Việc không cần đợi công việc hoàn thành mới tiếp tục được gọi là xử lý bất đồng bộ.
+
+**Quán cà phê không pha nhanh hơn. Website cũng không tự xử lý được nhiều công việc hơn. Điểm khác biệt là khâu nhận yêu cầu không phải chờ khâu xử lý hoàn thành.**
+
+Hệ thống vẫn có thể quá tải nếu công việc đến nhanh hơn khả năng xử lý trong thời gian dài. Và báo đã nhận đơn không đồng nghĩa với báo đã hoàn tất đơn.
+
+**Thử tự suy luận:** Nếu mỗi phút có 3 khách mới gọi cà phê nhưng quán chỉ pha được 2 ly, chuyện gì sẽ xảy ra với số phiếu đang chờ?
 
 ## 2. Tại sao máy bơm nhiệt có thể cung cấp nhiều nhiệt hơn lượng điện tiêu thụ?
 
-**Giải thích theo định nghĩa:** Máy bơm nhiệt (heat pump) dùng công từ bên ngoài để chuyển nhiệt từ nơi có nhiệt độ thấp sang nơi có nhiệt độ cao.
+**Giải thích theo định nghĩa:** Máy bơm nhiệt (heat pump) dùng năng lượng để chuyển nhiệt từ nơi lạnh hơn sang nơi ấm hơn.
 
-**Giải thích theo Mental Model First:** Hãy tưởng tượng bạn muốn sưởi ấm căn nhà vào mùa đông. Máy sưởi điện thông thường biến điện năng thành nhiệt. Máy bơm nhiệt làm theo cách khác: nó dùng điện để chuyển lượng nhiệt vốn có ở bên ngoài vào trong nhà.
+**Giải thích theo Mental Model First:**
 
-Ngay cả không khí lạnh cũng chứa nhiệt năng. Môi chất lạnh hấp thụ nhiệt ngoài trời khi có nhiệt độ thấp hơn không khí bên ngoài. Máy nén dùng công để tăng áp suất và nhiệt độ của môi chất, giúp nó tỏa nhiệt trong nhà. Sau đó, bộ phận tiết lưu làm giảm áp suất để chu trình lặp lại.
+### Hãy nghĩ đến chiếc tủ lạnh nhà bạn
 
-![Cân bằng năng lượng minh họa: 2 đơn vị nhiệt ngoài trời cộng 1 đơn vị điện năng tạo ra 3 đơn vị nhiệt đưa vào nhà.](../assets/visuals/example-heat-pump-vi.svg)
+Bạn có thể từng thấy phía sau tủ lạnh khá ấm, trong khi thức ăn bên trong lại lạnh.
 
-Trong ví dụ minh họa ở trạng thái ổn định này, máy lấy 2 đơn vị nhiệt từ ngoài trời, dùng thêm 1 đơn vị điện năng và đưa 3 đơn vị nhiệt vào nhà.
+Tủ lạnh không chỉ tạo ra một khoảng không lạnh. Nó lấy nhiệt từ bên trong tủ và đưa nhiệt ra ngoài. Điện giúp máy thực hiện việc di chuyển nhiệt đó.
 
-**Máy bơm nhiệt không tạo ra năng lượng từ hư không; nó dùng công để vận chuyển lượng nhiệt đã tồn tại.** Hệ số hiệu quả sưởi (COP) là lượng nhiệt cung cấp chia cho lượng điện năng tiêu thụ: bằng 3 trong ví dụ này.
+Bây giờ hãy tưởng tượng một thiết bị làm việc theo ý tưởng tương tự, nhưng mục tiêu lần này là đưa nhiệt từ ngoài trời vào để sưởi ấm căn nhà. Đó là máy bơm nhiệt ở chế độ sưởi.
 
-Đây là mô hình cân bằng năng lượng lý tưởng hóa, không phải thông số hiệu suất của một sản phẩm. Hiệu quả thực tế phụ thuộc nhiệt độ, thiết bị và điều kiện vận hành. Chu trình cần công; nhiệt không tự truyền từ nơi lạnh sang nơi nóng.
+### Nhưng ngoài trời lạnh thì lấy nhiệt ở đâu?
 
-**Thử tự suy luận:** Nếu ngoài trời lạnh hơn nhưng bạn vẫn muốn giữ nguyên nhiệt độ trong nhà, tại sao máy có thể cần nhiều điện hơn để cung cấp cùng một lượng nhiệt?
+Lạnh không có nghĩa là không có nhiệt năng. Ngay cả không khí lạnh, các phân tử vẫn chuyển động và có năng lượng.
+
+Máy bơm nhiệt làm cho chất lưu bên trong máy lạnh hơn không khí ngoài trời để nó hấp thụ nhiệt. Sau đó, máy dùng điện để nén chất lưu, làm nó nóng lên đủ để truyền nhiệt vào trong nhà.
+
+### Vậy tại sao dùng ít điện mà lại đưa được nhiều nhiệt vào nhà?
+
+Hãy dùng cùng một đơn vị đo năng lượng. Giả sử máy dùng 1 đơn vị điện để lấy thêm 2 đơn vị năng lượng từ không khí ngoài trời.
+
+![Máy dùng 1 đơn vị điện, lấy 2 đơn vị năng lượng từ ngoài trời và đưa 3 đơn vị nhiệt vào nhà.](../assets/visuals/example-heat-pump-vi.svg)
+
+Trong ví dụ này, căn nhà nhận được 3 đơn vị nhiệt. Trong đó có 2 đơn vị được lấy từ ngoài trời và 1 đơn vị từ điện năng cung cấp cho máy.
+
+**Máy không biến 1 thành 3. Nó dùng điện để chuyển thêm năng lượng có sẵn từ nơi khác vào nhà.**
+
+Con số 3 là một ví dụ về hệ số hiệu quả sưởi (COP): lượng nhiệt cung cấp chia cho lượng điện tiêu thụ. Đây là mô hình đơn giản hóa; hiệu quả thật còn phụ thuộc vào nhiệt độ và thiết bị.
+
+**Thử tự suy luận:** Nếu một chiếc máy chỉ biến điện thành nhiệt mà không lấy thêm nhiệt từ ngoài trời, với 1 đơn vị điện thì nó có thể đưa bao nhiêu đơn vị nhiệt vào nhà?
 
 ---
 
-Đây là ví dụ minh họa phương pháp, không phải khuôn mẫu bắt buộc. Độ sâu và hình trực quan cần phù hợp với câu hỏi của người học.
+*Các ví dụ trên do dự án biên soạn để minh họa phương pháp, không phải hội thoại thực tế của AI hay kết quả benchmark. Các đoạn định nghĩa là ví dụ về cách trình bày, không đại diện cho mọi AI chưa cài skill.*
