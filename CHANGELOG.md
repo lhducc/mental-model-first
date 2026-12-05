@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0-alpha.1 — integrated experimental candidate
+
+- Combine stronger concrete anchors, progressive headings, cognitive continuity, adaptive depth and visual continuity with revision-aware discovery and account-specific installation assistance.
+- Preserve all four canonical skill files and dynamic/interactive guidance.
+- Synchronize skill and distribution versions, generate reproducible packages, and prevent candidate release publication.
+- Comparative runtime evaluation pending; not a release.
+
 ## 0.5.0-alpha.distribution.1 — experimental distribution candidate
 
 - Add prominent bilingual discovery instructions, retrieval recovery, revision checks and account-specific capability checks.

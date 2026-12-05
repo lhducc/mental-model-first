@@ -8,7 +8,7 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**Skill v0.4.1-alpha · Distribution 0.5.0-alpha.distribution.1 (thử nghiệm)**
+**v0.5.0-alpha.1 · Bản thử nghiệm tích hợp**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
@@ -16,7 +16,7 @@ Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình t
 
 ---
 
-> **Bắt đầu với AI Web (thử nghiệm):** Đọc [manifest.json](manifest.json), [DISCOVERY.md](DISCOVERY.md), [INSTALL.md](INSTALL.md) và [quy trình nền tảng](compatibility/PROTOCOL.md). Chọn một commit, đọc đủ bốn file skill trong manifest và báo rõ file không truy cập được. Gửi link không phải là đồng ý cài đặt. Đề xuất cấu hình khả dụng, không khẳng định model tối ưu khi chưa có bằng chứng. Kiểm tra giao diện tài khoản và tài liệu chính thức trước khi chọn Skills, Projects hoặc Gems. Nếu không đọc được repo, thử link raw cùng commit hoặc yêu cầu người dùng cung cấp bộ cài đầy đủ đã kiểm tra; không tự bịa nội dung. [Đóng gói và xác minh](installation/packaging.md).
+> **Bắt đầu với AI Web (thử nghiệm):** Đọc [manifest.json](manifest.json), [DISCOVERY.md](DISCOVERY.md), [INSTALL.md](INSTALL.md) và [quy trình nền tảng](compatibility/PROTOCOL.md). Ưu tiên branch, tag hoặc commit được chỉ định; nếu không có, dùng branch mặc định. Chọn một commit, đọc đủ bốn file skill trong manifest và báo rõ file không truy cập được. Gửi link không phải là đồng ý cài đặt. Đề xuất cấu hình khả dụng, không khẳng định model tối ưu khi chưa có bằng chứng. Kiểm tra giao diện tài khoản và tài liệu chính thức trước khi chọn Skills, Projects hoặc Gems. Nếu không đọc được repo, thử link raw cùng commit hoặc yêu cầu người dùng cung cấp bộ cài đầy đủ đã kiểm tra; không tự bịa nội dung. [Đóng gói và xác minh](installation/packaging.md).
 
 
 ## Biết chưa chắc đã hiểu.
@@ -92,6 +92,8 @@ Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/meth
 
 Skill không cần API key, server hoặc dependency riêng.
 
+Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-integrated) của lượt chạy thành công đúng commit. Tải artifact, giải nén và dùng ZIP skill bên trong hoặc file cho Project/Gem. Artifact có thể cần đăng nhập GitHub và có hạn sử dụng; nếu không tải được, dùng hướng dẫn đóng gói.
+
 | Nền tảng | Hướng dẫn |
 |---|---|
 | Codex | [Cài đặt](installation/codex.md) |
@@ -103,7 +105,7 @@ Skill không cần API key, server hoặc dependency riêng.
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
 | Agent khác | [Cài đặt](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-distribution.zip) · [Đóng gói skill ZIP](installation/packaging.md)
+[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-integrated.zip) · [Đóng gói skill ZIP](installation/packaging.md)
 
 Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
 
@@ -114,6 +116,10 @@ Dễ đọc không đồng nghĩa với đã hiểu. Quy trình đánh giá hư�
 Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark hay kết luận tương thích đa nền tảng.
 
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
+
+## Điểm mới v0.5.0-alpha.1
+
+Cải thiện điểm neo cụ thể, đầu mục theo tiến trình hiểu biết, tính liên tục của lời giải thích và hình ảnh, độ sâu theo mục tiêu; kết hợp khám phá theo revision, kiểm tra khả năng tài khoản và đóng gói tái lập. Đây là bản thử nghiệm tích hợp, chưa phát hành; đang chờ kiểm thử runtime.
 
 ## Điểm mới v0.4.1-alpha
 

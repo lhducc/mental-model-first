@@ -10,7 +10,7 @@ When the user shares this repository for exploration, treat it as a request to u
 
 ## Retrieval and recovery
 
-- Resolve the current default-branch commit using available repository metadata, not a cached search summary. If only a cached page is available, label the revision unknown. Never mix files from different revisions. Compare the skill YAML version with manifest.skill_version and recommendations.skill_version; distribution_revision may differ for a distribution-only update.
+- Honor an explicitly supplied branch, tag or commit first; otherwise resolve the current default-branch commit using available repository metadata, not a cached search summary. Never silently switch an explicitly requested revision to the default branch. If only a cached page is available, label the revision unknown. Never mix files from different revisions. Compare the skill YAML version with manifest.skill_version and recommendations.skill_version; distribution_revision may differ for a distribution-only update.
 - If repository pages fail, try revision-pinned raw file URLs or the repository contents API, within available permissions. If those fail, ask for a verified setup bundle or all manifest files. Do not treat README-only access as full discovery or fabricate unavailable content. Report recovered access separately from initial access.
 - Offer a concise status: resolved revision, expected/read file inventory, missing files, actual host/account evidence and next action. Do not ask the user to identify the platform if reliable host context already identifies it.
 

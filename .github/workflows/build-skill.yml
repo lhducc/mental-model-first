@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - 'experiment/0.5-distribution'
+      - 'experiment/0.5-integrated'
       - main
     tags:
       - 'v*'
@@ -49,6 +50,7 @@ jobs:
           from pathlib import Path
           m = json.loads(Path("dist/manifest.json").read_text())
           v = m["skill_version"]
+          assert m.get("release_status") == "approved", "Release not approved"
           assert m["distribution_revision"] == v, "Distribution and skill revisions differ"
           assert os.environ["RELEASE_TAG"] == "v" + v, "Tag and manifest differ"
           assert ".core." not in v and ".distribution." not in v, "Experiment tags are not releases"

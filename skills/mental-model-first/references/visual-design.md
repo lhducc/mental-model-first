@@ -8,6 +8,10 @@ Choose the form by meaning and the learner's visual literacy (familiarity with t
 
 When motion reveals an important mechanism or changing a parameter helps discover a relationship, consider [dynamic or interactive visualization](dynamic-interactive.md) rather than automatically choosing a static diagram.
 
+## Continuity across visuals
+
+Treat successive visuals as parts of one explanation. Reuse meaningful labels, colors, symbols, entity identities and spatial references when comparing states or extending a mechanism. If a convention changes, explain it. Check label clipping and contrast. Use comparable views for comparisons; distinguish illustrative images from evidence. Introduce a new visual only when it reveals a relationship, transition or insight not already adequately conveyed. Prefer a coherent combination of prose and visuals over redundant summaries.
+
 ## Visual quality
 
 - **Accuracy:** distinguish illustrative architectures from verified implementations. Check direction, boundaries, labels, actors, actions and factual correctness. Compare the visual against the verbal mechanism. A line, enclosure or spatial position can imply a relationship even if the label is correct.
