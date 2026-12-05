@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0-alpha.4.brand.1 — branded distribution candidate
+
+- Add a separate portable skills-only plugin ZIP with Mental Model First display name and canonical The Untangling icon.
+- Preserve the exact Alpha 4 skill and references, native skill ZIP and Project/Gem instruction output.
+- Validate plugin inventory, identity, local icon references, canonical square geometry, deterministic packaging and checksums.
+- Installation and icon rendering pending runtime verification. Not a published release.
+
 ## 0.5.0-alpha.4 — strict-adherence experimental candidate
 
 - Define an activation contract: optional activation, mandatory applicable teaching and delivery rules.
