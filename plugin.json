@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mental-model-first",
-  "version": "0.5.0-alpha.4.brand.1",
+  "version": "0.5.0-alpha.4.brand.2",
   "description": "Build accurate, intuitive mental models for independent reasoning.",
   "author": {
     "name": "lhducc"
@@ -18,8 +18,8 @@
         "developerName": "lhducc",
         "brandColor": "#0B0F14",
         "brandColorDark": "#00E5D6",
-        "composerIcon": "./assets/icon.svg",
-        "logo": "./assets/icon.svg"
+        "composerIcon": "./assets/brand/plugin-icon.svg",
+        "logo": "./assets/brand/plugin-icon.svg"
       }
     }
   }

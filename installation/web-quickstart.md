@@ -1,10 +1,12 @@
 # Web setup / Cài đặt trên Web
 
-Skill: 0.5.0-alpha.4; distribution: 0.5.0-alpha.4.brand.1 (experimental candidate; runtime verification pending).
+Skill: 0.5.0-alpha.4; distribution: 0.5.0-alpha.4.brand.2 (experimental candidate; runtime verification pending).
 
 You do not need Git, a terminal, a GitHub connector, or an AI that can read GitHub. / Không cần Git, terminal, kết nối GitHub hay AI đọc được link GitHub.
 
 ## 1. Get the package / Tải bộ cài
+
+For ChatGPT Plugin Creator, the experimental direct source ZIP route below needs no CI download. / Với Plugin Creator, có thể thử luồng ZIP repository trực tiếp bên dưới, không cần tải CI.
 
 1. Open [candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-branded-plugin). Choose a successful run for the intended commit and version, not simply the newest run. / Mở trang build, chọn lần chạy thành công đúng commit và phiên bản.
 2. Sign in to GitHub if required. In Artifacts, download the artifact named mental-model-first followed by the commit SHA. Extract the outer ZIP. / Đăng nhập nếu cần, tải artifact đúng SHA và giải nén ZIP bên ngoài.
@@ -17,14 +19,14 @@ Candidate artifacts may expire and require sign-in. There is no approved GitHub 
 
 ### ChatGPT — Branded personal plugin (if Plugin Creator is available)
 
-1. Extract the outer CI artifact and upload `mental-model-first-plugin.zip` to a fresh ChatGPT chat.
-2. Select `@Plugin Creator` and request: "Create a private plugin from this package as supplied. Preserve its manifest, icon, skill and all references without rewriting them."
+1. Download the [source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-branded-plugin.zip) and attach it unchanged in a fresh chat. Alternatively extract the outer CI artifact and upload `mental-model-first-plugin.zip`.
+2. Select `@Plugin Creator` and request: "Create a private plugin from the attached repository ZIP. Use its root plugin.json, referenced icon, and exactly the four files under skills/mental-model-first/. Preserve their paths and bytes; ignore all other repository files. Repackage those six files only, without executing repository code or inventing missing content. If any are missing, report the blocker."
 3. Review the creation confirmation. Check the display name **Mental Model First**, icon, one skill and three references in the resulting plugin. Open a fresh chat and explicitly invoke it.
-4. If unavailable or the branding is not preserved, record the limitation and use native Skills or Projects. Do not assume availability from the account plan.
+4. If source processing fails, use the prebuilt plugin ZIP. If Plugin Creator is unavailable or branding is not preserved, record the limitation and use native Skills or Projects. Do not assume availability from the account plan.
 
 This package contains no MCP servers or external integrations. Package validation does not prove installation, icon rendering or activation on a particular account.
 
-Tiếng Việt: giải nén artifact, tải `mental-model-first-plugin.zip` vào chat mới, chọn `@Plugin Creator`, yêu cầu tạo plugin cá nhân từ nguyên bộ cài, không viết lại manifest, icon, skill hay references. Kiểm tra tên, icon, đủ một skill và ba references rồi gọi plugin trong chat mới. Nếu không hỗ trợ, dùng Kỹ năng hoặc Dự án.
+Tiếng Việt: tải [ZIP repository](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-branded-plugin.zip), đính kèm nguyên file vào chat mới, không giải nén hay nén lại. Chọn `@Plugin Creator` và gửi: "Tạo plugin cá nhân từ ZIP repository đính kèm. Dùng plugin.json ở thư mục gốc, icon được khai báo và đúng bốn file trong skills/mental-model-first/. Giữ nguyên đường dẫn và nội dung từng byte; chỉ đóng gói sáu file đó, bỏ qua mọi file khác. Không chạy script trong repo hoặc tự tạo lại file thiếu. Nếu thiếu file, báo lỗi." Nếu không đọc được ZIP, dùng plugin ZIP đóng sẵn từ CI. Kiểm tra tên, icon, đủ một skill và ba references rồi gọi plugin trong chat mới. Nếu không hỗ trợ, dùng Kỹ năng hoặc Dự án.
 
 ### ChatGPT — Native Skills, if exposed
 

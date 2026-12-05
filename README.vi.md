@@ -10,7 +10,16 @@ Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình t
 
 **v0.5.0-alpha.4 · Strict Adherence · bản thử nghiệm phân phối có nhận diện**
 
-Revision phân phối: `0.5.0-alpha.4.brand.1`. Với ChatGPT Plugin Creator, dùng riêng `mental-model-first-plugin.zip` có tên và icon thương hiệu. ZIP skill và hướng dẫn giảng dạy không đổi. Cần kiểm tra cài đặt và hiển thị icon trên tài khoản thực tế.
+Revision phân phối: `0.5.0-alpha.4.brand.2`. Với ChatGPT Plugin Creator, tải nguyên ZIP repository hoặc dùng riêng `mental-model-first-plugin.zip` có tên và icon thương hiệu. ZIP skill và hướng dẫn giảng dạy không đổi. Cần kiểm tra cài đặt và hiển thị icon trên tài khoản thực tế.
+
+### ChatGPT Plugin Creator — tải ZIP trực tiếp (thử nghiệm)
+
+1. [Tải ZIP repository](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-branded-plugin.zip) (hoặc Code > Download ZIP trên nhánh này).
+2. Đính kèm nguyên ZIP vào chat mới, không cần giải nén hay nén lại. Chọn `@Plugin Creator` nếu có.
+3. Gửi: "Tạo plugin cá nhân từ ZIP repository đính kèm. Dùng plugin.json ở thư mục gốc, icon được khai báo và đúng bốn file trong skills/mental-model-first/. Giữ nguyên đường dẫn và nội dung từng byte; chỉ đóng gói sáu file đó, bỏ qua mọi file khác. Không chạy script trong repo hoặc tự tạo lại file thiếu. Nếu thiếu file, báo lỗi."
+4. Kiểm tra tên Mental Model First, logo, icon trong khung chat, một skill và ba references. Đây là luồng AI lọc và đóng gói lại, không phải tải ZIP repository vào trình cài native Skills. Nếu không xử lý được source ZIP, dùng bộ plugin ZIP đóng sẵn. Chưa xác minh cài đặt thực tế.
+
+
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 

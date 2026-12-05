@@ -29,8 +29,8 @@ def archive(path, entries):
             if z.read(name) != content:
                 raise ValueError("Archive content mismatch: " + name)
 
-PLUGIN_MANIFEST = "distribution/plugin/plugin.json"
-PLUGIN_ICON = "distribution/plugin/assets/icon.svg"
+PLUGIN_MANIFEST = "plugin.json"
+PLUGIN_ICON = "assets/brand/plugin-icon.svg"
 MASTER_VECTOR = "assets/brand/vector/master-vector.svg"
 PLUGIN_OUTPUT = "mental-model-first-plugin.zip"
 
@@ -58,8 +58,8 @@ def plugin_entries(root, manifest, files):
         raise ValueError("Unexpected plugin interface fields")
     if (interface["displayName"] != "Mental Model First"
             or not 0 < len(interface["shortDescription"]) <= 30
-            or interface["composerIcon"] != "./assets/icon.svg"
-            or interface["logo"] != "./assets/icon.svg"
+            or interface["composerIcon"] != "./assets/brand/plugin-icon.svg"
+            or interface["logo"] != "./assets/brand/plugin-icon.svg"
             or interface["brandColor"] != "#0B0F14"
             or interface["brandColorDark"] != "#00E5D6"):
         raise ValueError("Plugin presentation mismatch")
@@ -75,7 +75,7 @@ def plugin_entries(root, manifest, files):
     svg = ET.fromstring(icon)
     if svg.get("width") != "1024" or svg.get("height") != "1024":
         raise ValueError("Plugin icon dimensions mismatch")
-    return {**files, "plugin.json": raw, "assets/icon.svg": icon}
+    return {**files, PLUGIN_MANIFEST: raw, PLUGIN_ICON: icon}
 
 def build(root, out):
     manifest_path = root / "manifest.json"
@@ -120,7 +120,7 @@ def build(root, out):
     archive(out / "references.zip", refs)
     (out / "project-instructions.md").write_bytes(body)
     (out / "manifest.json").write_bytes(manifest_path.read_bytes())
-    archive(out / "setup-bundle.zip", {**files, PLUGIN_MANIFEST: plugin["plugin.json"], PLUGIN_ICON: plugin["assets/icon.svg"], "manifest.json": manifest_path.read_bytes(), "project-instructions.md": body, "recommendations.json": (root / "recommendations.json").read_bytes(), **{name: (root / name).read_bytes() for name in ("DISCOVERY.md", "INSTALL.md", "compatibility/PROTOCOL.md", "compatibility/chatgpt.json", "compatibility/claude.json", "compatibility/gemini.json", "installation/chatgpt.md", "installation/claude.md", "installation/gemini.md", "installation/packaging.md", "installation/web-quickstart.md")}})
+    archive(out / "setup-bundle.zip", {**files, PLUGIN_MANIFEST: plugin["plugin.json"], PLUGIN_ICON: plugin["assets/brand/plugin-icon.svg"], "manifest.json": manifest_path.read_bytes(), "project-instructions.md": body, "recommendations.json": (root / "recommendations.json").read_bytes(), **{name: (root / name).read_bytes() for name in ("DISCOVERY.md", "INSTALL.md", "compatibility/PROTOCOL.md", "compatibility/chatgpt.json", "compatibility/claude.json", "compatibility/gemini.json", "installation/chatgpt.md", "installation/claude.md", "installation/gemini.md", "installation/packaging.md", "installation/web-quickstart.md")}})
     outputs = ["mental-model-first.zip", "references.zip", "project-instructions.md", "manifest.json", "setup-bundle.zip", PLUGIN_OUTPUT]
     if set(manifest["artifact_build"]["outputs"]) != set(outputs) | {"SHA256SUMS.txt"}:
         raise ValueError("Artifact output inventory mismatch")

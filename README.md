@@ -10,7 +10,16 @@ An Agent Skill that helps AI explain complex concepts through intuitive, accurat
 
 **v0.5.0-alpha.4 · Strict Adherence · branded distribution candidate**
 
-Distribution revision: `0.5.0-alpha.4.brand.1`. For ChatGPT Plugin Creator, use the separate `mental-model-first-plugin.zip` with the official display name and bundled icon. The skill-only ZIP and teaching instructions are unchanged. Installation and icon rendering require account-level verification.
+Distribution revision: `0.5.0-alpha.4.brand.2`. For ChatGPT Plugin Creator, upload the source ZIP or use the separate `mental-model-first-plugin.zip` with the official display name and bundled icon. The skill-only ZIP and teaching instructions are unchanged. Installation and icon rendering require account-level verification.
+
+### ChatGPT Plugin Creator — direct source ZIP (experimental)
+
+1. [Download the repository ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-branded-plugin.zip) (or Code > Download ZIP on this branch).
+2. Attach the entire ZIP in a new ChatGPT chat, without extracting or re-zipping. Select `@Plugin Creator` if available.
+3. Ask: "Create a private plugin from the attached repository ZIP. Use its root plugin.json, referenced icon, and exactly the four files under skills/mental-model-first/. Preserve their paths and bytes; ignore all other repository files. Repackage those six files only, without executing repository code or inventing missing content. If any are missing, report the blocker."
+4. Review creation and check Mental Model First, logo and composer icon, one skill and three references. This is an AI-assisted extraction/repackaging route, not direct native skill installation. If source processing fails, use the prebuilt plugin ZIP. Runtime verification is pending.
+
+
 
 [Get started](#get-started) · [How it works](#how-it-works) · [Evaluations](#evaluations) · [Tiếng Việt](README.vi.md)
 

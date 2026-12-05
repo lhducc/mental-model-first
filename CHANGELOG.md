@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0-alpha.4.brand.2 — source ZIP installation candidate
+
+- Move the portable manifest and approved icon to repository-root paths shared by the source and CI package.
+- Document direct source ZIP upload and six-file extraction for Plugin Creator; no user-side re-zipping required if the host supports it.
+- Verify Git-generated source ZIP members against the clean plugin package. Runtime creation and icon rendering remain unverified. No skill changes or release.
+
 ## 0.5.0-alpha.4.brand.1 — branded distribution candidate
 
 - Add a separate portable skills-only plugin ZIP with Mental Model First display name and canonical The Untangling icon.
