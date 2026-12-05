@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "distribution_revision": "0.5.0-alpha.4",
+  "distribution_revision": "0.5.0-alpha.4.brand.1",
   "name": "mental-model-first",
   "skill_version": "0.5.0-alpha.4",
   "purpose": "Build accurate, intuitive mental models for independent reasoning.",
@@ -27,6 +27,7 @@
     "status": "candidate_ci_verification_pending",
     "outputs": [
       "mental-model-first.zip",
+      "mental-model-first-plugin.zip",
       "project-instructions.md",
       "references.zip",
       "setup-bundle.zip",
