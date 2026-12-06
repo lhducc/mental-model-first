@@ -11,6 +11,7 @@ on:
       - 'experiment/0.5-applicability-gate'
       - 'experiment/0.5-applicability-gate-branded'
       - 'experiment/0.5-teaching-sequence'
+      - 'experiment/0.5-strict-review'
       - main
     tags:
       - 'v*'
