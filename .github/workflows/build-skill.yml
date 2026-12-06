@@ -7,7 +7,9 @@ on:
       - 'experiment/0.5-compact'
       - 'experiment/0.5-v3-first'
       - 'experiment/0.5-strict-adherence'
+      - 'experiment/0.5-branded-plugin'
       - 'experiment/0.5-applicability-gate'
+      - 'experiment/0.5-applicability-gate-branded'
       - main
     tags:
       - 'v*'
@@ -26,6 +28,24 @@ jobs:
       - run: python -m unittest discover -s tests -p 'test_build_skill.py'
       - run: python scripts/build_skill.py --output dist
       - run: cd dist && sha256sum -c SHA256SUMS.txt
+      - name: Verify direct source ZIP content
+        run: |
+          git archive --format=zip --prefix=mental-model-first-source/ -o "$RUNNER_TEMP/mmf-source.zip" HEAD
+          python - <<'PY'
+          import os
+          from zipfile import ZipFile
+          from scripts.build_skill import EXPECTED, PLUGIN_MANIFEST, PLUGIN_ICON, PLUGIN_OUTPUT
+          required = EXPECTED | {PLUGIN_MANIFEST, PLUGIN_ICON}
+          prefix = "mental-model-first-source/"
+          with ZipFile(os.path.join(os.environ["RUNNER_TEMP"], "mmf-source.zip")) as source, ZipFile("dist/" + PLUGIN_OUTPUT) as package:
+              assert set(package.namelist()) == required
+              assert {n.removeprefix(prefix) for n in source.namelist() if n.startswith(prefix + "skills/") and not n.endswith("/")} == EXPECTED
+              for name in sorted(required):
+                  assert source.namelist().count(prefix + name) == 1, name
+                  assert source.read(prefix + name) == package.read(name), name
+              assert source.testzip() is None
+          print("Source ZIP: six exact plugin members verified")
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: mental-model-first-${{ github.sha }}

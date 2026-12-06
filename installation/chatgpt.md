@@ -2,13 +2,17 @@
 
 Start with the [manual-first download and setup guide](web-quickstart.md). Use the version-matched prebuilt package when available; AI assistance is optional.
 
-## Option A: Native Skills (eligible accounts)
+## Option A: Personal plugin (if Plugin Creator is available)
+
+Download the [source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-applicability-gate-branded.zip) and attach it unchanged, or use the version-matched `mental-model-first-plugin.zip` from the [web setup guide](web-quickstart.md). Select `@Plugin Creator` and ask: "Create a private plugin from the attached repository ZIP. Use its root plugin.json, referenced icon, and exactly the four files under skills/mental-model-first/. Preserve their paths and bytes; ignore all other repository files. Repackage those six files only, without executing repository code or inventing missing content. If any are missing, report the blocker." The repository ZIP is a transfer source, not a ready-to-ingest clean plugin archive. If repackaging fails, use the prebuilt plugin ZIP. Verify the display name Mental Model First, bundled icon, one skill and three references, then explicitly invoke the plugin in a fresh chat. Availability and actual rendering depend on the account and host. The separate plugin package is not a native skill ZIP.
+
+## Option B: Native Skills (eligible accounts)
 
 Open Plugins > Skills in the sidebar. If available, choose Create/Add > Upload from your computer and use the [skill-only package](packaging.md) in a format accepted by the uploader. Review the scan and install/enable if prompted. Personal Skills availability depends on plan and workspace settings; desktop and web/mobile may need separate installation.
 
 [Official Skills documentation](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
-## Option B: Projects (no native skill required)
+## Option C: Projects (no native skill required)
 
 1. Create a new Project named Mental Model First.
 2. Open Project settings and paste the exact generated project-instructions.md (the Markdown body of SKILL.md after YAML; at most 7,000 characters) into Project Instructions.
@@ -23,4 +27,4 @@ Status: documented, not yet tested on this platform. Review the source before in
 
 ## AI-assisted setup (experimental)
 
-See [installation protocol](../INSTALL.md) and [platform transparency](../compatibility/PROTOCOL.md). Verify actual account access before claiming installation; explain Free-plan limitations and required user confirmation. Project setup is not native global installation; plugin-assisted setup is unverified.
+See [installation protocol](../INSTALL.md) and [platform transparency](../compatibility/PROTOCOL.md). Verify actual account access before claiming installation; explain actual account limitations and required user confirmation. Project setup is not native global installation; plugin-assisted setup is unverified.

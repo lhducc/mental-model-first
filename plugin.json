@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mental-model-first",
+  "version": "0.5.0-alpha.5.a.brand.1",
+  "description": "Build accurate, intuitive mental models for independent reasoning.",
+  "author": {
+    "name": "lhducc"
+  },
+  "homepage": "https://github.com/lhducc/mental-model-first",
+  "repository": "https://github.com/lhducc/mental-model-first",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Mental Model First",
+        "shortDescription": "From Chaos to Clarity.",
+        "longDescription": "Learn concepts through concrete examples, causal explanations and purposeful visualization.",
+        "developerName": "lhducc",
+        "brandColor": "#0B0F14",
+        "brandColorDark": "#00E5D6",
+        "composerIcon": "./assets/brand/plugin-icon.svg",
+        "logo": "./assets/brand/plugin-icon.svg"
+      }
+    }
+  }
+}

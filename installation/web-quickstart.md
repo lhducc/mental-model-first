@@ -1,19 +1,32 @@
 # Web setup / Cài đặt trên Web
 
-Version: 0.5.0-alpha.5.a (experimental candidate; runtime verification pending).
+Skill: 0.5.0-alpha.5.a; distribution: 0.5.0-alpha.5.a.brand.1 (experimental candidate; runtime verification pending).
 
 You do not need Git, a terminal, a GitHub connector, or an AI that can read GitHub. / Không cần Git, terminal, kết nối GitHub hay AI đọc được link GitHub.
 
 ## 1. Get the package / Tải bộ cài
 
-1. Open [candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-applicability-gate). Choose a successful run for the intended commit and version, not simply the newest run. / Mở trang build, chọn lần chạy thành công đúng commit và phiên bản.
+For ChatGPT Plugin Creator, the experimental direct source ZIP route below needs no CI download. / Với Plugin Creator, có thể thử luồng ZIP repository trực tiếp bên dưới, không cần tải CI.
+
+1. Open [candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-applicability-gate-branded). Choose a successful run for the intended commit and version, not simply the newest run. / Mở trang build, chọn lần chạy thành công đúng commit và phiên bản.
 2. Sign in to GitHub if required. In Artifacts, download the artifact named mental-model-first followed by the commit SHA. Extract the outer ZIP. / Đăng nhập nếu cần, tải artifact đúng SHA và giải nén ZIP bên ngoài.
-3. Open manifest.json to check skill_version (0.5.0-alpha.5.a). The folder contains mental-model-first.zip, project-instructions.md, references.zip, setup-bundle.zip, manifest.json and SHA256SUMS.txt. / Kiểm tra phiên bản trong manifest; không tải source ZIP lên trình cài skill.
+3. Open manifest.json to check skill_version (0.5.0-alpha.5.a). The folder contains mental-model-first-plugin.zip, mental-model-first.zip, project-instructions.md, references.zip, setup-bundle.zip, manifest.json and SHA256SUMS.txt. / Kiểm tra phiên bản trong manifest; không tải source ZIP lên trình cài skill.
 4. If the artifact expired or is unavailable, use a package supplied from the same verified revision by the maintainer, or follow [manual packaging](packaging.md). Do not use a mismatched archive or let AI reconstruct missing content. / Nếu không tải được, dùng bộ cài đúng revision từ tác giả hoặc hướng dẫn đóng gói. Không tự viết lại nội dung thiếu.
 
 Candidate artifacts may expire and require sign-in. There is no approved GitHub Release yet. Video/PDF guides are planned, not published. / Artifact thử nghiệm có thể hết hạn, cần đăng nhập. Chưa có release, video hoặc PDF chính thức.
 
 ## 2. Choose your AI / Chọn nền tảng
+
+### ChatGPT — Branded personal plugin (if Plugin Creator is available)
+
+1. Download the [source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-applicability-gate-branded.zip) and attach it unchanged in a fresh chat. Alternatively extract the outer CI artifact and upload `mental-model-first-plugin.zip`.
+2. Select `@Plugin Creator` and request: "Create a private plugin from the attached repository ZIP. Use its root plugin.json, referenced icon, and exactly the four files under skills/mental-model-first/. Preserve their paths and bytes; ignore all other repository files. Repackage those six files only, without executing repository code or inventing missing content. If any are missing, report the blocker."
+3. Review the creation confirmation. Check the display name **Mental Model First**, icon, one skill and three references in the resulting plugin. Open a fresh chat and explicitly invoke it.
+4. If source processing fails, use the prebuilt plugin ZIP. If Plugin Creator is unavailable or branding is not preserved, record the limitation and use native Skills or Projects. Do not assume availability from the account plan.
+
+This package contains no MCP servers or external integrations. Package validation does not prove installation, icon rendering or activation on a particular account.
+
+Tiếng Việt: tải [ZIP repository](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-applicability-gate-branded.zip), đính kèm nguyên file vào chat mới, không giải nén hay nén lại. Chọn `@Plugin Creator` và gửi: "Tạo plugin cá nhân từ ZIP repository đính kèm. Dùng plugin.json ở thư mục gốc, icon được khai báo và đúng bốn file trong skills/mental-model-first/. Giữ nguyên đường dẫn và nội dung từng byte; chỉ đóng gói sáu file đó, bỏ qua mọi file khác. Không chạy script trong repo hoặc tự tạo lại file thiếu. Nếu thiếu file, báo lỗi." Nếu không đọc được ZIP, dùng plugin ZIP đóng sẵn từ CI. Kiểm tra tên, icon, đủ một skill và ba references rồi gọi plugin trong chat mới. Nếu không hỗ trợ, dùng Kỹ năng hoặc Dự án.
 
 ### ChatGPT — Native Skills, if exposed
 

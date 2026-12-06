@@ -15,9 +15,9 @@ class PackagingTests(unittest.TestCase):
         self.work = Path(self.tmp.name)
         self.source = self.work / "source"
         shutil.copytree(ROOT / "skills", self.source / "skills")
-        for name in ("compatibility", "installation"):
+        for name in ("compatibility", "installation", "assets/brand/vector"):
             shutil.copytree(ROOT / name, self.source / name)
-        for name in ("manifest.json", "recommendations.json", "DISCOVERY.md", "INSTALL.md"):
+        for name in ("manifest.json", "recommendations.json", "DISCOVERY.md", "INSTALL.md", "plugin.json", "assets/brand/plugin-icon.svg"):
             shutil.copy2(ROOT / name, self.source / name)
 
     def test_archives_and_reproducibility(self):
@@ -29,6 +29,18 @@ class PackagingTests(unittest.TestCase):
             self.assertEqual(set(z.namelist()), {x.removeprefix("skills/") for x in EXPECTED})
             for name in EXPECTED:
                 self.assertEqual(z.read(name.removeprefix("skills/")), (self.source / name).read_bytes())
+        with ZipFile(a / "mental-model-first-plugin.zip") as z:
+            self.assertEqual(set(z.namelist()), EXPECTED | {"plugin.json", "assets/brand/plugin-icon.svg"})
+            for name in EXPECTED:
+                self.assertEqual(z.read(name), (self.source / name).read_bytes())
+            self.assertEqual(z.read("assets/brand/plugin-icon.svg"), (self.source / "assets/brand/plugin-icon.svg").read_bytes())
+            self.assertEqual(z.read("plugin.json"), (self.source / "plugin.json").read_bytes())
+            m = json.loads(z.read("plugin.json"))
+            self.assertEqual(m["version"], json.loads((self.source / "manifest.json").read_text())["distribution_revision"])
+            i = m["extensions"]["com.openai"]["interface"]
+            self.assertEqual(i["displayName"], "Mental Model First")
+            self.assertEqual(i["logo"], i["composerIcon"])
+            self.assertEqual(i["logo"].removeprefix("./"), "assets/brand/plugin-icon.svg")
         with ZipFile(a / "setup-bundle.zip") as z:
             m = json.loads(z.read("manifest.json"))
             for name in m["skill_files"]:
@@ -40,6 +52,28 @@ class PackagingTests(unittest.TestCase):
         for line in (a / "SHA256SUMS.txt").read_text().splitlines():
             digest, name = line.split("  ", 1)
             self.assertEqual(digest, hashlib.sha256((a / name).read_bytes()).hexdigest())
+
+    def test_wrong_plugin_icon_path_rejected(self):
+        p = self.source / "plugin.json"
+        m = json.loads(p.read_text())
+        m["extensions"]["com.openai"]["interface"]["logo"] = "./missing.svg"
+        p.write_text(json.dumps(m))
+        with self.assertRaisesRegex(ValueError, "presentation"):
+            build(self.source, self.work / "out")
+
+    def test_plugin_version_mismatch_rejected(self):
+        p = self.source / "plugin.json"
+        m = json.loads(p.read_text())
+        m["version"] = "0.0.1"
+        p.write_text(json.dumps(m))
+        with self.assertRaisesRegex(ValueError, "identity or version"):
+            build(self.source, self.work / "out")
+
+    def test_icon_geometry_change_rejected(self):
+        p = self.source / "assets/brand/plugin-icon.svg"
+        p.write_text(p.read_text().replace("#00E5D6", "#00FF00"))
+        with self.assertRaisesRegex(ValueError, "canonical square mark"):
+            build(self.source, self.work / "out")
 
     def test_instruction_budget_and_exact_body(self):
         out = self.work / "out"

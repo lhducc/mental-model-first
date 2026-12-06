@@ -1,9 +1,27 @@
 # Changelog
 
+## 0.5.0-alpha.5.a.brand.1 — branded distribution candidate
+
+- Carry forward the branded plugin manifest, canonical icon, six-file source ZIP workflow and packaging checks for skill 0.5.0-alpha.5.a.
+- Preserve all four skill files byte-for-byte; runtime installation and branding verification pending. Not a published release.
+
 ## 0.5.0-alpha.5.a — Applicability Gate experimental candidate
 
 - Clarify the default conceptual method, applicable obligations and valid exceptions before drafting.
 - Preserve ordered teaching moves, flexible presentation, supported fallbacks, three references and the existing quality gate. Runtime evaluation pending; not a published release.
+
+## 0.5.0-alpha.4.brand.2 — source ZIP installation candidate
+
+- Move the portable manifest and approved icon to repository-root paths shared by the source and CI package.
+- Document direct source ZIP upload and six-file extraction for Plugin Creator; no user-side re-zipping required if the host supports it.
+- Verify Git-generated source ZIP members against the clean plugin package. Runtime creation and icon rendering remain unverified. No skill changes or release.
+
+## 0.5.0-alpha.4.brand.1 — branded distribution candidate
+
+- Add a separate portable skills-only plugin ZIP with Mental Model First display name and canonical The Untangling icon.
+- Preserve the exact Alpha 4 skill and references, native skill ZIP and Project/Gem instruction output.
+- Validate plugin inventory, identity, local icon references, canonical square geometry, deterministic packaging and checksums.
+- Installation and icon rendering pending runtime verification. Not a published release.
 
 ## 0.5.0-alpha.4 — strict-adherence experimental candidate
 
