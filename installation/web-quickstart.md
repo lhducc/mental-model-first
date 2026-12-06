@@ -1,14 +1,14 @@
 # Web setup / Cài đặt trên Web
 
-Version: 0.5.0-alpha.4 (experimental candidate; runtime verification pending).
+Version: 0.5.0-alpha.5.a (experimental candidate; runtime verification pending).
 
 You do not need Git, a terminal, a GitHub connector, or an AI that can read GitHub. / Không cần Git, terminal, kết nối GitHub hay AI đọc được link GitHub.
 
 ## 1. Get the package / Tải bộ cài
 
-1. Open [candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-strict-adherence). Choose a successful run for the intended commit and version, not simply the newest run. / Mở trang build, chọn lần chạy thành công đúng commit và phiên bản.
+1. Open [candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-applicability-gate). Choose a successful run for the intended commit and version, not simply the newest run. / Mở trang build, chọn lần chạy thành công đúng commit và phiên bản.
 2. Sign in to GitHub if required. In Artifacts, download the artifact named mental-model-first followed by the commit SHA. Extract the outer ZIP. / Đăng nhập nếu cần, tải artifact đúng SHA và giải nén ZIP bên ngoài.
-3. Open manifest.json to check skill_version (0.5.0-alpha.4). The folder contains mental-model-first.zip, project-instructions.md, references.zip, setup-bundle.zip, manifest.json and SHA256SUMS.txt. / Kiểm tra phiên bản trong manifest; không tải source ZIP lên trình cài skill.
+3. Open manifest.json to check skill_version (0.5.0-alpha.5.a). The folder contains mental-model-first.zip, project-instructions.md, references.zip, setup-bundle.zip, manifest.json and SHA256SUMS.txt. / Kiểm tra phiên bản trong manifest; không tải source ZIP lên trình cài skill.
 4. If the artifact expired or is unavailable, use a package supplied from the same verified revision by the maintainer, or follow [manual packaging](packaging.md). Do not use a mismatched archive or let AI reconstruct missing content. / Nếu không tải được, dùng bộ cài đúng revision từ tác giả hoặc hướng dẫn đóng gói. Không tự viết lại nội dung thiếu.
 
 Candidate artifacts may expire and require sign-in. There is no approved GitHub Release yet. Video/PDF guides are planned, not published. / Artifact thử nghiệm có thể hết hạn, cần đăng nhập. Chưa có release, video hoặc PDF chính thức.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0-alpha.5.a — Applicability Gate experimental candidate
+
+- Clarify the default conceptual method, applicable obligations and valid exceptions before drafting.
+- Preserve ordered teaching moves, flexible presentation, supported fallbacks, three references and the existing quality gate. Runtime evaluation pending; not a published release.
+
 ## 0.5.0-alpha.4 — strict-adherence experimental candidate
 
 - Define an activation contract: optional activation, mandatory applicable teaching and delivery rules.

@@ -7,6 +7,7 @@ on:
       - 'experiment/0.5-compact'
       - 'experiment/0.5-v3-first'
       - 'experiment/0.5-strict-adherence'
+      - 'experiment/0.5-applicability-gate'
       - main
     tags:
       - 'v*'
