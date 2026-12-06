@@ -57,6 +57,8 @@ Từ 3 ly lớn, bạn có được 6 ly nhỏ.
 
 *Ví dụ minh họa phương pháp, không phải kết quả benchmark.*
 
+[Xem thêm ví dụ minh họa về hàng đợi thông điệp và máy bơm nhiệt](examples/README.vi.md). Đây là ví dụ biên soạn, không phải kết quả benchmark.
+
 ## Sự tò mò không có giới hạn
 
 <p align="center">

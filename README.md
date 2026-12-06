@@ -57,6 +57,8 @@ That's why 3 divided by ½ equals 6.
 
 *An illustration of the method, not a benchmark result.*
 
+[Explore more illustrated explanations: message queues and heat pumps](examples/README.md). These are authored illustrations, not benchmark results.
+
 ## Curiosity has no boundaries
 
 <p align="center">

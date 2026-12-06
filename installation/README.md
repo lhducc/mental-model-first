@@ -20,3 +20,11 @@ Use a supported route for the actual account. Creator-assisted installation can 
 All routes share one teaching core and four references. Runtime compatibility has not been established. See [compatibility tracking](../evaluations/compatibility-matrix.md).
 
 [Discovery](../DISCOVERY.md) · [Installation protocol](../INSTALL.md)
+
+## Illustrated guides for earlier versions / PDF minh họa phiên bản trước
+
+These approved Vietnamese PDFs describe earlier installation routes and may show an older version or interface. For Alpha 5.d, follow the current platform guides above and download the intended candidate, not the older main ZIP shown in a PDF.
+
+- [ChatGPT](MMF_ChatGPT_VI.pdf)
+- [Claude](MMF_Claude_VI.pdf)
+- [Gemini](MMF_Gemini_VI.pdf)

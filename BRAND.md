@@ -2,7 +2,8 @@
 
 ## Identity
 
-- Wordmark: `mental-model-first`
+- Wordmark and canonical skill identifier: `mental-model-first`
+- User-facing plugin display name: **Mental Model First**
 - Tagline: **From Chaos to Clarity.**
 - Mission: Understand deeply. Think independently.
 - Core philosophy: Visualization helps you see. A mental model helps you understand.
@@ -16,6 +17,8 @@ Use the [Master Vector v1.0](assets/brand/vector/master-vector.svg) for new artw
 
 Preserve the original proportions, asymmetry, crossings, taper and star position. Choose the appropriate variant for the background, maintain clear space and verify readability at small sizes.
 
+For app and plugin icons, use the canonical mark on a square Chaos Black canvas, with sufficient clear space. Preserve the aqua insight star and silver-white ribbons; omit wordmark and tagline at icon sizes. Do not replace the mark with unrelated symbols or palettes. Review small-size legibility before approval.
+
 ## Color
 
 | Token | Hex | Role |
@@ -25,7 +28,7 @@ Preserve the original proportions, asymmetry, crossings, taper and star position
 | Soft White | `#F7FAF9` | Light canvas, primary text on dark |
 | Cool Gray | `#C9CED1` | Secondary text on dark |
 
-Clarity Aqua is a custom brand color. On light backgrounds use dark text for readability. Verify contrast and never rely on color alone to communicate meaning.
+The color direction is inspired by [Aqua Splash (PANTONE 14-4812), Pantone Color of the Year 2027](https://www.pantone.com/color-of-the-year/2027). Clarity Aqua is the project's custom digital brand color, not an exact Pantone conversion. Preserve the digital tokens above. On light backgrounds use dark text for readability. Verify contrast and never rely on color alone to communicate meaning.
 
 ## Motion and visual language
 
