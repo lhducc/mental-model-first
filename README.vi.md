@@ -8,25 +8,13 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.5.0-alpha.5.d · Style Contract · bản thử nghiệm có nhận diện**
+**v0.5.0-alpha.5.d · Style Contract · Bản thử nghiệm**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
 </div>
 
-Revision phân phối: `0.5.0-alpha.5.d`. Với ChatGPT Plugin Creator, tải nguyên ZIP repository hoặc dùng riêng `mental-model-first-plugin.zip` có tên và icon thương hiệu. ZIP skill chứa core đã cải tiến và bốn tài liệu tham chiếu đồng bộ. Cần kiểm tra cài đặt và hiển thị icon trên tài khoản thực tế.
-
-### ChatGPT Plugin Creator — tải ZIP trực tiếp (thử nghiệm)
-
-1. [Tải ZIP repository](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) (hoặc Code > Download ZIP trên nhánh này).
-2. Đính kèm nguyên ZIP vào chat mới, không cần giải nén hay nén lại. Chọn `@Plugin Creator` nếu có.
-3. Gửi: "Tạo plugin cá nhân từ ZIP repository đính kèm. Dùng plugin.json ở thư mục gốc, icon được khai báo và đúng năm file trong skills/mental-model-first/. Giữ nguyên đường dẫn và nội dung từng byte; chỉ đóng gói bảy file đó, bỏ qua mọi file khác. Không chạy script trong repo hoặc tự tạo lại file thiếu. Nếu thiếu file, báo lỗi."
-4. Kiểm tra tên Mental Model First, logo, icon trong khung chat, một skill và bốn references. Đây là luồng AI lọc và đóng gói lại, không phải tải ZIP repository vào trình cài native Skills. Nếu không xử lý được source ZIP, dùng bộ plugin ZIP đóng sẵn. Chưa xác minh cài đặt thực tế.
-
 ---
-
-> **Bắt đầu — không cần lập trình.** [Hướng dẫn cài trên Web](installation/web-quickstart.md) · [Bộ cài thử nghiệm](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-style-contract). Tải bộ cài đã kiểm tra rồi làm theo từng bước cho nền tảng của bạn. AI có thể hỗ trợ khi khả dụng; không cần kết nối GitHub để cài thủ công. Đây là bản thử nghiệm, chưa phát hành chính thức.
-
 
 ## Biết chưa chắc đã hiểu.
 
@@ -91,73 +79,46 @@ Từ 3 ly lớn, bạn có được 6 ly nhỏ.
 
 ![Từ kiến thức đã biết đến vấn đề, mô hình, thuật ngữ và vận dụng](assets/visuals/methodology-vi.svg)
 
-Đây là các bước có thể sử dụng linh hoạt, không phải khuôn mẫu bắt buộc. Skill thích nghi theo câu hỏi, bối cảnh và độ sâu người học cần; câu hỏi đơn giản có thể được trả lời trực tiếp.
+Khi bật skill, AI xây dựng kiến thức theo trình tự phù hợp với câu hỏi: bắt đầu từ điều quen thuộc, giải thích từng mối liên hệ bằng ngôn ngữ dễ hiểu, trực quan hóa và kết nối với khả năng vận dụng. Với câu hỏi kiến thức trực tiếp, trả lời trước rồi giúp người học hình dung ý nghĩa. Cách trình bày và độ sâu có thể thay đổi theo nhu cầu; không áp đặt số lượng mục cố định.
 
 Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/methodology.md) và [hướng dẫn trực quan hóa](skills/mental-model-first/references/visual-design.md).
 
 ## Cài đặt
 
-**Dùng ChatGPT, Claude hoặc Gemini trên web?** Làm theo [hướng dẫn từng bước](installation/web-quickstart.md). Nếu AI đọc được repository, nó có thể hỗ trợ [tìm hiểu](DISCOVERY.md), [kiểm tra phiên bản](manifest.json) và [cài đặt](INSTALL.md). Không phụ thuộc vào khả năng đọc link hay cài tự động.
+[Tải source ZIP — Alpha 5.d](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) · [Bộ cài đúng phiên bản](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-style-contract) · [Hướng dẫn cài đặt](installation/README.md)
 
-Skill không cần API key, server hoặc dependency riêng.
-
-Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-style-contract) của lượt chạy thành công đúng commit. Tải artifact, giải nén và dùng ZIP plugin, ZIP skill hoặc file cho Project/Gem tùy nền tảng. Artifact có thể cần đăng nhập GitHub và có hạn sử dụng; nếu không tải được, dùng hướng dẫn đóng gói.
+Chọn hướng dẫn cho nền tảng bạn sử dụng:
 
 | Nền tảng | Hướng dẫn |
 |---|---|
-| Codex | [Cài đặt](installation/codex.md) |
-| ChatGPT | [Cài đặt](installation/chatgpt.md) |
-| Claude | [Cài đặt](installation/claude.md) |
-| Gemini | [Cài đặt](installation/gemini.md) |
-| Claude Code | [Cài đặt](installation/claude-code.md) |
-| Cursor | [Cài đặt](installation/cursor.md) |
-| GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
-| Agent khác | [Cài đặt](installation/generic.md) |
+| ChatGPT | [Plugin / Skill](installation/chatgpt.md) |
+| Claude | [Skill](installation/claude.md) |
+| Gemini | [Skill](installation/gemini.md) |
+| Codex | [Skill](installation/codex.md) |
+| Claude Code | [Skill](installation/claude-code.md) |
+| Cursor | [Skill](installation/cursor.md) |
+| GitHub Copilot | [Skill](installation/github-copilot.md) |
+| Agent khác | [Hướng dẫn chung](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) · [Đóng gói skill ZIP](installation/packaging.md)
+Tất cả nền tảng sử dụng cùng core và bốn tài liệu tham chiếu. Khả năng cài đặt và hiển thị phụ thuộc vào môi trường sử dụng. Đây là bản thử nghiệm; chưa có kết luận tương thích runtime đa nền tảng.
 
-Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
+[Xem hướng dẫn trên web](installation/web-quickstart.md) · [Đóng gói skill](installation/packaging.md)
 
 ## Đánh giá
 
 Dễ đọc không đồng nghĩa với đã hiểu. Quy trình đánh giá hướng tới độ chính xác, rõ ràng, hiểu cơ chế, thích nghi ngữ cảnh, hiệu quả và khả năng áp dụng kiến thức.
 
-Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark hay kết luận tương thích đa nền tảng.
+Chưa công bố kết quả đánh giá được kiểm chứng, mức cải thiện khả năng học tập hoặc xếp hạng giữa các nền tảng.
 
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
 
 ## Điểm mới v0.5.0-alpha.5.d
 
-- Trải nghiệm giảng dạy thống nhất khi bật skill, ngôn ngữ cụ thể xuyên suốt, trực quan chủ động và mở rộng hữu ích.
-- Bốn mẫu trình tự giảng dạy và ví dụ hoàn chỉnh; ưu tiên native skill/plugin, không giới hạn core theo Project.
-- Giữ nhận diện thương hiệu; chưa xác minh runtime, chưa phát hành chính thức.
+- Giải thích cụ thể, dễ hình dung xuyên suốt.
+- Trình tự giảng dạy phù hợp với câu hỏi, trực quan chủ động và mở rộng hữu ích.
+- Bốn tài liệu tham chiếu, bao gồm ví dụ giảng dạy hoàn chỉnh.
 
-## Điểm mới v0.5.0-alpha.5.c
-
-- Siết lập kế hoạch đọc tài liệu, mặc định tương tác cho cơ chế phụ thuộc biến liên tục, thứ tự hiển thị và kiểm tra đầu ra.
-- Chỉ mở rộng để sửa hiểu lầm hoặc nêu giới hạn ảnh hưởng cách áp dụng. Bản thử nghiệm kết hợp, chưa kiểm chứng runtime.
-
-## Điểm mới v0.5.0-alpha.5.a.1
-
-- Làm rõ trình tự dẫn dắt, đặt hình sau kiến thức cần để hiểu hình và duy trì ngôn ngữ gần gũi khi giải thích cơ chế.
-- Giữ phần mở rộng hữu ích, thứ tự ưu tiên định dạng, tài liệu tham chiếu, quality gate hiện tại và nhận diện thương hiệu. Chưa kiểm chứng runtime.
-
-## Điểm mới v0.5.0-alpha.5.a
-
-- Xác định quy tắc áp dụng trước khi soạn: mặc định dùng phương pháp cho câu hỏi khái niệm, ngoại lệ hợp lệ và phương án thay thế được hỗ trợ.
-- Giữ trình tự giảng dạy, ba tài liệu tham chiếu và bước kiểm tra chất lượng hiện có. Gói có nhận diện giữ nguyên skill Alpha 5.a; chưa xác minh runtime.
-
-## Điểm mới v0.5.0-alpha.4
-
-- Kích hoạt tùy chọn; khi dùng skill, bắt buộc tuân thủ quy tắc áp dụng.
-- Mở đầu cụ thể, phân cấp nội dung rõ, trực quan hóa theo mục tiêu học tập.
-- Đọc tài liệu tham chiếu phù hợp và kiểm tra chất lượng trước khi trả lời.
-- Giữ tiến trình giảng dạy bảy bước, ba tài liệu tham chiếu và giới hạn 7.000 ký tự. Chưa xác minh runtime.
-
-
-## Điểm mới v0.4.1-alpha
-
-Khôi phục đầy đủ core v0.3.0-alpha, bao gồm trực quan hóa động và tương tác. Giữ nguyên khả năng khám phá, đề xuất model, minh bạch giới hạn và hỗ trợ cài đặt từ v0.4.0-alpha. Đang chờ kiểm thử runtime.
+[Xem lịch sử phiên bản](CHANGELOG.md)
 
 ## Behind the project
 
@@ -165,10 +126,10 @@ Created by [@lhducc](https://github.com/lhducc).
 
 Born from a simple question: **Can AI help us understand better, not just answer faster?**
 
-Developed with OpenAI's ChatGPT.
-
 ## Giấy phép
 
-Dự án độc lập, không phải sản phẩm chính thức của OpenAI. Giấy phép đang chờ lựa chọn; repo public không tự động cấp quyền tái sử dụng mã nguồn.
+Phát hành theo [giấy phép MIT](LICENSE). Bản quyền (c) 2026 lhducc. Thương hiệu và tài liệu của bên thứ ba vẫn tuân theo quyền sở hữu tương ứng.
+
+Đây là dự án độc lập, không phải sản phẩm chính thức của bất kỳ nhà cung cấp AI nào.
 
 [Nhận diện thương hiệu](BRAND.md) · [English README](README.md)

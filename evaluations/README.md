@@ -1,6 +1,6 @@
 # Human evaluation — alpha
 
-Status: not run. Do not report scores until actual trials are recorded.
+Status: public evaluation protocol; no validated results published. Do not report scores as established outcomes without evidence.
 
 ## Procedure
 
@@ -10,7 +10,9 @@ Status: not run. Do not report scores until actual trials are recorded.
 4. Ask the learner to explain the concept unaided and solve a new scenario. Do this before reading the other answer where feasible; alternate conditions across comparable questions to reduce learning carryover.
 5. Record inaccuracies, confusion points, unnecessary length, and whether the agent actually activated the skill. Repeat across models and learners before making general claims.
 
-## Initial question bank
+## Public development examples
+
+These illustrative development cases are public and are not independent holdout questions.
 
 | ID | Prompt | Expected understanding / transfer probe |
 |---|---|---|
@@ -39,4 +41,4 @@ Score 1–5 independently for accuracy, clarity, causal understanding, context a
 - Factual errors or excessive detail:
 - Suggested improvement:
 
-Remove private information before publishing. No results yet.
+Remove private information before publishing. No validated results published.

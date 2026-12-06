@@ -1,24 +1,22 @@
 # Installation / Cài đặt
 
-Choose your platform below. Native discovery is different from copying instructions into a chat. The skill itself requires no API key, server, or dependencies.
+[Source ZIP — Alpha 5.d](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) · [Version-matched packages](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-style-contract) · [Web setup](web-quickstart.md)
+
+Choose your platform / Chọn nền tảng:
 
 | Platform | Guide | Mode |
 |---|---|---|
-| Codex | [Install](codex.md) | Native |
-| ChatGPT | [Install](chatgpt.md) | Native if eligible, otherwise Project |
-| Claude web/desktop | [Install](claude.md) | ZIP |
-| Gemini Web | [Install](gemini.md) | Conditional adaptation |
-| Claude Code | [Install](claude-code.md) | Native |
-| Cursor | [Install](cursor.md) | Native |
+| ChatGPT | [Install](chatgpt.md) | Plugin or native skill |
+| Claude web/desktop | [Install](claude.md) | Native skill |
+| Gemini Web | [Install](gemini.md) | Native skill |
+| Codex | [Install](codex.md) | Native skill |
+| Claude Code | [Install](claude-code.md) | Native skill |
+| Cursor | [Install](cursor.md) | Native skill |
 | GitHub Copilot | [Install](github-copilot.md) | Native on supported surfaces |
 | Other agents | [Install](generic.md) | Native or manual |
 
-## Download
+Use a supported route for the actual account. Creator-assisted installation can extract canonical files from the original source ZIP; direct native upload requires a skill-only package in the accepted layout. See [packaging](packaging.md) for exact contents.
 
-[Download repository ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip), extract it and locate `skills/mental-model-first/`. Alternatively clone with Git.
+All routes share one teaching core and four references. Runtime compatibility has not been established. See [compatibility tracking](../evaluations/compatibility-matrix.md).
 
-The archive of the whole repository is NOT the uploadable skill ZIP. For Claude or eligible ChatGPT Skills use [packaging instructions](packaging.md).
-
-All installation paths are documentation-based, not yet end-to-end verified. See [compatibility tracking](../evaluations/compatibility-matrix.md).
-
-Web-first assisted setup: [discovery](../DISCOVERY.md) and [installation protocol](../INSTALL.md).
+[Discovery](../DISCOVERY.md) · [Installation protocol](../INSTALL.md)

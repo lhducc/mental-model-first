@@ -39,3 +39,7 @@ From a reviewed checkout, run `python scripts/build_skill.py --output dist`. The
 CI checks deterministic output and rejects missing, extra or duplicate files and mismatched versions. A maintainer-created matching version tag can trigger release publication only when manifest.release_status is approved, the skill and distribution versions match, and the package checks pass. Experiment labels do not qualify. Do not create a release tag before approval.
 
 For this distribution candidate, use the CI artifact from the matching successful commit. Extract the outer Actions artifact before uploading mental-model-first.zip. The candidate manifest intentionally blocks release publication.
+
+## License notice
+
+The public project is licensed under [MIT](../LICENSE). The installation archives intentionally contain only the files accepted by the host. When redistributing these archives or substantial portions of the project, include the copyright and permission notice from LICENSE alongside them.

@@ -19,7 +19,7 @@ Open Plugins > Skills in the sidebar. If available, choose Create/Add > Upload f
 3. Extract references.zip and upload patterns.md, visual-design.md, dynamic-interactive.md and examples.md individually as Project Sources. The canonical core already names and routes these files. Do not put them in Project Instructions or rewrite the core. Verify the instruction saved; if rejected, report a compatibility blocker.
 4. Start a chat inside the project and ask a conceptual question.
 
-This is manual instruction reuse, not native skill installation or automatic invocation. For a clean comparison, use a fresh project with no unrelated context and a baseline with the same settings.
+This is manual instruction reuse, not native skill installation or automatic invocation.
 
 [Official Projects documentation](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).
 
