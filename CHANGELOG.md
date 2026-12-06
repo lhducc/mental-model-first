@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0-alpha.5.d — Style Contract experimental candidate
+
+- Make activation a shared teaching-style contract; align conceptual, factual, comparison and follow-up patterns.
+- Require accessible language throughout and proactive meaningful visualization; retain useful enrichment and truthful fallback.
+- Align three existing references and add complete original teaching examples as a fourth reference.
+- Native-first packaging: five skill files, seven branded plugin members, no legacy Project character ceiling; exact legacy body remains a conditional fallback.
+- Runtime evaluation pending; not a published release.
+
 ## 0.5.0-alpha.5.c — Strict Review experimental candidate
 
 - Require a private reference-applicability plan and strengthen dynamic-reference triggers.

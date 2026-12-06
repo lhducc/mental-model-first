@@ -75,27 +75,34 @@ class PackagingTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "canonical square mark"):
             build(self.source, self.work / "out")
 
-    def test_instruction_budget_and_exact_body(self):
+    def test_exact_legacy_instruction_body(self):
         out = self.work / "out"
         build(self.source, out)
         entry = (self.source / "skills/mental-model-first/SKILL.md").read_bytes()
         import re
         body = re.match(rb"---\r?\n(.*?)\r?\n---\r?\n", entry, re.S)
         self.assertEqual((out / "project-instructions.md").read_bytes(), entry[body.end():])
-        self.assertLessEqual(len(entry[body.end():].decode("utf-8")), 7000)
 
-    def test_oversized_instruction_rejected(self):
+    def test_long_core_native_build_not_blocked(self):
         p = self.source / "skills/mental-model-first/SKILL.md"
-        p.write_bytes(p.read_bytes() + b"x" * 7001)
-        with self.assertRaisesRegex(ValueError, "character budget"):
+        p.write_bytes(p.read_bytes() + b"\n" + b"x" * 7001)
+        out = self.work / "out"
+        build(self.source, out)
+        with ZipFile(out / "mental-model-first.zip") as z:
+            self.assertEqual(z.read("mental-model-first/SKILL.md"), p.read_bytes())
+        with ZipFile(out / "mental-model-first-plugin.zip") as z:
+            self.assertEqual(z.read("skills/mental-model-first/SKILL.md"), p.read_bytes())
+
+    def test_description_compatibility_limit(self):
+        p = self.source / "skills/mental-model-first/SKILL.md"
+        import re
+        p.write_bytes(re.sub(rb"^description: .+$", b"description: " + b"x" * 201, p.read_bytes(), flags=re.M))
+        with self.assertRaisesRegex(ValueError, "description"):
             build(self.source, self.work / "out")
 
-    def test_budget_override_rejected(self):
-        p = self.source / "manifest.json"
-        m = json.loads(p.read_text())
-        m["project_instruction_max_chars"] = 10000
-        p.write_text(json.dumps(m))
-        with self.assertRaisesRegex(ValueError, "character budget"):
+    def test_missing_examples_rejected(self):
+        (self.source / "skills/mental-model-first/references/examples.md").unlink()
+        with self.assertRaisesRegex(ValueError, "inventory"):
             build(self.source, self.work / "out")
 
     def test_missing_reference_rejected(self):

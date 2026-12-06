@@ -12,6 +12,7 @@ on:
       - 'experiment/0.5-applicability-gate-branded'
       - 'experiment/0.5-teaching-sequence'
       - 'experiment/0.5-strict-review'
+      - 'experiment/0.5-style-contract'
       - main
     tags:
       - 'v*'
@@ -46,7 +47,7 @@ jobs:
                   assert source.namelist().count(prefix + name) == 1, name
                   assert source.read(prefix + name) == package.read(name), name
               assert source.testzip() is None
-          print("Source ZIP: six exact plugin members verified")
+          print(f"Source ZIP: {len(required)} exact plugin members verified")
           PY
       - uses: actions/upload-artifact@v4
         with:

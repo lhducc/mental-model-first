@@ -1,6 +1,6 @@
 # Dynamic and interactive visualization
 
-Use this guidance when temporal change or active exploration contributes to the learning objective. These are optional teaching forms, not requirements for every answer.
+Use this guidance when temporal change or active exploration contributes to the learning objective. Read this guidance before the first teaching answer when accessible. Choose the form by learning objective; motion and interaction are not required for every answer, but do not use a static snapshot or prose to evade meaningful exploration when an effective supported interaction is available. Both discrete and continuous variables or conditions can be useful.
 
 ## Dynamic: reveal change over time
 
@@ -11,7 +11,7 @@ Use this guidance when temporal change or active exploration contributes to the 
 
 ## Interactive: support exploration and reasoning
 
-- Give the learner a clear starting situation and a short indication of what they can change and what to observe.
+- Give the learner a clear starting situation and a short indication of what they can change and what to observe before the controls. Interpret the observed relationship afterward in accessible language linked to the same example.
 - Expose only controls that materially affect the relationship being taught. Use meaningful names, units, valid ranges and sensible defaults.
 - Make each control work. Update all dependent outputs consistently and make changes easy to notice without relying on color alone. Show the actual result rather than decorative movement.
 - Allow reset, replay or reversing changes where appropriate. Avoid asking the learner to operate a complex interface before they can understand the concept.
@@ -39,3 +39,5 @@ For a simplified solution, hold the amount of dissolved dye constant and let the
 Prefer capabilities the current host actually supports. If animation cannot be rendered, use a compact sequence of still states. If interaction is unavailable, compare a small set of meaningful parameter values in a table or static visual, then explain the relationship. Preserve the learning objective rather than simulating unsupported controls or inventing syntax. Do not impose external software, dependencies or paid tools merely to illustrate a concept.
 
 When possible, verify rendered layout and actual control behavior. If verification is unavailable, do not claim testing occurred. For high-stakes contexts, clearly distinguish teaching models from real-world decisions and follow applicable safety requirements.
+
+For discrete exploration, use valid increments or clearly labeled alternatives; for continuous exploration, choose a usable range and scale. Distinguish dependent outputs from fixed quantities. A static fallback should compare enough meaningful states to reveal the relationship, including an interior state or boundary when useful. Do not mistake a prediction quiz for a working mechanism model. See [examples](examples.md) for a complete portable teaching example; upgrade the representation to a functional control when supported.

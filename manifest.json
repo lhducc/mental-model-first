@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "distribution_revision": "0.5.0-alpha.5.c",
+  "distribution_revision": "0.5.0-alpha.5.d",
   "name": "mental-model-first",
-  "skill_version": "0.5.0-alpha.5.c",
+  "skill_version": "0.5.0-alpha.5.d",
   "purpose": "Build accurate, intuitive mental models for independent reasoning.",
   "entry_point": "skills/mental-model-first/SKILL.md",
   "skill_root": "skills/mental-model-first",
@@ -10,7 +10,8 @@
     "skills/mental-model-first/SKILL.md",
     "skills/mental-model-first/references/patterns.md",
     "skills/mental-model-first/references/visual-design.md",
-    "skills/mental-model-first/references/dynamic-interactive.md"
+    "skills/mental-model-first/references/dynamic-interactive.md",
+    "skills/mental-model-first/references/examples.md"
   ],
   "discovery": "DISCOVERY.md",
   "installation": "INSTALL.md",
@@ -35,6 +36,5 @@
       "SHA256SUMS.txt"
     ]
   },
-  "release_status": "candidate",
-  "project_instruction_max_chars": 7000
+  "release_status": "candidate"
 }

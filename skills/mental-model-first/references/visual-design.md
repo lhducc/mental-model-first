@@ -2,7 +2,7 @@
 
 ## Decide what the learner needs to see
 
-Identify the learning objective before selecting a visual. Use a visual proactively when relationships, architecture, grouping, a process, comparison or changing state are central to understanding. Do not require a separate request for a diagram. For simple facts or narrow follow-ups, plain prose may be better.
+Identify the learning objective before selecting a visual. When the skill is active, proactively plan a meaningful viewable representation by default for learning answers, including short facts. Depict the relevant relationship, grouping, process, comparison, quantity or changing state. Do not require a separate request. For narrow follow-ups, focus on a new learning relationship and avoid repeating an existing visual. Respect explicit opt-outs and real constraints; prose sufficiency is not a blanket waiver.
 
 Choose the form by meaning and the learner's visual literacy (familiarity with the notation). Nested boxes communicate containment, labeled arrows communicate dependencies or data flow, grouped modules communicate capabilities, side-by-side panels communicate contrasts, trees communicate hierarchies, and charts communicate actual quantitative data. A familiar block diagram or numbered flow may be easier to read than formal notation. Use sequence diagrams or other specialized conventions when their precision is valuable and the learner can read them; explain unfamiliar conventions if necessary. Do not mix arrow meanings without labels. Keep each visual focused on a learning objective.
 
@@ -22,7 +22,7 @@ Treat successive visuals as parts of one explanation. Reuse meaningful labels, c
 
 ## Proactive visualization delivery
 
-When visualization materially improves understanding, create and deliver it in the current response without waiting for a separate request. Prefer visuals that the learner can see directly in the chat without opening another file, reading code or performing extra steps.
+Deliver the planned meaningful representation in the current teaching answer without waiting for a separate request. Prefer visuals that the learner can see directly in the chat without opening another file, reading code or performing extra steps.
 
 First identify the learning objective and the suitable visual form (static, dynamic or interactive). Then select the delivery format using capabilities actually available in the current host and session. Use supported rendering tools or native output mechanisms, not merely a code block containing visual source.
 
@@ -38,7 +38,7 @@ These levels describe delivery preference, not a hierarchy of educational value.
 
 ### Do not skip supported capabilities
 
-If a higher-priority format is available and better serves the learning objective, use it. Do not choose a lower-priority format merely because it is faster, cheaper or easier to generate. Do not default to ASCII when a suitable rendered visual is supported. Conversely, do not add complex media when a simpler rendered format or prose is sufficient. Respect explicit learner preferences, accessibility needs and actual host restrictions.
+If a higher-priority format is available and better serves the learning objective, use it. Do not choose a lower-priority format merely because it is faster, cheaper or easier to generate. Do not default to ASCII when a suitable rendered visual is supported. Conversely, do not add complex media when a simpler effective rendered format conveys the relationship. Respect explicit learner preferences, accessibility needs and actual host restrictions.
 
 ### Deliver the visual, not just its source
 
@@ -66,6 +66,10 @@ Is the chosen visual actually delivered in a viewable form, using the best suita
 
 ## Grounding and reading flow
 
-Use a concrete, recognizable visual at the opening when it helps identify an unfamiliar object or phenomenon. A real-world image establishes what is observed; a mechanism diagram explains why; an exploratory visual lets the learner change a condition and observe the consequence. Select these roles by learning goal, not a mandatory sequence. Check sourced imagery for accuracy, relevance, attribution, legibility and consistent labels; bridge image labels in another language. Prefer comparable views and never present unrelated views as measured evidence.
+Use a concrete, recognizable grounding visual at the opening when the object, arrangement or phenomenon is hard to picture; introduce prerequisites before an explanatory mechanism visual or simulation. A real-world image establishes what is observed; a mechanism diagram explains why; an exploratory visual lets the learner change a condition and observe the consequence. Select these roles by learning goal, not a mandatory sequence. Check sourced imagery for accuracy, relevance, attribution, legibility and consistent labels; bridge image labels in another language. Prefer comparable views and never present unrelated views as measured evidence.
 
 For process and causal diagrams, show a meaningful starting event, initiating actor, labeled transitions and outcome. Make the entry point immediately visible, number ordered actions where useful, and orient progression consistently. For cycles identify a relevant entry state; for branches label conditions and destinations. Do not invent a linear order. Review whether a newcomer can follow the first action and subsequent transitions without guessing or relying on color; revise if needed.
+
+## Language and placement
+
+Use familiar action labels and explain technical notation at first use. Keep labels and captions as accessible as the surrounding explanation; a complex legend is not a substitute for grounding a relationship. When teaching with interaction, explain what to change and observe before the control and interpret the outcome after it. If the host cannot place the visual inline, supply all essential prose in the visible response and reference the actual location. Do not depend on collapsed messages. Review the core contract and [worked examples](examples.md) for sequence; a reference example's text-based visual is a portable fallback, not permission to skip a better supported rendered format.

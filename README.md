@@ -8,16 +8,16 @@
 
 An Agent Skill that helps AI explain complex concepts through intuitive, accurate mental models.
 
-**v0.5.0-alpha.5.c · Strict Review · branded experimental candidate**
+**v0.5.0-alpha.5.d · Style Contract · branded experimental candidate**
 
-Distribution revision: `0.5.0-alpha.5.c`. For ChatGPT Plugin Creator, upload the source ZIP or use the separate `mental-model-first-plugin.zip` with the official display name and bundled icon. The skill-only ZIP contains the same revised core and three unchanged references. Installation and icon rendering require account-level verification.
+Distribution revision: `0.5.0-alpha.5.d`. For ChatGPT Plugin Creator, upload the source ZIP or use the separate `mental-model-first-plugin.zip` with the official display name and bundled icon. The skill-only ZIP contains the revised core and four aligned teaching references. Installation and icon rendering require account-level verification.
 
 ### ChatGPT Plugin Creator — direct source ZIP (experimental)
 
-1. [Download the repository ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-strict-review.zip) (or Code > Download ZIP on this branch).
+1. [Download the repository ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) (or Code > Download ZIP on this branch).
 2. Attach the entire ZIP in a new ChatGPT chat, without extracting or re-zipping. Select `@Plugin Creator` if available.
-3. Ask: "Create a private plugin from the attached repository ZIP. Use its root plugin.json, referenced icon, and exactly the four files under skills/mental-model-first/. Preserve their paths and bytes; ignore all other repository files. Repackage those six files only, without executing repository code or inventing missing content. If any are missing, report the blocker."
-4. Review creation and check Mental Model First, logo and composer icon, one skill and three references. This is an AI-assisted extraction/repackaging route, not direct native skill installation. If source processing fails, use the prebuilt plugin ZIP. Runtime verification is pending.
+3. Ask: "Create a private plugin from the attached repository ZIP. Use its root plugin.json, referenced icon, and exactly the five files under skills/mental-model-first/. Preserve their paths and bytes; ignore all other repository files. Repackage those seven files only, without executing repository code or inventing missing content. If any are missing, report the blocker."
+4. Review creation and check Mental Model First, logo and composer icon, one skill and four references. This is an AI-assisted extraction/repackaging route, not direct native skill installation. If source processing fails, use the prebuilt plugin ZIP. Runtime verification is pending.
 
 
 
@@ -27,7 +27,7 @@ Distribution revision: `0.5.0-alpha.5.c`. For ChatGPT Plugin Creator, upload the
 
 ---
 
-> **Start here — no coding required.** [Web setup guide](installation/web-quickstart.md) · [Candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-strict-review). Download the verified package, then follow the steps for your AI. AI-assisted discovery and setup are optional; no GitHub connection is required for manual setup. This is a candidate, not a released download.
+> **Start here — no coding required.** [Web setup guide](installation/web-quickstart.md) · [Candidate builds](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-style-contract). Download the verified package, then follow the steps for your AI. AI-assisted discovery and setup are optional; no GitHub connection is required for manual setup. This is a candidate, not a released download.
 
 
 ## Knowing isn't understanding.
@@ -109,12 +109,12 @@ Read the [skill instructions](skills/mental-model-first/SKILL.md), [methodology]
 
 The skill itself needs no API key, server or dependencies.
 
-For this candidate, use [CI build artifacts](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-strict-review) from the successful run matching your commit. Download the outer artifact, extract it, and use the inner plugin ZIP, skill-only ZIP or Project/Gem files as appropriate. Artifacts may require GitHub sign-in and expire; use the packaging guide if unavailable.
+For this candidate, use [CI build artifacts](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-style-contract) from the successful run matching your commit. Download the outer artifact, extract it, and use the inner plugin ZIP, skill-only ZIP or Project/Gem files as appropriate. Artifacts may require GitHub sign-in and expire; use the packaging guide if unavailable.
 
 | Platform | Installation guide |
 |---|---|
 | Codex | [Native skill](installation/codex.md) |
-| ChatGPT | [Eligible native skills / Project](installation/chatgpt.md) |
+| ChatGPT | [Native skill / plugin; legacy Project fallback](installation/chatgpt.md) |
 | Claude | [Skill ZIP](installation/claude.md) |
 | Gemini | [Capability-aware setup](installation/gemini.md) |
 | Claude Code | [Native skill](installation/claude-code.md) |
@@ -130,7 +130,7 @@ git clone https://github.com/lhducc/mental-model-first.git
 
 Copy the entire [skill directory](skills/mental-model-first/) into your agent's supported skill location according to its guide. For a manual trial, provide SKILL.md and its referenced files as instructions in a fresh conversation. Manual prompting is not native skill discovery.
 
-[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-strict-review.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
+[Download source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) · [Build an uploadable skill ZIP](installation/packaging.md)
 
 Choose any question from the examples above, or bring your own curiosity.
 
@@ -141,6 +141,12 @@ A fluent explanation is not evidence that someone learned. We want to measure ac
 The repository does not yet contain recorded trial results. No benchmark scores, validated educational gains or cross-agent compatibility claims have been established.
 
 [Human evaluation protocol](evaluations/README.md) · [Compatibility tracking](evaluations/compatibility-matrix.md)
+
+## What's new in v0.5.0-alpha.5.d
+
+- Shared activation and teaching-style contract, concrete language throughout, proactive visuals and meaningful enrichment.
+- Four ordered teaching patterns and complete worked examples; native-first packaging without a legacy Project character ceiling.
+- Branded package, aligned references and account-level runtime verification pending. Experimental candidate, not a release.
 
 ## What's new in v0.5.0-alpha.5.c
 

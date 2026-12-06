@@ -2,8 +2,8 @@
   "platform": "Gemini Web",
   "priority": "P0",
   "routes": [
-    "native skill only if documented and available",
-    "Gem configuration if available"
+    "creator-assisted source ZIP extraction or native skill upload if available",
+    "conditional legacy Gem configuration"
   ],
   "official_docs": [
     "https://support.google.com/gemini/"

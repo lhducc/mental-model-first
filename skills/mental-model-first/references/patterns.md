@@ -1,10 +1,10 @@
 # Explanation patterns
 
-Choose a pattern based on the learner's question, not a fixed template. The examples below illustrate reasoning moves, not preferred topics or reusable answers. Select fresh examples grounded in the current learner's needs.
+Use the applicable ordered teaching pattern in the core when the skill is active. Adapt headings and depth, not teaching obligations. The examples below illustrate reasoning moves, not preferred topics or reusable answers. Select fresh examples grounded in the current learner's needs.
 
 ## Progressive explanation
 
-For a multi-stage question, organize headings around the learner's actual questions or insights. In a bicycle gear explanation, for example, move from the effort needed to climb a hill, to what changes with a lower gear, to why the tradeoff matters. Keep the same bicycle and terminology. Introduce a new term only after its relationship is clear. Once the requested mechanism is resolved, stop or offer a relevant extension rather than automatically adding a recap or exercise. This is an illustrative pattern, not mandatory headings or a required length.
+For a multi-stage question, organize headings around the learner's actual questions or insights. In a bicycle gear explanation, for example, move from the effort needed to climb a hill, to what changes with a lower gear, to why the tradeoff matters. Keep the same bicycle and terminology. Introduce a new term only after its relationship is clear. After resolving the mechanism, add a relevant application, comparison, implication or limit if it builds understanding; avoid automatic recaps or exercises. This is an illustrative pattern, not mandatory headings or a required length.
 
 ## Technology exists to solve a problem
 
@@ -47,8 +47,23 @@ If the learner already understands the system and asks why one component is nece
 
 ## Visuals
 
-Use arrows for direction, boxes for components, and tables for genuine contrasts. Make clear whether an arrow means data flow, dependency, or sequence. Never imply an unverified architecture. Choose notation the learner can read. See [visual design](visual-design.md) and [dynamic and interactive visualization](dynamic-interactive.md) for optional guidance.
+Use arrows for direction, boxes for components, and tables for genuine contrasts. Make clear whether an arrow means data flow, dependency, or sequence. Never imply an unverified architecture. Choose notation the learner can read. See [visual design](visual-design.md) and [dynamic and interactive visualization](dynamic-interactive.md) for required planning guidance; choose forms by learning objective.
 
 ## Ground terms and transfer
 
 Introduce unfamiliar terms through relationships to the existing anchor, then use them consistently. Check that similar terms describe the correct distinct states, processes or quantities. Explain the actual causal link rather than naming the effect. Offer a new situation requiring inference when useful, not automatic recall questions. Address the learner's actual reasoning and stop or extend according to their goal.
+
+## Ordered templates
+
+- Why/how: recognizable anchor (ground unfamiliar arrangement visually if needed) → necessary prerequisites → causal mechanism with visual at first useful point → connect to anchor → useful insight/application/limits. A why/how prompt is not a fact lookup.
+- Fact: direct answer → intuitive meaning → meaningful visual representation → useful context or transfer. A short factual learning question is still teaching.
+- Comparison: common need → comparison dimensions → comparable visual cases → explain differences → practical implications.
+- Follow-up: resolve missing link using established model → necessary new prerequisite and focused visual when useful → reconnect without restarting.
+
+Use idea-based headings for genuine stages, not these labels. For complete worked examples see [examples](examples.md).
+
+## Sentence-level language practice
+
+Maintain concrete language across all stages. For a new relationship, identify the objects, action, change and consequence before naming the abstraction. For example, rather than "the intervention reduces the frequency of retrieval operations," describe a cook keeping the most-used utensils beside the stove so fewer trips to a drawer are needed. Then introduce a precise term only if relevant. For a mathematical relationship, describe the operation on actual quantities and explain symbols before using them. For a tradeoff, show the choice and its consequence. Preserve factual accuracy and distinguish analogy from implementation.
+
+Read headings, captions and later paragraphs as carefully as the opening. If a newcomer cannot picture a causal link without the vocabulary being taught, rewrite it or depict the relationship. Match natural register in the learner's language, not literal translation or childish simplification. Useful enrichment may extend the model beyond the immediate mechanism; avoid irrelevant trivia and unnecessary repetition.

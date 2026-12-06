@@ -2,9 +2,9 @@
   "platform": "ChatGPT Web",
   "priority": "P0",
   "routes": [
+    "plugin-assisted source ZIP installation if actually supported",
     "native skill if available",
-    "plugin-assisted installation if actually supported",
-    "Project configuration"
+    "conditional legacy Project configuration"
   ],
   "official_docs": [
     "https://help.openai.com/en/articles/20001066-skills-in-chatgpt",

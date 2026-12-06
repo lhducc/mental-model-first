@@ -13,6 +13,7 @@ EXPECTED = {
     "skills/mental-model-first/references/patterns.md",
     "skills/mental-model-first/references/visual-design.md",
     "skills/mental-model-first/references/dynamic-interactive.md",
+    "skills/mental-model-first/references/examples.md",
 }
 
 def archive(path, entries):
@@ -106,11 +107,15 @@ def build(root, out):
     body = entry[match.end():]
     if not body.lstrip().startswith(b"# Mental Model First"):
         raise ValueError("Missing instruction body")
-    # Count the exact generated body, including whitespace.
-    if manifest.get("project_instruction_max_chars") != 7000 or len(body.decode("utf-8")) > 7000:
-        raise ValueError("Project instruction character budget exceeded or invalid")
-    if len(body.decode("utf-8").encode("utf-16-le")) // 2 > 7000:
-        raise ValueError("Project instruction character budget exceeded (UTF-16)")
+    # Native packaging does not impose a legacy Project character limit.
+    body.decode("utf-8")
+    front = match.group(1).decode("utf-8")
+    name = re.search(r"^name: ([a-z0-9-]+)$", front, re.M)
+    description = re.search(r"^description: (.+)$", front, re.M)
+    if not name or name.group(1) != manifest["name"] or len(name.group(1)) > 64:
+        raise ValueError("Skill name mismatch or invalid length")
+    if not description or not 0 < len(description.group(1).strip()) <= 200:
+        raise ValueError("Skill description exceeds shared compatibility limit")
     out.mkdir(parents=True, exist_ok=True)
     native = {name.removeprefix("skills/"): content for name, content in files.items()}
     refs = {name.removeprefix("skills/mental-model-first/"): content for name, content in files.items() if "/references/" in name}

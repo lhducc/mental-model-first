@@ -2,7 +2,7 @@
   "platform": "Claude Web",
   "priority": "P0",
   "routes": [
-    "native skill artifact and user Save if supported",
+    "creator-assisted source ZIP extraction and user Save if supported",
     "skill-only ZIP upload"
   ],
   "official_docs": [
