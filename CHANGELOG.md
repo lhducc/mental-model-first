@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0-alpha.5.a.1 — Teaching Sequence & Language Grounding experimental candidate
+
+- Clarify prerequisite-dependent teaching order and place explanatory visuals at the first useful point in reasoning, not before their prerequisites.
+- Ground unfamiliar causal links in familiar objects, actions and observations; retain useful enrichment after direct answers.
+- Preserve the three references, existing quality gate, branded distribution and supported visualization priority. Runtime evaluation pending; not a published release.
+
 ## 0.5.0-alpha.5.a.brand.1 — branded distribution candidate
 
 - Carry forward the branded plugin manifest, canonical icon, six-file source ZIP workflow and packaging checks for skill 0.5.0-alpha.5.a.

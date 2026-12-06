@@ -8,13 +8,13 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.5.0-alpha.5.a · Applicability Gate · bản thử nghiệm phân phối có nhận diện**
+**v0.5.0-alpha.5.a.1 · Teaching Sequence & Language Grounding · bản thử nghiệm có nhận diện**
 
-Revision phân phối: `0.5.0-alpha.5.a.brand.1`. Với ChatGPT Plugin Creator, tải nguyên ZIP repository hoặc dùng riêng `mental-model-first-plugin.zip` có tên và icon thương hiệu. ZIP skill và hướng dẫn giảng dạy không đổi. Cần kiểm tra cài đặt và hiển thị icon trên tài khoản thực tế.
+Revision phân phối: `0.5.0-alpha.5.a.1`. Với ChatGPT Plugin Creator, tải nguyên ZIP repository hoặc dùng riêng `mental-model-first-plugin.zip` có tên và icon thương hiệu. ZIP skill chứa cùng core đã cải tiến và ba tài liệu tham chiếu không đổi. Cần kiểm tra cài đặt và hiển thị icon trên tài khoản thực tế.
 
 ### ChatGPT Plugin Creator — tải ZIP trực tiếp (thử nghiệm)
 
-1. [Tải ZIP repository](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-applicability-gate-branded.zip) (hoặc Code > Download ZIP trên nhánh này).
+1. [Tải ZIP repository](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-teaching-sequence.zip) (hoặc Code > Download ZIP trên nhánh này).
 2. Đính kèm nguyên ZIP vào chat mới, không cần giải nén hay nén lại. Chọn `@Plugin Creator` nếu có.
 3. Gửi: "Tạo plugin cá nhân từ ZIP repository đính kèm. Dùng plugin.json ở thư mục gốc, icon được khai báo và đúng bốn file trong skills/mental-model-first/. Giữ nguyên đường dẫn và nội dung từng byte; chỉ đóng gói sáu file đó, bỏ qua mọi file khác. Không chạy script trong repo hoặc tự tạo lại file thiếu. Nếu thiếu file, báo lỗi."
 4. Kiểm tra tên Mental Model First, logo, icon trong khung chat, một skill và ba references. Đây là luồng AI lọc và đóng gói lại, không phải tải ZIP repository vào trình cài native Skills. Nếu không xử lý được source ZIP, dùng bộ plugin ZIP đóng sẵn. Chưa xác minh cài đặt thực tế.
@@ -27,7 +27,7 @@ Revision phân phối: `0.5.0-alpha.5.a.brand.1`. Với ChatGPT Plugin Creator, 
 
 ---
 
-> **Bắt đầu — không cần lập trình.** [Hướng dẫn cài trên Web](installation/web-quickstart.md) · [Bộ cài thử nghiệm](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-applicability-gate-branded). Tải bộ cài đã kiểm tra rồi làm theo từng bước cho nền tảng của bạn. AI có thể hỗ trợ khi khả dụng; không cần kết nối GitHub để cài thủ công. Đây là bản thử nghiệm, chưa phát hành chính thức.
+> **Bắt đầu — không cần lập trình.** [Hướng dẫn cài trên Web](installation/web-quickstart.md) · [Bộ cài thử nghiệm](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-teaching-sequence). Tải bộ cài đã kiểm tra rồi làm theo từng bước cho nền tảng của bạn. AI có thể hỗ trợ khi khả dụng; không cần kết nối GitHub để cài thủ công. Đây là bản thử nghiệm, chưa phát hành chính thức.
 
 
 ## Biết chưa chắc đã hiểu.
@@ -103,7 +103,7 @@ Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/meth
 
 Skill không cần API key, server hoặc dependency riêng.
 
-Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-applicability-gate-branded) của lượt chạy thành công đúng commit. Tải artifact, giải nén và dùng ZIP plugin, ZIP skill hoặc file cho Project/Gem tùy nền tảng. Artifact có thể cần đăng nhập GitHub và có hạn sử dụng; nếu không tải được, dùng hướng dẫn đóng gói.
+Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lhducc/mental-model-first/actions?query=branch%3Aexperiment%2F0.5-teaching-sequence) của lượt chạy thành công đúng commit. Tải artifact, giải nén và dùng ZIP plugin, ZIP skill hoặc file cho Project/Gem tùy nền tảng. Artifact có thể cần đăng nhập GitHub và có hạn sử dụng; nếu không tải được, dùng hướng dẫn đóng gói.
 
 | Nền tảng | Hướng dẫn |
 |---|---|
@@ -116,7 +116,7 @@ Với bản thử nghiệm này, dùng [bộ cài từ CI](https://github.com/lh
 | GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
 | Agent khác | [Cài đặt](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-applicability-gate-branded.zip) · [Đóng gói skill ZIP](installation/packaging.md)
+[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-teaching-sequence.zip) · [Đóng gói skill ZIP](installation/packaging.md)
 
 Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
 
@@ -127,6 +127,11 @@ Dễ đọc không đồng nghĩa với đã hiểu. Quy trình đánh giá hư�
 Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark hay kết luận tương thích đa nền tảng.
 
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
+
+## Điểm mới v0.5.0-alpha.5.a.1
+
+- Làm rõ trình tự dẫn dắt, đặt hình sau kiến thức cần để hiểu hình và duy trì ngôn ngữ gần gũi khi giải thích cơ chế.
+- Giữ phần mở rộng hữu ích, thứ tự ưu tiên định dạng, tài liệu tham chiếu, quality gate hiện tại và nhận diện thương hiệu. Chưa kiểm chứng runtime.
 
 ## Điểm mới v0.5.0-alpha.5.a
 
