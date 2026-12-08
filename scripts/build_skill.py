@@ -41,7 +41,7 @@ PLUGIN_SKILL_FILES = {SKILL_AGENT_METADATA, SKILL_AGENT_ICON}
 PLUGIN_OUTPUT = "mental-model-first-plugin.zip"
 
 def png_dimensions(data):
-    if len(data) < 24 or data[:8] != b"\\x89PNG\\r\\n\\x1a\\n" or data[12:16] != b"IHDR":
+    if len(data) < 24 or data[:8] != b"\x89PNG\r\n\x1a\n" or data[12:16] != b"IHDR":
         raise ValueError("Branding asset is not a valid PNG")
     width, height = struct.unpack(">II", data[16:24])
     if width < 48 or height < 48 or width > 4096 or height > 4096 or width != height:
@@ -91,7 +91,7 @@ def plugin_entries(root, manifest, files):
         '  icon_small: "./assets/icon.png"',
         '  icon_large: "./assets/icon.png"',
         '  brand_color: "#00E5D6"',
-    )) + "\\n"
+    )) + "\n"
     if agent_metadata != expected_agent_metadata:
         raise ValueError("ChatGPT skill presentation metadata mismatch")
     # The approved square plugin icon uses the canonical master with a 2.5% leftward optical-centering offset (40 px on the 1600 px canvas).
