@@ -84,92 +84,9 @@ def plugin_entries(root, manifest, files):
     png_dimensions(logo)
     png_dimensions(skill_plugin_files[SKILL_AGENT_ICON])
     agent_metadata = skill_plugin_files[SKILL_AGENT_METADATA].decode("utf-8")
-    description_match = re.search(r'^  short_description: "([^"]+)"
-    expected_agent_metadata = '\n'.join((
-        "interface:",
-        '  display_name: "Mental Model First"',
-        f'  short_description: "{skill_short_description}"',
-        '  icon_small: "./assets/icon.png"',
-        '  icon_large: "./assets/icon.png"',
-        '  brand_color: "#00E5D6"',
-    )) + "\n"
-    if agent_metadata != expected_agent_metadata:
-        raise ValueError("ChatGPT skill presentation metadata mismatch")
-    # The approved square plugin icon uses the canonical master with a 2.5% leftward optical-centering offset (40 px on the 1600 px canvas).
-    master = (root / MASTER_VECTOR).read_text(encoding="utf-8")
-    expected = re.sub(r"<svg[^>]*>", '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1600 1600" role="img" aria-label="Mental Model First — The Untangling">', master, count=1)
-    expected = re.sub(r"<title.*?</desc>", '<rect width="1600" height="1600" fill="#0B0F14"/>', expected, count=1, flags=re.S)
-    expected = expected.replace('<g id="untangling-mark">', '<g id="untangling-mark" transform="translate(32.5 507.5)">')
-    if ET.canonicalize(xml_data=icon.decode("utf-8"), strip_text=True) != ET.canonicalize(xml_data=expected, strip_text=True):
-        raise ValueError("Plugin icon differs from canonical square mark")
-    svg = ET.fromstring(icon)
-    if svg.get("width") != "1024" or svg.get("height") != "1024":
-        raise ValueError("Plugin icon dimensions mismatch")
-    return {**files, **skill_plugin_files, PLUGIN_MANIFEST: raw, PLUGIN_ICON: icon, PLUGIN_LOGO: logo}
-
-def build(root, out):
-    manifest_path = root / "manifest.json"
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    names = manifest["skill_files"]
-    if len(names) != len(EXPECTED) or set(names) != EXPECTED:
-        raise ValueError("Manifest inventory mismatch")
-    if manifest["skill_root"] != "skills/mental-model-first" or manifest["entry_point"] != "skills/mental-model-first/SKILL.md":
-        raise ValueError("Unexpected skill root or entry point")
-    actual = {p.relative_to(root).as_posix() for p in (root / manifest["skill_root"]).rglob("*") if p.is_file() or p.is_symlink()}
-    if actual != EXPECTED | PLUGIN_SKILL_FILES:
-        raise ValueError("Canonical inventory mismatch")
-    for name in names:
-        p = root / name
-        if p.is_symlink() or not p.resolve().is_relative_to(root.resolve()):
-            raise ValueError("Unsafe source path")
-    files = {name: (root / name).read_bytes() for name in names}
-    entry = files[manifest["entry_point"]]
-    match = re.match(rb"---\r?\n(.*?)\r?\n---\r?\n", entry, re.S)
-    if not match:
-        raise ValueError("Missing YAML front matter")
-    ver = re.search(rb'^  version: "([^"]+)"\r?$', match.group(1), re.M)
-    if not ver or ver.group(1).decode() != manifest["skill_version"]:
-        raise ValueError("Skill version mismatch")
-    rec = json.loads((root / "recommendations.json").read_text(encoding="utf-8"))
-    if rec["skill_version"] != manifest["skill_version"]:
-        raise ValueError("Recommendation version mismatch")
-    body = entry[match.end():]
-    if not body.lstrip().startswith(b"# Mental Model First"):
-        raise ValueError("Missing instruction body")
-    # Native packaging does not impose a legacy Project character limit.
-    body.decode("utf-8")
-    front = match.group(1).decode("utf-8")
-    name = re.search(r"^name: ([a-z0-9-]+)$", front, re.M)
-    description = re.search(r"^description: (.+)$", front, re.M)
-    if not name or name.group(1) != manifest["name"] or len(name.group(1)) > 64:
-        raise ValueError("Skill name mismatch or invalid length")
-    if not description or not 0 < len(description.group(1).strip()) <= 200:
-        raise ValueError("Skill description exceeds shared compatibility limit")
-    out.mkdir(parents=True, exist_ok=True)
-    native = {name.removeprefix("skills/"): content for name, content in files.items()}
-    refs = {name.removeprefix("skills/mental-model-first/"): content for name, content in files.items() if "/references/" in name}
-    archive(out / "mental-model-first.zip", native)
-    plugin = plugin_entries(root, manifest, files)
-    archive(out / PLUGIN_OUTPUT, plugin)
-    archive(out / "references.zip", refs)
-    (out / "project-instructions.md").write_bytes(body)
-    (out / "manifest.json").write_bytes(manifest_path.read_bytes())
-    archive(out / "setup-bundle.zip", {**plugin, "manifest.json": manifest_path.read_bytes(), "project-instructions.md": body, "recommendations.json": (root / "recommendations.json").read_bytes(), **{name: (root / name).read_bytes() for name in ("DISCOVERY.md", "INSTALL.md", "compatibility/PROTOCOL.md", "compatibility/chatgpt.json", "compatibility/claude.json", "compatibility/gemini.json", "installation/chatgpt.md", "installation/claude.md", "installation/gemini.md", "installation/packaging.md", "installation/web-quickstart.md")}})
-    outputs = ["mental-model-first.zip", "references.zip", "project-instructions.md", "manifest.json", "setup-bundle.zip", PLUGIN_OUTPUT]
-    if set(manifest["artifact_build"]["outputs"]) != set(outputs) | {"SHA256SUMS.txt"}:
-        raise ValueError("Artifact output inventory mismatch")
-    (out / "SHA256SUMS.txt").write_text("".join(f"{hashlib.sha256((out / name).read_bytes()).hexdigest()}  {name}\n" for name in sorted(outputs)), encoding="utf-8")
-    print("Verified skill inventory, versions and archive contents:", manifest["skill_version"], manifest["distribution_revision"])
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--output", type=Path, default=ROOT / "dist")
-    args = parser.parse_args()
-    build(ROOT, args.output)
-, agent_metadata, re.M)
-    if not description_match or not 25 <= len(description_match.group(1)) <= 64:
+    skill_short_description = "Understand complex ideas through clear mental models."
+    if not 25 <= len(skill_short_description) <= 64:
         raise ValueError("ChatGPT skill short_description must be 25–64 characters")
-    skill_short_description = description_match.group(1)
     expected_agent_metadata = '\n'.join((
         "interface:",
         '  display_name: "Mental Model First"',
