@@ -42,7 +42,7 @@ jobs:
           prefix = "mental-model-first-source/"
           with ZipFile(os.path.join(os.environ["RUNNER_TEMP"], "mmf-source.zip")) as source, ZipFile("dist/" + PLUGIN_OUTPUT) as package:
               assert set(package.namelist()) == required
-              assert {n.removeprefix(prefix) for n in source.namelist() if n.startswith(prefix + "skills/") and not n.endswith("/")} == EXPECTED
+              assert {n.removeprefix(prefix) for n in source.namelist() if n.startswith(prefix + "skills/") and not n.endswith("/")} == EXPECTED | PLUGIN_SKILL_FILES
               for name in sorted(required):
                   assert source.namelist().count(prefix + name) == 1, name
                   assert source.read(prefix + name) == package.read(name), name
