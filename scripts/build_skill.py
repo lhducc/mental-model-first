@@ -66,11 +66,11 @@ def plugin_entries(root, manifest, files):
         raise ValueError("Plugin presentation mismatch")
     if len(icon) > 5 * 1024 * 1024:
         raise ValueError("Plugin icon too large")
-    # The approved unmodified square icon is the master with only a canvas and translation.
+    # The approved square plugin icon uses the canonical master with a 2.5% leftward optical-centering offset (40 px on the 1600 px canvas).
     master = (root / MASTER_VECTOR).read_text(encoding="utf-8")
     expected = re.sub(r"<svg[^>]*>", '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1600 1600" role="img" aria-label="Mental Model First — The Untangling">', master, count=1)
     expected = re.sub(r"<title.*?</desc>", '<rect width="1600" height="1600" fill="#0B0F14"/>', expected, count=1, flags=re.S)
-    expected = expected.replace('<g id="untangling-mark">', '<g id="untangling-mark" transform="translate(72.5 507.5)">')
+    expected = expected.replace('<g id="untangling-mark">', '<g id="untangling-mark" transform="translate(32.5 507.5)">')
     if ET.canonicalize(xml_data=icon.decode("utf-8"), strip_text=True) != ET.canonicalize(xml_data=expected, strip_text=True):
         raise ValueError("Plugin icon differs from canonical square mark")
     svg = ET.fromstring(icon)
