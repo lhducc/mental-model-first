@@ -17,7 +17,7 @@ Use the [Master Vector v1.0](assets/brand/vector/master-vector.svg) for new artw
 
 Preserve the original proportions, asymmetry, crossings, taper and star position. Choose the appropriate variant for the background, maintain clear space and verify readability at small sizes.
 
-For app and plugin icons, use the canonical mark on a square Chaos Black canvas, with sufficient clear space. Preserve the aqua insight star and silver-white ribbons; omit wordmark and tagline at icon sizes. Do not replace the mark with unrelated symbols or palettes. Review small-size legibility before approval.
+For app and plugin icons, use the canonical mark on a square Chaos Black canvas, with sufficient clear space. Preserve the aqua insight star and silver-white ribbons; omit wordmark and tagline at icon sizes. Do not replace the mark with unrelated symbols or palettes. Review small-size legibility before approval. The approved plugin icon applies a 2.5% leftward optical-centering offset (40 px on its 1600 × 1600 viewBox) to the complete mark; ribbon geometry, crossings, colors and the star's position relative to the ribbons remain unchanged. This is a plugin-icon adaptation only and does not modify the master vector.
 
 ## Color
 
