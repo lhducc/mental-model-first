@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from zipfile import ZipFile
-from scripts.build_skill import build, ROOT, EXPECTED
+from scripts.build_skill import build, ROOT, EXPECTED, PLUGIN_SKILL_FILES, PLUGIN_LOGO
 
 class PackagingTests(unittest.TestCase):
     def setUp(self):
@@ -17,7 +17,7 @@ class PackagingTests(unittest.TestCase):
         shutil.copytree(ROOT / "skills", self.source / "skills")
         for name in ("compatibility", "installation", "assets/brand/vector"):
             shutil.copytree(ROOT / name, self.source / name)
-        for name in ("manifest.json", "recommendations.json", "DISCOVERY.md", "INSTALL.md", "plugin.json", "assets/brand/plugin-icon.svg"):
+        for name in ("manifest.json", "recommendations.json", "DISCOVERY.md", "INSTALL.md", "plugin.json", "assets/brand/plugin-icon.svg", PLUGIN_LOGO):
             shutil.copy2(ROOT / name, self.source / name)
 
     def test_archives_and_reproducibility(self):
@@ -30,21 +30,31 @@ class PackagingTests(unittest.TestCase):
             for name in EXPECTED:
                 self.assertEqual(z.read(name.removeprefix("skills/")), (self.source / name).read_bytes())
         with ZipFile(a / "mental-model-first-plugin.zip") as z:
-            self.assertEqual(set(z.namelist()), EXPECTED | {"plugin.json", "assets/brand/plugin-icon.svg"})
+            self.assertEqual(set(z.namelist()), EXPECTED | PLUGIN_SKILL_FILES | {"plugin.json", "assets/brand/plugin-icon.svg", PLUGIN_LOGO})
             for name in EXPECTED:
                 self.assertEqual(z.read(name), (self.source / name).read_bytes())
             self.assertEqual(z.read("assets/brand/plugin-icon.svg"), (self.source / "assets/brand/plugin-icon.svg").read_bytes())
+            self.assertEqual(z.read(PLUGIN_LOGO), (self.source / PLUGIN_LOGO).read_bytes())
+            for name in PLUGIN_SKILL_FILES:
+                self.assertEqual(z.read(name), (self.source / name).read_bytes())
             self.assertEqual(z.read("plugin.json"), (self.source / "plugin.json").read_bytes())
             m = json.loads(z.read("plugin.json"))
             self.assertEqual(m["version"], json.loads((self.source / "manifest.json").read_text())["distribution_revision"])
             i = m["extensions"]["com.openai"]["interface"]
             self.assertEqual(i["displayName"], "Mental Model First")
-            self.assertEqual(i["logo"], i["composerIcon"])
-            self.assertEqual(i["logo"].removeprefix("./"), "assets/brand/plugin-icon.svg")
+            self.assertEqual(i["logo"], "./assets/brand/plugin-icon.png")
+            self.assertEqual(i["composerIcon"], "./assets/brand/plugin-icon.svg")
+            agent = z.read("skills/mental-model-first/agents/openai.yaml").decode()
+            self.assertIn('display_name: "Mental Model First"', agent)
+            self.assertIn('icon_small: "./assets/icon.png"', agent)
+            self.assertIn('icon_large: "./assets/icon.png"', agent)
         with ZipFile(a / "setup-bundle.zip") as z:
             m = json.loads(z.read("manifest.json"))
             for name in m["skill_files"]:
                 self.assertEqual(z.read(name), (self.source / name).read_bytes())
+            for name in PLUGIN_SKILL_FILES:
+                self.assertEqual(z.read(name), (self.source / name).read_bytes())
+            self.assertEqual(z.read(PLUGIN_LOGO), (self.source / PLUGIN_LOGO).read_bytes())
             self.assertEqual(z.read("project-instructions.md"), (a / "project-instructions.md").read_bytes())
             self.assertEqual(z.read("installation/web-quickstart.md"), (self.source / "installation/web-quickstart.md").read_bytes())
         with ZipFile(a / "references.zip") as z:

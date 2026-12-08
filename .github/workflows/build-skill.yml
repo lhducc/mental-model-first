@@ -37,12 +37,12 @@ jobs:
           python - <<'PY'
           import os
           from zipfile import ZipFile
-          from scripts.build_skill import EXPECTED, PLUGIN_MANIFEST, PLUGIN_ICON, PLUGIN_OUTPUT
-          required = EXPECTED | {PLUGIN_MANIFEST, PLUGIN_ICON}
+          from scripts.build_skill import EXPECTED, PLUGIN_MANIFEST, PLUGIN_ICON, PLUGIN_LOGO, PLUGIN_SKILL_FILES, PLUGIN_OUTPUT
+          required = EXPECTED | PLUGIN_SKILL_FILES | {PLUGIN_MANIFEST, PLUGIN_ICON, PLUGIN_LOGO}
           prefix = "mental-model-first-source/"
           with ZipFile(os.path.join(os.environ["RUNNER_TEMP"], "mmf-source.zip")) as source, ZipFile("dist/" + PLUGIN_OUTPUT) as package:
               assert set(package.namelist()) == required
-              assert {n.removeprefix(prefix) for n in source.namelist() if n.startswith(prefix + "skills/") and not n.endswith("/")} == EXPECTED
+              assert {n.removeprefix(prefix) for n in source.namelist() if n.startswith(prefix + "skills/") and not n.endswith("/")} == EXPECTED | PLUGIN_SKILL_FILES
               for name in sorted(required):
                   assert source.namelist().count(prefix + name) == 1, name
                   assert source.read(prefix + name) == package.read(name), name
@@ -76,10 +76,10 @@ jobs:
           import json, os
           from pathlib import Path
           m = json.loads(Path("dist/manifest.json").read_text())
-          v = m["skill_version"]
+          v = m["distribution_revision"]
           assert m.get("release_status") == "approved", "Release not approved"
-          assert m["distribution_revision"] == v, "Distribution and skill revisions differ"
-          assert os.environ["RELEASE_TAG"] == "v" + v, "Tag and manifest differ"
+          assert m["skill_version"], "Skill version is missing"
+          assert os.environ["RELEASE_TAG"] == "v" + v, "Tag and distribution revision differ"
           assert ".core." not in v and ".distribution." not in v, "Experiment tags are not releases"
           assert Path("dist/manifest.json").read_bytes() == Path("manifest.json").read_bytes()
           PY
