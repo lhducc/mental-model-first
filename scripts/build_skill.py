@@ -84,7 +84,11 @@ def plugin_entries(root, manifest, files):
     png_dimensions(logo)
     png_dimensions(skill_plugin_files[SKILL_AGENT_ICON])
     agent_metadata = skill_plugin_files[SKILL_AGENT_METADATA].decode("utf-8")
-    skill_short_description = "Understand complex ideas through clear mental models."
+    description_prefix = '  short_description: "'
+    description_line = next((line for line in agent_metadata.splitlines() if line.startswith(description_prefix)), "")
+    if not description_line.endswith('"'):
+        raise ValueError("ChatGPT skill short_description is missing or malformed")
+    skill_short_description = description_line[len(description_prefix):-1]
     if not 25 <= len(skill_short_description) <= 64:
         raise ValueError("ChatGPT skill short_description must be 25–64 characters")
     expected_agent_metadata = '\n'.join((
