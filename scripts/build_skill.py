@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import re
+import struct
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
@@ -32,17 +33,31 @@ def archive(path, entries):
 
 PLUGIN_MANIFEST = "plugin.json"
 PLUGIN_ICON = "assets/brand/plugin-icon.svg"
+PLUGIN_LOGO = "assets/brand/plugin-icon.png"
 MASTER_VECTOR = "assets/brand/vector/master-vector.svg"
+SKILL_AGENT_METADATA = "skills/mental-model-first/agents/openai.yaml"
+SKILL_AGENT_ICON = "skills/mental-model-first/assets/icon.png"
+PLUGIN_SKILL_FILES = {SKILL_AGENT_METADATA, SKILL_AGENT_ICON}
 PLUGIN_OUTPUT = "mental-model-first-plugin.zip"
 
+def png_dimensions(data):
+    if len(data) < 24 or data[:8] != b"\\x89PNG\\r\\n\\x1a\\n" or data[12:16] != b"IHDR":
+        raise ValueError("Branding asset is not a valid PNG")
+    width, height = struct.unpack(">II", data[16:24])
+    if width < 48 or height < 48 or width > 4096 or height > 4096 or width != height:
+        raise ValueError("Branding PNG must be square and between 48 and 4096 pixels")
+    return width, height
+
 def plugin_entries(root, manifest, files):
-    source_paths = (PLUGIN_MANIFEST, PLUGIN_ICON, MASTER_VECTOR)
+    source_paths = (PLUGIN_MANIFEST, PLUGIN_ICON, PLUGIN_LOGO, MASTER_VECTOR, *PLUGIN_SKILL_FILES)
     for name in source_paths:
         p = root / name
         if p.is_symlink() or not p.resolve().is_relative_to(root.resolve()):
             raise ValueError("Unsafe plugin source path")
     raw = (root / PLUGIN_MANIFEST).read_bytes()
     icon = (root / PLUGIN_ICON).read_bytes()
+    logo = (root / PLUGIN_LOGO).read_bytes()
+    skill_plugin_files = {name: (root / name).read_bytes() for name in PLUGIN_SKILL_FILES}
     plugin = json.loads(raw)
     if (plugin.get("$schema") != "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
             or plugin.get("name") != manifest["name"]
@@ -60,12 +75,25 @@ def plugin_entries(root, manifest, files):
     if (interface["displayName"] != "Mental Model First"
             or not 0 < len(interface["shortDescription"]) <= 30
             or interface["composerIcon"] != "./assets/brand/plugin-icon.svg"
-            or interface["logo"] != "./assets/brand/plugin-icon.svg"
+            or interface["logo"] != "./assets/brand/plugin-icon.png"
             or interface["brandColor"] != "#0B0F14"
             or interface["brandColorDark"] != "#00E5D6"):
         raise ValueError("Plugin presentation mismatch")
-    if len(icon) > 5 * 1024 * 1024:
+    if len(icon) > 5 * 1024 * 1024 or len(logo) > 5 * 1024 * 1024:
         raise ValueError("Plugin icon too large")
+    png_dimensions(logo)
+    png_dimensions(skill_plugin_files[SKILL_AGENT_ICON])
+    agent_metadata = skill_plugin_files[SKILL_AGENT_METADATA].decode("utf-8")
+    expected_agent_metadata = '\n'.join((
+        "interface:",
+        '  display_name: "Mental Model First"',
+        '  short_description: "From Chaos to Clarity."',
+        '  icon_small: "./assets/icon.png"',
+        '  icon_large: "./assets/icon.png"',
+        '  brand_color: "#00E5D6"',
+    )) + "\\n"
+    if agent_metadata != expected_agent_metadata:
+        raise ValueError("ChatGPT skill presentation metadata mismatch")
     # The approved square plugin icon uses the canonical master with a 2.5% leftward optical-centering offset (40 px on the 1600 px canvas).
     master = (root / MASTER_VECTOR).read_text(encoding="utf-8")
     expected = re.sub(r"<svg[^>]*>", '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1600 1600" role="img" aria-label="Mental Model First — The Untangling">', master, count=1)
@@ -76,7 +104,7 @@ def plugin_entries(root, manifest, files):
     svg = ET.fromstring(icon)
     if svg.get("width") != "1024" or svg.get("height") != "1024":
         raise ValueError("Plugin icon dimensions mismatch")
-    return {**files, PLUGIN_MANIFEST: raw, PLUGIN_ICON: icon}
+    return {**files, **skill_plugin_files, PLUGIN_MANIFEST: raw, PLUGIN_ICON: icon, PLUGIN_LOGO: logo}
 
 def build(root, out):
     manifest_path = root / "manifest.json"
@@ -87,7 +115,7 @@ def build(root, out):
     if manifest["skill_root"] != "skills/mental-model-first" or manifest["entry_point"] != "skills/mental-model-first/SKILL.md":
         raise ValueError("Unexpected skill root or entry point")
     actual = {p.relative_to(root).as_posix() for p in (root / manifest["skill_root"]).rglob("*") if p.is_file() or p.is_symlink()}
-    if actual != EXPECTED:
+    if actual != EXPECTED | PLUGIN_SKILL_FILES:
         raise ValueError("Canonical inventory mismatch")
     for name in names:
         p = root / name
@@ -125,7 +153,7 @@ def build(root, out):
     archive(out / "references.zip", refs)
     (out / "project-instructions.md").write_bytes(body)
     (out / "manifest.json").write_bytes(manifest_path.read_bytes())
-    archive(out / "setup-bundle.zip", {**files, PLUGIN_MANIFEST: plugin["plugin.json"], PLUGIN_ICON: plugin["assets/brand/plugin-icon.svg"], "manifest.json": manifest_path.read_bytes(), "project-instructions.md": body, "recommendations.json": (root / "recommendations.json").read_bytes(), **{name: (root / name).read_bytes() for name in ("DISCOVERY.md", "INSTALL.md", "compatibility/PROTOCOL.md", "compatibility/chatgpt.json", "compatibility/claude.json", "compatibility/gemini.json", "installation/chatgpt.md", "installation/claude.md", "installation/gemini.md", "installation/packaging.md", "installation/web-quickstart.md")}})
+    archive(out / "setup-bundle.zip", {**plugin, "manifest.json": manifest_path.read_bytes(), "project-instructions.md": body, "recommendations.json": (root / "recommendations.json").read_bytes(), **{name: (root / name).read_bytes() for name in ("DISCOVERY.md", "INSTALL.md", "compatibility/PROTOCOL.md", "compatibility/chatgpt.json", "compatibility/claude.json", "compatibility/gemini.json", "installation/chatgpt.md", "installation/claude.md", "installation/gemini.md", "installation/packaging.md", "installation/web-quickstart.md")}})
     outputs = ["mental-model-first.zip", "references.zip", "project-instructions.md", "manifest.json", "setup-bundle.zip", PLUGIN_OUTPUT]
     if set(manifest["artifact_build"]["outputs"]) != set(outputs) | {"SHA256SUMS.txt"}:
         raise ValueError("Artifact output inventory mismatch")
