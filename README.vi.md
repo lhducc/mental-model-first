@@ -8,7 +8,7 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.4.1-alpha · Đang trong giai đoạn đánh giá**
+**v0.5.0-alpha.5.d · Style Contract · Bản thử nghiệm**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
@@ -57,12 +57,7 @@ Từ 3 ly lớn, bạn có được 6 ly nhỏ.
 
 *Ví dụ minh họa phương pháp, không phải kết quả benchmark.*
 
-### Khám phá những cơ chế phức tạp hơn
-
-- [**Hàng đợi thông điệp:** Tại sao hệ thống có thể tiếp nhận một lượng lớn công việc mà không cần xử lý hết ngay lập tức?](examples/README.vi.md#1-tại-sao-hàng-đợi-giúp-hệ-thống-xử-lý-lúc-đông-người-dùng)
-- [**Máy bơm nhiệt:** Tại sao lượng nhiệt cung cấp có thể lớn hơn lượng điện năng tiêu thụ?](examples/README.vi.md#2-tại-sao-máy-bơm-nhiệt-có-thể-cung-cấp-nhiều-nhiệt-hơn-lượng-điện-tiêu-thụ)
-
-[Xem ví dụ giải thích chuyên sâu và sơ đồ minh họa](examples/README.vi.md). Các ví dụ được biên soạn để minh họa phương pháp, không phải kết quả benchmark.
+[Xem thêm ví dụ minh họa về hàng đợi thông điệp và máy bơm nhiệt](examples/README.vi.md). Đây là ví dụ biên soạn, không phải kết quả benchmark.
 
 ## Sự tò mò không có giới hạn
 
@@ -86,42 +81,46 @@ Từ 3 ly lớn, bạn có được 6 ly nhỏ.
 
 ![Từ kiến thức đã biết đến vấn đề, mô hình, thuật ngữ và vận dụng](assets/visuals/methodology-vi.svg)
 
-Đây là các bước có thể sử dụng linh hoạt, không phải khuôn mẫu bắt buộc. Skill thích nghi theo câu hỏi, bối cảnh và độ sâu người học cần; câu hỏi đơn giản có thể được trả lời trực tiếp.
+Khi bật skill, AI xây dựng kiến thức theo trình tự phù hợp với câu hỏi: bắt đầu từ điều quen thuộc, giải thích từng mối liên hệ bằng ngôn ngữ dễ hiểu, trực quan hóa và kết nối với khả năng vận dụng. Với câu hỏi kiến thức trực tiếp, trả lời trước rồi giúp người học hình dung ý nghĩa. Cách trình bày và độ sâu có thể thay đổi theo nhu cầu; không áp đặt số lượng mục cố định.
 
 Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/methodology.md) và [hướng dẫn trực quan hóa](skills/mental-model-first/references/visual-design.md).
 
 ## Cài đặt
 
-**Dùng ChatGPT, Claude hoặc Gemini trên web?** Gửi link repository cho AI để tìm hiểu skill, nhận gợi ý model và cách sử dụng có căn cứ, rồi yêu cầu hỗ trợ cài đặt. Xem [quy trình khám phá](DISCOVERY.md), [manifest](manifest.json) và [quy trình cài đặt](INSTALL.md). Đây là hướng thử nghiệm; giới hạn tài khoản và bước xác nhận vẫn áp dụng.
+[Tải source ZIP — Alpha 5.d](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) · [Bộ cài đúng phiên bản](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-style-contract) · [Hướng dẫn cài đặt](installation/README.md)
 
-Skill không cần API key, server hoặc dependency riêng.
+Chọn hướng dẫn cho nền tảng bạn sử dụng:
 
 | Nền tảng | Hướng dẫn |
 |---|---|
-| Codex | [Cài đặt](installation/codex.md) |
-| ChatGPT | [Cài đặt](installation/chatgpt.md) · [PDF minh họa](installation/MMF_ChatGPT_VI.pdf) |
-| Claude | [Cài đặt](installation/claude.md) · [PDF minh họa](installation/MMF_Claude_VI.pdf) |
-| Gemini | [Cài đặt](installation/gemini.md) · [PDF minh họa](installation/MMF_Gemini_VI.pdf) |
-| Claude Code | [Cài đặt](installation/claude-code.md) |
-| Cursor | [Cài đặt](installation/cursor.md) |
-| GitHub Copilot | [Cài đặt](installation/github-copilot.md) |
-| Agent khác | [Cài đặt](installation/generic.md) |
+| ChatGPT | [Plugin / Skill](installation/chatgpt.md) |
+| Claude | [Skill](installation/claude.md) |
+| Gemini | [Skill](installation/gemini.md) |
+| Codex | [Skill](installation/codex.md) |
+| Claude Code | [Skill](installation/claude-code.md) |
+| Cursor | [Skill](installation/cursor.md) |
+| GitHub Copilot | [Skill](installation/github-copilot.md) |
+| Agent khác | [Hướng dẫn chung](installation/generic.md) |
 
-[Tải source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/main.zip) · [Đóng gói skill ZIP](installation/packaging.md)
+Tất cả nền tảng sử dụng cùng core và bốn tài liệu tham chiếu. Khả năng cài đặt và hiển thị phụ thuộc vào môi trường sử dụng. Đây là bản thử nghiệm; chưa có kết luận tương thích runtime đa nền tảng.
 
-Hướng dẫn dựa trên tài liệu nền tảng; kiểm thử runtime vẫn đang chờ ghi nhận. Kích hoạt skill tự nhiên và cung cấp prompt thủ công là hai chế độ khác nhau.
+[Xem hướng dẫn trên web](installation/web-quickstart.md) · [Đóng gói skill](installation/packaging.md)
 
 ## Đánh giá
 
 Dễ đọc không đồng nghĩa với đã hiểu. Quy trình đánh giá hướng tới độ chính xác, rõ ràng, hiểu cơ chế, thích nghi ngữ cảnh, hiệu quả và khả năng áp dụng kiến thức.
 
-Repo chưa ghi nhận kết quả thử nghiệm; chưa có điểm benchmark hay kết luận tương thích đa nền tảng.
+Chưa công bố kết quả đánh giá được kiểm chứng, mức cải thiện khả năng học tập hoặc xếp hạng giữa các nền tảng.
 
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
 
-## Điểm mới v0.4.1-alpha
+## Điểm mới v0.5.0-alpha.5.d
 
-Khôi phục đầy đủ core v0.3.0-alpha, bao gồm trực quan hóa động và tương tác. Giữ nguyên khả năng khám phá, đề xuất model, minh bạch giới hạn và hỗ trợ cài đặt từ v0.4.0-alpha. Đang chờ kiểm thử runtime.
+- Giải thích cụ thể, dễ hình dung xuyên suốt.
+- Trình tự giảng dạy phù hợp với câu hỏi, trực quan chủ động và mở rộng hữu ích.
+- Bốn tài liệu tham chiếu, bao gồm ví dụ giảng dạy hoàn chỉnh.
+
+[Xem lịch sử phiên bản](CHANGELOG.md)
 
 ## Behind the project
 
@@ -129,12 +128,10 @@ Created by [@lhducc](https://github.com/lhducc).
 
 Born from a simple question: **Can AI help us understand better, not just answer faster?**
 
-Developed with OpenAI's ChatGPT.
-
 ## Giấy phép
 
-Phát hành theo [giấy phép MIT](LICENSE). Bạn có thể sử dụng, chỉnh sửa và phân phối lại các tài liệu gốc của dự án theo điều khoản giấy phép. Nhãn hiệu và tài liệu của bên thứ ba vẫn thuộc quyền của các chủ sở hữu tương ứng.
+Phát hành theo [giấy phép MIT](LICENSE). Bản quyền (c) 2026 lhducc. Thương hiệu và tài liệu của bên thứ ba vẫn tuân theo quyền sở hữu tương ứng.
 
-Dự án độc lập, không phải sản phẩm chính thức của OpenAI.
+Đây là dự án độc lập, không phải sản phẩm chính thức của bất kỳ nhà cung cấp AI nào.
 
 [Nhận diện thương hiệu](BRAND.md) · [English README](README.md)

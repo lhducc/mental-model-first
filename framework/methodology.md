@@ -1,11 +1,11 @@
-# Methodology — initial working hypothesis
+# Methodology
 
-Mental Model First emerged from iterative human feedback on AI explanations of technical concepts. The initial cases include cloud servers, shells, runtimes, and WooCommerce. These are qualitative inspirations, not controlled evidence.
+Mental Model First helps learners build accurate, usable mental models instead of memorizing definitions.
 
-The proposed mechanism is to connect existing knowledge to a concrete anchor, then build causal understanding before introducing precise terminology. Adaptation matters more than rigid ordering.
+Connect unfamiliar ideas to existing knowledge. Build prerequisites progressively, explain causal relationships in a concrete and accessible way, and introduce precise terminology once its meaning is understood. Use meaningful visualization to ground observations, reveal mechanisms, or explore changes. Connect the insight to useful applications and limitations.
 
-Design commitments: technical accuracy, natural language, incremental prerequisites, meaningful visualization, context-aware depth, and transferable understanding.
+The active skill adapts its teaching sequence to conceptual questions, direct factual learning, comparisons and follow-ups. Presentation and depth depend on the learner's goal, without abandoning the teaching obligations. Use the best effective visualization supported by the host, with readable fallbacks.
 
-Scope for alpha: conceptual learning, initially engineering plus a small set of non-technical cases. Not a replacement for formal instruction, expert review, or domain-specific verification.
+The method shares one teaching core across platforms. See [SKILL.md](../skills/mental-model-first/SKILL.md) and its references for the operational instructions.
 
-Open questions: Does the method improve transfer and retention? Does it introduce excess length? Does it work without personal context? Which agents reliably discover and follow the skill? Human evaluation will guide revisions.
+This is a teaching design, not evidence of improved learning. Accuracy, accessibility, understanding, transfer and resource tradeoffs require evaluation. No validated learning-gain or comparative platform claims have been established.

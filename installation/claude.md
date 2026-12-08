@@ -1,11 +1,13 @@
 # Claude web / desktop
 
-1. Create the skill-only ZIP using [packaging](packaging.md).
-2. In Claude, check that Skills and any required execution capability are enabled and available for your account/workspace.
-3. Open Customize > Skills, choose to add/create a skill, then upload the ZIP and enable it.
-4. Start a fresh conversation and ask Claude to use Mental Model First to explain Docker volumes.
+Start with the [native-first download and setup guide](web-quickstart.md). Use the version-matched prebuilt package when available; AI assistance is optional.
 
-If the menu is unavailable, use [manual instructions](generic.md). Do not upload the entire repository ZIP as a skill.
+1. Download the [source ZIP](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) and attach it unchanged to Skill Creator if available. Ask it to extract only the five files under skills/mental-model-first/, preserve their paths relative to the skill folder and exact bytes, and present the complete skill artifact for review and Save. Do not execute repository scripts or reconstruct missing files. Alternatively download the verified mental-model-first.zip or create the skill-only ZIP using [packaging](packaging.md).
+2. In Claude, check that Skills and any required execution capability are enabled and available for your account/workspace.
+3. Open Customize > Skills, choose to add/create a skill, then upload the skill-only ZIP or save the prepared native skill artifact and enable it. Verify the four reference files and metadata.
+4. Start a fresh conversation and explicitly invoke Mental Model First on a learning question.
+
+If the menu is unavailable, use [manual instructions](generic.md). Do not upload the entire repository ZIP directly to the native skill uploader; it is a transfer source for creator-assisted extraction.
 
 [Official documentation](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 

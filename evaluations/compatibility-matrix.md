@@ -1,13 +1,15 @@
 # Compatibility matrix
 
-Documentation checked 2026-12-04. All runtime tests pending.
+Alpha 5.d — no published validated runtime compatibility results. Pending denotes absence of published verification, not a failure.
 
 | Platform | Mode | Install | Discovery/activation | Quality |
 |---|---|---|---|---|
 | Codex | Native | Pending | Pending | Pending |
-| ChatGPT | Native, eligible accounts | Pending | Pending | Pending |
+| ChatGPT | Plugin / native skill | Pending | Pending | Pending |
 | ChatGPT Projects | Manual | Pending | N/A | Pending |
-| Claude web/desktop | ZIP | Pending | Pending | Pending |
+| Claude web/desktop | Native skill | Pending | Pending | Pending |
+| Gemini Web | Native skill | Pending | Pending | Pending |
+| Gemini Gems | Conditional manual adaptation | Pending | N/A | Pending |
 | Claude Code | Native | Pending | Pending | Pending |
 | Cursor | Native | Pending | Pending | Pending |
 | GitHub Copilot | Native | Pending | Pending | Pending |
