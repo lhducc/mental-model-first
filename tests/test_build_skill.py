@@ -63,6 +63,15 @@ class PackagingTests(unittest.TestCase):
             digest, name = line.split("  ", 1)
             self.assertEqual(digest, hashlib.sha256((a / name).read_bytes()).hexdigest())
 
+    def test_skill_short_description_out_of_range_rejected(self):
+        p = self.source / "skills/mental-model-first/agents/openai.yaml"
+        p.write_text(p.read_text().replace(
+            'short_description: "Understand complex ideas through clear mental models."',
+            'short_description: "Too short."'
+        ))
+        with self.assertRaisesRegex(ValueError, "short_description|presentation metadata"):
+            build(self.source, self.work / "out")
+
     def test_wrong_plugin_icon_path_rejected(self):
         p = self.source / "plugin.json"
         m = json.loads(p.read_text())
