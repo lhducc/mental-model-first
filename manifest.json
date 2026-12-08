@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "distribution_revision": "0.5.0-alpha.5.d.brand.1",
+  "distribution_revision": "0.5.0-alpha.5.d.brand.2",
   "name": "mental-model-first",
   "skill_version": "0.5.0-alpha.5.d",
   "purpose": "Build accurate, intuitive mental models for independent reasoning.",
