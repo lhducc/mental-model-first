@@ -84,10 +84,13 @@ def plugin_entries(root, manifest, files):
     png_dimensions(logo)
     png_dimensions(skill_plugin_files[SKILL_AGENT_ICON])
     agent_metadata = skill_plugin_files[SKILL_AGENT_METADATA].decode("utf-8")
+    skill_short_description = "Understand complex ideas through clear mental models."
+    if not 25 <= len(skill_short_description) <= 64:
+        raise ValueError("ChatGPT skill short_description must be 25–64 characters")
     expected_agent_metadata = '\n'.join((
         "interface:",
         '  display_name: "Mental Model First"',
-        '  short_description: "From Chaos to Clarity."',
+        f'  short_description: "{skill_short_description}"',
         '  icon_small: "./assets/icon.png"',
         '  icon_large: "./assets/icon.png"',
         '  brand_color: "#00E5D6"',
