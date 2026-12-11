@@ -81,11 +81,11 @@ That's why 3 divided by ½ equals 6.
 
 ![From prior knowledge to a concrete problem, mental model, precise terms and transfer](assets/visuals/methodology-en.svg)
 
-When active, the skill follows the teaching sequence appropriate to the question: ground the idea in familiar knowledge, explain causal relationships in accessible language, visualize meaningfully, and connect the insight to useful applications. Direct factual questions receive the answer first, then intuitive grounding. Presentation and depth adapt to the learner without imposing a fixed number of sections.
+When active, the skill guides the learner through a connected explanation: begin with a familiar problem, observation or simplified system; build understanding one relationship at a time; introduce precise terms after their meaning is clear. Prose leads the explanation, and visuals support it when useful. Direct factual questions receive the answer first.
 
 - **Adapt:** identify the actual confusion and relevant prior knowledge.
 - **Build:** explain the mechanism in causal order with only necessary prerequisites.
-- **Visualize:** proactively represent meaningful relationships in a supported format.
+- **Support:** visualize relationships when doing so makes the explanation easier to understand.
 - **Refine:** introduce accurate terminology, distinguish analogies from mechanisms and surface relevant limitations.
 - **Transfer:** help the learner reason independently rather than memorize the answer.
 
@@ -122,8 +122,9 @@ No validated evaluation results, learning-gain claims or comparative platform ra
 
 ## What's new in v0.5.0-alpha.6.draft.3
 
-- Concrete, accessible language throughout the explanation.
-- Question-appropriate teaching sequences, purposeful visualization when useful and useful enrichment.
+- Natural, connected prose and cognitive continuity throughout.
+- Problem-first explanations, progressive model construction and intuition before terminology.
+- Purposeful visuals, without a fixed visual quota or core character ceiling.
 - Five teaching references, including complete worked examples.
 
 [Version history](CHANGELOG.md)
