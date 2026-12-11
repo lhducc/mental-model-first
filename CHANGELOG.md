@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0-alpha.6.draft.3 — Cognitive Guidance experimental candidate
+
+- Refactor teaching around connected natural prose, problem-first reasoning, progressive models and intuition before terminology.
+- Consult references when relevant; visuals support understanding without a mandatory quota.
+- Six canonical teaching files, eleven branded plugin members; preserve native packaging without a legacy character ceiling.
+- Runtime evaluation pending; not a published release.
+
 ## 0.5.0-alpha.5.d — Style Contract experimental candidate
 
 - Make activation a shared teaching-style contract; align conceptual, factual, comparison and follow-up patterns.
