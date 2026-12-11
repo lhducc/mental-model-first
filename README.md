@@ -8,7 +8,7 @@
 
 An Agent Skill that helps AI explain complex concepts through intuitive, accurate mental models.
 
-**v0.5.0-alpha.5.d · Style Contract · Experimental candidate**
+**v0.5.0-alpha.6.draft.3 · Cognitive Guidance · Experimental candidate**
 
 [Get started](#get-started) · [How it works](#how-it-works) · [Evaluations](#evaluations) · [Tiếng Việt](README.vi.md)
 
@@ -93,7 +93,7 @@ Read the [skill instructions](skills/mental-model-first/SKILL.md), [methodology]
 
 ## Get started
 
-[Download source ZIP — Alpha 5.d](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) · [Version-matched packages](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-style-contract) · [Installation guides](installation/README.md)
+[Download source ZIP — Alpha 6 Draft 3](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.6-cognitive-guidance.zip) · [Version-matched packages](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.6-cognitive-guidance) · [Installation guides](installation/README.md)
 
 Choose the guide for your platform:
 
@@ -108,7 +108,7 @@ Choose the guide for your platform:
 | GitHub Copilot | [Skill](installation/github-copilot.md) |
 | Other agents | [Generic setup](installation/generic.md) |
 
-All platforms use the same teaching core and four references. Installation and visualization capabilities depend on the host. This is an experimental candidate; cross-platform runtime compatibility has not been established.
+All platforms use the same teaching core and five references. Installation and visualization capabilities depend on the host. This is an experimental candidate; cross-platform runtime compatibility has not been established.
 
 [Web setup](installation/web-quickstart.md) · [Package the skill](installation/packaging.md)
 
@@ -120,11 +120,11 @@ No validated evaluation results, learning-gain claims or comparative platform ra
 
 [Human evaluation protocol](evaluations/README.md) · [Compatibility tracking](evaluations/compatibility-matrix.md)
 
-## What's new in v0.5.0-alpha.5.d
+## What's new in v0.5.0-alpha.6.draft.3
 
 - Concrete, accessible language throughout the explanation.
-- Question-appropriate teaching sequences, proactive visualization and useful enrichment.
-- Four teaching references, including complete worked examples.
+- Question-appropriate teaching sequences, purposeful visualization when useful and useful enrichment.
+- Five teaching references, including complete worked examples.
 
 [Version history](CHANGELOG.md)
 
