@@ -8,7 +8,7 @@
 
 Agent Skill giúp AI giải thích kiến thức phức tạp bằng mô hình tư duy trực quan, dễ hiểu và chính xác.
 
-**v0.5.0-alpha.5.d · Style Contract · Bản thử nghiệm**
+**v0.5.0-alpha.6.draft.3 · Cognitive Guidance · Bản thử nghiệm**
 
 [Cài đặt](#cài-đặt) · [Phương pháp](#phương-pháp) · [Đánh giá](#đánh-giá) · [English](README.md)
 
@@ -87,7 +87,7 @@ Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/meth
 
 ## Cài đặt
 
-[Tải source ZIP — Alpha 5.d](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.5-style-contract.zip) · [Bộ cài đúng phiên bản](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.5-style-contract) · [Hướng dẫn cài đặt](installation/README.md)
+[Tải source ZIP — Alpha 6 Draft 3](https://github.com/lhducc/mental-model-first/archive/refs/heads/experiment/0.6-cognitive-guidance.zip) · [Bộ cài đúng phiên bản](https://github.com/lhducc/mental-model-first/actions/workflows/build-skill.yml?query=branch%3Aexperiment%2F0.6-cognitive-guidance) · [Hướng dẫn cài đặt](installation/README.md)
 
 Chọn hướng dẫn cho nền tảng bạn sử dụng:
 
@@ -102,7 +102,7 @@ Chọn hướng dẫn cho nền tảng bạn sử dụng:
 | GitHub Copilot | [Skill](installation/github-copilot.md) |
 | Agent khác | [Hướng dẫn chung](installation/generic.md) |
 
-Tất cả nền tảng sử dụng cùng core và bốn tài liệu tham chiếu. Khả năng cài đặt và hiển thị phụ thuộc vào môi trường sử dụng. Đây là bản thử nghiệm; chưa có kết luận tương thích runtime đa nền tảng.
+Tất cả nền tảng sử dụng cùng core và năm tài liệu tham chiếu. Khả năng cài đặt và hiển thị phụ thuộc vào môi trường sử dụng. Đây là bản thử nghiệm; chưa có kết luận tương thích runtime đa nền tảng.
 
 [Xem hướng dẫn trên web](installation/web-quickstart.md) · [Đóng gói skill](installation/packaging.md)
 
@@ -114,10 +114,10 @@ Chưa công bố kết quả đánh giá được kiểm chứng, mức cải th
 
 [Quy trình đánh giá](evaluations/README.md) · [Ma trận tương thích](evaluations/compatibility-matrix.md)
 
-## Điểm mới v0.5.0-alpha.5.d
+## Điểm mới v0.5.0-alpha.6.draft.3
 
 - Giải thích cụ thể, dễ hình dung xuyên suốt.
-- Trình tự giảng dạy phù hợp với câu hỏi, trực quan chủ động và mở rộng hữu ích.
+- Trình tự giảng dạy phù hợp với câu hỏi, trực quan hóa khi hữu ích và mở rộng hữu ích.
 - Bốn tài liệu tham chiếu, bao gồm ví dụ giảng dạy hoàn chỉnh.
 
 [Xem lịch sử phiên bản](CHANGELOG.md)
