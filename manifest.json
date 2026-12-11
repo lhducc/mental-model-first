@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "distribution_revision": "0.5.0-alpha.5.d.brand.2",
+  "distribution_revision": "0.5.0-alpha.6.draft.3",
   "name": "mental-model-first",
-  "skill_version": "0.5.0-alpha.5.d",
+  "skill_version": "0.5.0-alpha.6.draft.3",
   "purpose": "Build accurate, intuitive mental models for independent reasoning.",
   "entry_point": "skills/mental-model-first/SKILL.md",
   "skill_root": "skills/mental-model-first",
@@ -11,7 +11,8 @@
     "skills/mental-model-first/references/patterns.md",
     "skills/mental-model-first/references/visual-design.md",
     "skills/mental-model-first/references/dynamic-interactive.md",
-    "skills/mental-model-first/references/examples.md"
+    "skills/mental-model-first/references/examples.md",
+    "skills/mental-model-first/references/teaching-craft.md"
   ],
   "discovery": "DISCOVERY.md",
   "installation": "INSTALL.md",
