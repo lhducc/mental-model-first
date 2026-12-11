@@ -2,7 +2,7 @@
 
 ## Decide what the learner needs to see
 
-Identify the learning objective before selecting a visual. When the skill is active, proactively plan a meaningful viewable representation by default for learning answers, including short facts. Depict the relevant relationship, grouping, process, comparison, quantity or changing state. Do not require a separate request. For narrow follow-ups, focus on a new learning relationship and avoid repeating an existing visual. Respect explicit opt-outs and real constraints; prose sufficiency is not a blanket waiver.
+Identify the learning objective before selecting a visual. When teaching, actively consider a meaningful viewable representation and deliver it when it materially helps understanding. Depict the relevant relationship, grouping, process, comparison, quantity or changing state. Do not require a separate request. For narrow follow-ups, focus on a new learning relationship and avoid repeating an existing visual. Respect explicit opt-outs and real constraints; clear prose is sufficient when a visual adds no learning value.
 
 Choose the form by meaning and the learner's visual literacy (familiarity with the notation). Nested boxes communicate containment, labeled arrows communicate dependencies or data flow, grouped modules communicate capabilities, side-by-side panels communicate contrasts, trees communicate hierarchies, and charts communicate actual quantitative data. A familiar block diagram or numbered flow may be easier to read than formal notation. Use sequence diagrams or other specialized conventions when their precision is valuable and the learner can read them; explain unfamiliar conventions if necessary. Do not mix arrow meanings without labels. Keep each visual focused on a learning objective.
 
