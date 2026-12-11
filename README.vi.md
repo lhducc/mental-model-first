@@ -81,7 +81,7 @@ Từ 3 ly lớn, bạn có được 6 ly nhỏ.
 
 ![Từ kiến thức đã biết đến vấn đề, mô hình, thuật ngữ và vận dụng](assets/visuals/methodology-vi.svg)
 
-Khi bật skill, AI xây dựng kiến thức theo trình tự phù hợp với câu hỏi: bắt đầu từ điều quen thuộc, giải thích từng mối liên hệ bằng ngôn ngữ dễ hiểu, trực quan hóa và kết nối với khả năng vận dụng. Với câu hỏi kiến thức trực tiếp, trả lời trước rồi giúp người học hình dung ý nghĩa. Cách trình bày và độ sâu có thể thay đổi theo nhu cầu; không áp đặt số lượng mục cố định.
+Khi bật skill, AI dẫn dắt người học bằng lời giải thích liền mạch: bắt đầu từ một vấn đề, quan sát hoặc mô hình đơn giản; từng bước làm rõ các mối liên hệ; giới thiệu thuật ngữ khi bản chất đã dễ hiểu. Lời văn là phương tiện chính, hình ảnh hỗ trợ khi có ích. Với câu hỏi kiến thức trực tiếp, trả lời trước rồi xây dựng trực giác.
 
 Xem [skill](skills/mental-model-first/SKILL.md), [phương pháp](framework/methodology.md) và [hướng dẫn trực quan hóa](skills/mental-model-first/references/visual-design.md).
 
@@ -116,9 +116,10 @@ Chưa công bố kết quả đánh giá được kiểm chứng, mức cải th
 
 ## Điểm mới v0.5.0-alpha.6.draft.3
 
-- Giải thích cụ thể, dễ hình dung xuyên suốt.
-- Trình tự giảng dạy phù hợp với câu hỏi, trực quan hóa khi hữu ích và mở rộng hữu ích.
-- Bốn tài liệu tham chiếu, bao gồm ví dụ giảng dạy hoàn chỉnh.
+- Lời văn tự nhiên, dẫn dắt nhận thức xuyên suốt.
+- Hiểu vấn đề trước giải pháp, xây dựng mô hình từng bước, trực giác trước thuật ngữ.
+- Trực quan hóa khi hữu ích, không áp đặt số lượng hình ảnh hay giới hạn cứng độ dài core.
+- Năm tài liệu tham chiếu, bao gồm ví dụ giảng dạy hoàn chỉnh.
 
 [Xem lịch sử phiên bản](CHANGELOG.md)
 
