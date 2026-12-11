@@ -1,6 +1,6 @@
 # Dynamic and interactive visualization
 
-Use this guidance when temporal change or active exploration contributes to the learning objective. Read this guidance before the first teaching answer when accessible. Choose the form by learning objective; motion and interaction are not required for every answer, but do not use a static snapshot or prose to evade meaningful exploration when an effective supported interaction is available. Both discrete and continuous variables or conditions can be useful.
+Use this guidance when temporal change or active exploration contributes to the learning objective. Consult this guidance when motion or interaction is relevant. Choose the form by learning objective; motion and interaction are not required for every answer, but do not use a static snapshot or prose to evade meaningful exploration when an effective supported interaction is available. Both discrete and continuous variables or conditions can be useful.
 
 ## Dynamic: reveal change over time
 
