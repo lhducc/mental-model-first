@@ -1,6 +1,6 @@
 # Explanation patterns
 
-Use the applicable ordered teaching pattern in the core when the skill is active. Adapt headings and depth, not teaching obligations. The examples below illustrate reasoning moves, not preferred topics or reusable answers. Select fresh examples grounded in the current learner's needs.
+Choose the teaching approach that best advances the learner’s understanding. These patterns are optional techniques; the core governs their use. The examples below illustrate reasoning moves, not preferred topics or reusable answers. Select fresh examples grounded in the current learner's needs.
 
 ## Progressive explanation
 
