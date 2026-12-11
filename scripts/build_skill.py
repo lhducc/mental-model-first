@@ -15,6 +15,7 @@ EXPECTED = {
     "skills/mental-model-first/references/visual-design.md",
     "skills/mental-model-first/references/dynamic-interactive.md",
     "skills/mental-model-first/references/examples.md",
+    "skills/mental-model-first/references/teaching-craft.md",
 }
 
 def archive(path, entries):
