@@ -7,7 +7,7 @@ Prefer the prebuilt, version-matched package from [web setup](web-quickstart.md)
 macOS/Linux (zip installed):
 
 ```sh
-(cd skills && zip -r ../mental-model-first.zip mental-model-first)
+(cd skills && zip -r ../mental-model-first.zip mental-model-first/SKILL.md mental-model-first/references)
 ```
 
 Windows PowerShell (use a new output filename if the archive already exists):
